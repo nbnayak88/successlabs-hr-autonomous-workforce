@@ -18,7 +18,7 @@ body { padding-bottom: var(--membership-footer-height); }
   grid-template-columns: max-content repeat(3, minmax(0, 1fr));
   align-items: center;
   gap: .65rem;
-  max-width: 110rem;
+  max-width: 78rem;
   margin-inline: auto;
 }
 
@@ -68,6 +68,14 @@ body { padding-bottom: var(--membership-footer-height); }
   z-index: 3;
   padding-bottom: calc(.4rem + env(safe-area-inset-bottom, 0px));
 }
+
+header .brand {
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-block: .4rem;
+}
+
+header .identity img { width: min(72px, 18vw); }
 
 @media (max-width: 850px) {
   .membership-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; }
