@@ -16,7 +16,7 @@ function setNavigation(open) {
   nav.hidden = !open;
   toggle.setAttribute('aria-expanded', String(open));
 }
-setNavigation(matchMedia('(min-width: 701px)').matches);
+setNavigation(false);
 toggle.addEventListener('click', () => setNavigation(nav.hidden));
 
 let progressFrame;
@@ -134,7 +134,12 @@ async function load() {
   const lifecycle = byId('lifecycle');
   const verification = byId('verification');
   const results = byId('results');
+  const tour = setupStreamTour(hrStreams.map(({code, title}) => [code, title.replace(/^Architecting /, '')]), code => {
+    streamSelect.value = code;
+    render();
+  });
   function render() {
+    tour.sync(streamSelect.value);
     const term = query.value.toLowerCase().trim();
     const selection = moduleSelect.value;
     const activeModule = modules.get(Number(selection));

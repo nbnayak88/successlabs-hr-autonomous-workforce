@@ -18,7 +18,7 @@ function setNav(open) {
   nav.hidden = !open;
   toggle.setAttribute('aria-expanded', String(open));
 }
-setNav(matchMedia('(min-width: 691px)').matches);
+setNav(false);
 toggle.addEventListener('click', () => setNav(nav.hidden));
 let frame;
 function progress() {
@@ -77,7 +77,12 @@ async function load() {
   const buttons = new Map();
   let selected = '';
   const search = byId('query');
+  const tour = setupStreamTour(pathways, code => {
+    selected = code;
+    render();
+  });
   function render() {
+    tour.sync(selected);
     const term = search.value.trim().toLowerCase();
     const matches = components.filter(entry =>
       (!selected || entry.streams.includes(selected)) &&

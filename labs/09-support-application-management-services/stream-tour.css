@@ -1,0 +1,21 @@
+#stream-tour {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  gap: .45rem;
+  align-items: center;
+  max-width: 78rem;
+  margin: auto;
+  padding: .25rem clamp(.4rem, 2vw, 1rem);
+}
+#stream-tour[hidden] { display: none; }
+#stream-tour button, #stream-tour select { min-height: 44px; }
+#stream-tour button:disabled { opacity: .55; cursor: default; }
+#stream-tour button:last-child:not(:disabled) { background: var(--green); color: white; }
+#stream-tour .tour-picker { display: flex; align-items: center; gap: .45rem; }
+#stream-tour select { min-width: 0; width: 100%; }
+#tour-position { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  #stream-tour { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+  #stream-tour .tour-picker { grid-row: 1; grid-column: 1 / -1; }
+}
+@media print { #stream-tour { display: none; } }

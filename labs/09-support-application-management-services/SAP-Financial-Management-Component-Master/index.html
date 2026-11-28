@@ -21,7 +21,9 @@ p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(-
 @media print{header{position:static}#track,nav,button{display:none}}
 </style>
 <link rel="stylesheet" href="../explorer-memberships.css">
-<script defer src="explorer.js"></script>
+<link rel="stylesheet" href="../stream-tour.css">
+<script defer src="../stream-tour.js"></script>
+<script defer src="explorer.js?v=tour"></script>
 </head>
 <body>
 <header>
@@ -37,6 +39,12 @@ p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(-
  <blockquote>“Trace the posting, then locate the failing application.”</blockquote>
  <div class="identity"><img src="../SAP-SuccessFactors-Component-Master/successlabs-academy-logo.png" alt="SuccessLabs Academy"><span>Architecting experiences for a better world.</span></div></div>
  <div id="track" aria-hidden="true"><div id="progress"></div></div>
+  <div id="stream-tour" role="navigation" aria-label="Pathway tour" hidden>
+    <button type="button" id="tour-previous">Previous</button>
+    <label class="tour-picker"><span>Pathway</span><select id="tour-pathway"></select></label>
+    <span id="tour-position" role="status"></span>
+    <button type="button" id="tour-next">Start tour</button>
+  </div>
 </header>
 <div class="shell">
  <nav id="streams" aria-label="Finance pathways" hidden></nav>
