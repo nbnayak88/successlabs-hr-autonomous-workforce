@@ -1,0 +1,55 @@
+Component,Description from SAP evidence,Product,Routing context,Academy stream,Primary SAP source
+FI-AP,Accounts Payable,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/651d8af3ea974ad1a4d74449122c620e/4d3818c3010c2303e10000000a15822b.html
+FI-AP-AP-A,Posting/Clearing/Special General Ledger,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/1664274
+FI-AP-AP-B,"Payment Progam / Payment transfer (DE, JP, US)",SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2481087
+FI-AP-AP-B-2CL,"Payment Progam / Payment transfer (DE, JP, US) (Public Cld)",SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3419853
+FI-AP-AP-B1,"Payment transfer (w/o DE, US)",SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
+FI-AP-AP-H,Bill of exchange,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2842983
+FI-AP-AP-N-2CL,Master Data (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3419853
+FI-AP-AP-Q,Withholding Tax (Calculation),SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3444792
+FI-BL-PT-FO-2CL,payment forms (Public Cloud),SAP S/4HANA Bank Accounting,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2820453
+FI-FIO-AP,Fiori UI for Accounts Payable,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
+FI-FIO-AP-2CL,Fiori UI for Accounts Payable (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
+FI-FIO-AP-PAY,Payment Apps,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
+FI-FIO-AP-PAY-2CL,Payment Apps (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
+FI-FIO-AP-TRA,Transaction Apps,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3742746
+FI-FIO-AP-TRA-2CL,Transaction Apps: Public Cloud,SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2728709
+FI-FIO-GL,Fiori UI for General Ledger Accounting,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2639713
+FI-FIO-GL-2CL,Fiori UI for General Ledger Accounting (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
+FI-FIO-GL-HIE,Hierarchy Applications in General Ledger,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3709872
+FI-FIO-GL-HIE-2CL,Hierarchy Applications in General Ledger (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3709872
+FI-FIO-GL-IS,Reporting Apps,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2936974
+FI-FIO-GL-IS-2CL,Reporting Apps (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2936974
+FI-FIO-GL-MD-2CL,Master Data Apps (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3483826
+FI-FIO-GL-TRA-2CL,Transaction Apps (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3666904
+FI-GL-BA,Business Area Accounting,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2434958
+FI-GL-FL,Flexible Structures,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2799710
+FI-GL-GL,Basic Functions,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/1664274
+FI-GL-GL-2CL,Basic Functions (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3530183
+FI-GL-GL-A,Posting/Clearing,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/1664274
+FI-GL-GL-A-2CL,Posting/Clearing (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3427539
+FI-GL-GL-G,Closing Operations / Period-End,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/1967927
+FI-GL-GL-W,Preliminary Posting/Workflow,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2893431
+FI-GL-IS,Information System,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
+FIN-CS,S/4HANA for Group Reporting,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3412034
+FIN-CS-COR,"S/4HANA Financial Consolidation, Core Processing",SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3460164
+FIN-CS-COR-2CL,"S/4HANA Financial Consolidation, Core Processing (Publ Cld)",SAP S/4HANA Group Reporting,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3592086
+FIN-CS-COR-ANI-2CL,Annual Net Income Calculation (Public Cloud),SAP S/4HANA Group Reporting,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3592086
+FIN-CS-COR-DT,Data Transfer,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3412034
+FIN-CS-COR-DT-2CL,Data Transfer (Public Cloud),SAP S/4HANA Group Reporting,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3542410
+FIN-CS-COR-DT-RUJ,Release Universal Journals,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3412034
+FIN-CS-COR-RCL,Reclassification,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3337891
+FIN-CS-ICR,S/4HANA Intercompany Matching and Reconciliation,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3380734
+FIN-FIO-FCC,Advanced Financial Closing,SAP Advanced Financial Closing,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3272716
+MM-IV-CA,G/L Clearing Account Maintenance,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-GF-EDI-2CL,Electronic Data Interchange (Public Cloud),SAP S/4HANA Logistics Invoice Verification,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3488292
+MM-IV-GF-ES,Enterprise Services in Invoice Verification,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3168881
+MM-IV-GF-HIST,Purchase Order History,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-GF-UPD,Database Updates,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-LIV,Logistics Invoice Verification,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3014673
+MM-IV-LIV-2CL,Logistics Invoice Verification (Public Cloud),SAP S/4HANA Logistics Invoice Verification,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3014673
+MM-IV-LIV-CAN,Reversal,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-LIV-CON,Consignment Settlement,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-LIV-CRE,Entry MIRO,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+MM-IV-LIV-IC,Intercompany Processes,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3750969
+MM-IV-LIV-PP,Preliminary Posting,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897

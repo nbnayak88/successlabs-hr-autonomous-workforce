@@ -51,24 +51,21 @@ summary::marker{color:var(--green)}
 @media(max-width:700px){.brand{grid-template-columns:1fr auto;gap:.35rem}.brand blockquote{grid-row:2;grid-column:1/-1}.identity{max-width:10rem}.shell{grid-template-columns:minmax(0,1fr)}nav{max-height:35vh;overflow:auto}.controls label{flex:1 1 8rem}.links{gap:.35rem}}
 @media print{header{position:static}.progress,nav,button,.controls{display:none}}
 </style>
-<link rel="stylesheet" href="../membership-bar.css?v=4">
+<link rel="stylesheet" href="../membership-bar.css">
 <script defer src="explorer.js"></script>
 </head>
 <body>
 <header>
-<div class="membership-bar">
-  <div class="membership-inner" role="navigation" aria-label="Subscriptions in header">
-    <span class="membership-label">SuccessLabs Academy</span>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" data-tier="diamond" aria-label="Join Diamond Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/></svg><span>Join Diamond<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" data-tier="gold" aria-label="Join Gold Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l3-5h6l3 5 3 7H3zM6 10h12M12 2v2M20 5l-2 2"/></svg><span>Join Gold<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" data-tier="silver" aria-label="Join Silver Membership"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7M12 6v6M9 9h6"/></svg><span>Join Silver<span class="membership-detail"> Membership</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-  </div>
-</div>
   <div class="brand">
     <div><small>Lab 09 · Support</small><h1>SAP SuccessFactors AMS Support Component Explorer</h1></div>
     <blockquote>“Start with the evidence, then choose the route.”</blockquote>
     <div class="identity"><img src="successlabs-academy-logo.png" alt="SuccessLabs Academy"><span>Architecting Experiences for a Better World.</span></div>
   </div>
+<div class="membership-bar" role="navigation" aria-label="Subscriptions in header">
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" aria-label="Silver subscription">Silver</a>
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" aria-label="Gold subscription">Gold</a>
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" aria-label="Diamond subscription">Diamond</a>
+</div>
   <div class="progress" aria-hidden="true"><div id="reading"></div></div>
 </header>
 <div class="shell">
@@ -98,12 +95,11 @@ summary::marker{color:var(--green)}
   </main>
 </div>
 <footer class="membership-bar membership-footer">
-  <div class="membership-inner" role="navigation" aria-label="Subscriptions in footer">
-    <span class="membership-label">Turn Learning into Career Mastery</span>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" data-tier="diamond" aria-label="Join Diamond Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/></svg><span>Join Diamond<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" data-tier="gold" aria-label="Join Gold Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l3-5h6l3 5 3 7H3zM6 10h12M12 2v2M20 5l-2 2"/></svg><span>Join Gold<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-    <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" data-tier="silver" aria-label="Join Silver Membership"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7M12 6v6M9 9h6"/></svg><span>Join Silver<span class="membership-detail"> Membership</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
-  </div>
+ <div role="navigation" aria-label="Subscriptions in footer">
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" aria-label="Silver subscription">Silver</a>
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" aria-label="Gold subscription">Gold</a>
+  <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" aria-label="Diamond subscription">Diamond</a>
+ </div>
 </footer>
 </body>
 </html>
