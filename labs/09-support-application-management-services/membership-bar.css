@@ -1,0 +1,53 @@
+:root {
+  --membership-bar-height: 3rem;
+  --membership-footer-height: calc(var(--membership-bar-height) + env(safe-area-inset-bottom, 0px));
+}
+
+html { scroll-padding-bottom: var(--membership-footer-height); }
+body { padding-bottom: var(--membership-footer-height); }
+
+.membership-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.25rem, 1vw, .6rem);
+  min-height: var(--membership-bar-height);
+  padding: 0 .5rem;
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.membership-bar a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 4.25rem;
+  padding: 0 .65rem;
+  color: var(--ink);
+  font-size: .78rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.membership-bar a:hover { background: var(--mint); }
+
+.membership-footer {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 3;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media print {
+  .membership-bar { display: none; }
+  body { padding-bottom: 0; }
+}
+
+.membership-footer > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: inherit;
+}
