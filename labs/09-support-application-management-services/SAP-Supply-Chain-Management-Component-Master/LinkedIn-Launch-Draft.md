@@ -4,7 +4,7 @@
 
 In SAP support, finding where the handoff broke can take longer than raising the case.
 
-I built the **SAP Supply Chain Management Support Explorer** in the SuccessLabs Academy Support Lab. It brings together **145 SAP-documented support component codes across SCM01–SCM12**, covering planning, manufacturing, logistics, quality, asset management, and connected supply chain operations.
+I built the **SAP Supply Chain Management Support Explorer** in the SuccessLabs Academy Support Lab. It brings together **159 SAP-documented support component codes across SCM01–SCM12**, covering planning, manufacturing, logistics, quality, asset management, and connected supply chain operations.
 
 🔹 Open a pathway and walk through its components one at a time.
 🔹 View the full pathway when you need to compare related codes.

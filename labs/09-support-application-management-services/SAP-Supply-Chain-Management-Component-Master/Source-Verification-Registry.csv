@@ -83,15 +83,31 @@ QM-IM-2CL,Quality Inspection (Public Cloud),https://userapps.support.sap.com/sap
 QM-IM-SM,Sample Management,https://userapps.support.sap.com/sap/support/knowledge/en/2996549
 QM-IM-UD,"Inspection Lot Completion , QM , Quality Management",https://userapps.support.sap.com/sap/support/knowledge/en/2502757
 QM-PT-BD-MM,Quality Related Material Master Settings,https://userapps.support.sap.com/sap/support/knowledge/en/3573912
+SBN-AIN-ACF-EQ,Equipment,https://help.sap.com/doc/c36809ed8381492d9c10cc742bb6013d/Production/en-US/loioccca08713578481884ba60f96fe98e29_en.pdf#page=6
+SBN-AIN-ACF-MOD,Models,https://help.sap.com/doc/c36809ed8381492d9c10cc742bb6013d/Production/en-US/loioccca08713578481884ba60f96fe98e29_en.pdf#page=6
+SBN-AIN-ACF-OP,On-Premise,https://help.sap.com/doc/c36809ed8381492d9c10cc742bb6013d/Production/en-US/loioccca08713578481884ba60f96fe98e29_en.pdf#page=6
+SBN-AIN-ACF-WO,Work Orders,https://help.sap.com/doc/c36809ed8381492d9c10cc742bb6013d/Production/en-US/loioccca08713578481884ba60f96fe98e29_en.pdf#page=6
 SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
 SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
 SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3178028
 SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
 SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3414152
 SBN-AN-SCC-FUL,Supply Chain Collaboration - Fulfillment,https://userapps.support.sap.com/sap/support/knowledge/en/3621159
 SBN-AN-SCC-OC,Supply Chain Collaboration - Order Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3184957
+SBN-AN-SCC-OC,Supply Chain Collaboration - Order Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3402261
 SBN-AN-SCC-OC,Supply Chain Collaboration - Order Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3634330
 SBN-AN-TPO,Registration & Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3178028
+SBN-LBN,Business Network for Logistics,https://userapps.support.sap.com/sap/support/knowledge/en/3730935
+SBN-LBN-FC,Freight Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3765775
+SBN-LBN-FC-FBC,Freight Booking for Confirmation,https://userapps.support.sap.com/sap/support/knowledge/en/3765775
+SBN-LBN-FC-FOS,Freight Orders for Settlement,https://userapps.support.sap.com/sap/support/knowledge/en/3349825
+SBN-LBN-FC-MFE,Manage Freight Execution,https://userapps.support.sap.com/sap/support/knowledge/en/3765775
+SBN-LBN-FC-TFO,Track Freight Order,https://userapps.support.sap.com/sap/support/knowledge/en/3765775
+SBN-LBN-GTT,Global Track and Trace,https://userapps.support.sap.com/sap/support/knowledge/en/3734951
+SBN-LBN-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3795428
+SBN-LBN-INT-FC,Freight Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3766983
+SBN-LBN-MT,Material Traceability,https://help.sap.com/doc/99ff6e87f495442198b60eeca245e8ae/LBN/en-US/854d555de1054b799213772f54a28c18.pdf
 SCM-APO-PPS-SYP,Production Planning Integration with SAP IBP,https://userapps.support.sap.com/sap/support/knowledge/en/3691185
 SCM-BAS-LDD,"Lane, Distance and Duration Determination",https://userapps.support.sap.com/sap/support/knowledge/en/3309811
 SCM-EWM-CNT,S/4HANA Best Practices for EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3311450

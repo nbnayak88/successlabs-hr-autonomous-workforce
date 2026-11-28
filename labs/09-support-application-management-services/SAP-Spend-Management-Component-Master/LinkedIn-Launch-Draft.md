@@ -4,7 +4,7 @@
 
 Finding the system that owns the failure can take longer than opening the SAP support case.
 
-I built the **SAP Spend Management Support Explorer** in the SuccessLabs Academy Support Lab to make that investigation easier. It brings together **116 SAP-documented support component codes across 12 procurement pathways**, from category strategy and sourcing to supplier risk, Joule, and connected procurement.
+I built the **SAP Spend Management Support Explorer** in the SuccessLabs Academy Support Lab to make that investigation easier. It brings together **118 SAP-documented support component codes across 12 procurement pathways**, from category strategy and sourcing to supplier risk, Joule, and connected procurement.
 
 🔹 Trace a sourcing, contract, buying, or payment issue to the right application layer.
 

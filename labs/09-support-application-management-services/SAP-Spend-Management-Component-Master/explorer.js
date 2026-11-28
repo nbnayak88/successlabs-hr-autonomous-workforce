@@ -59,7 +59,7 @@ function componentView(entry) {
 }
 
 async function load() {
-  const response = await fetch('components.json');
+  const response = await fetch('components.json?v=business-network');
   if (!response.ok) throw new Error('Unable to retrieve components');
   const {components, pathways, portfolio, date} = await response.json();
   byId('metrics').textContent = components.length + ' unique SAP-public codes · 12 Procurement pathways · Verified ' + date + ' IST';
