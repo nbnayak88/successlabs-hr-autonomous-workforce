@@ -35,6 +35,8 @@ nav span:last-child{color:var(--muted)}
 .controls label:first-child{flex:1;min-width:min(16rem,100%)}
 input,select,button,.download{border:1px solid var(--line);border-radius:.45rem;background:var(--white);padding:.55rem .65rem;min-height:44px}
 input,select{width:100%}
+.controls label:has(#stream){flex:1 1 15rem;max-width:25rem}
+.stream-tag{background:var(--mint);padding:.13rem .38rem;border-radius:.25rem;font-weight:700}
 button,.download{cursor:pointer}
 .download{text-decoration:none;display:inline-flex;align-items:center}
 details,.leaf{border:1px solid var(--line);background:var(--white);border-radius:.45rem;margin:.4rem 0;padding:.5rem .65rem;overflow-wrap:anywhere}
@@ -69,6 +71,7 @@ summary::marker{color:var(--green)}
       <a class="download" href="SAP-SuccessFactors-Component-Master.xlsx" download>Download Excel</a>
       <a href="Source-Verification-Registry.csv" download>Source registry</a>
       <a href="https://github.com/nbnayak88/successlabs-hr-autonomous-workforce/blob/main/labs/09-support-application-management-services/SAP-SuccessFactors-Component-Master/Research-Gap-Register.md">Research gaps</a>
+      <a href="https://github.com/nbnayak88/successlabs-hr-autonomous-workforce/blob/main/labs/09-support-application-management-services/SAP-SuccessFactors-Component-Master/Academy-Stream-Alignment.md">Academy stream alignment</a>
     </div>
     <div class="metrics" id="metrics" aria-live="polite"></div>
     <p id="notice">Public SAP sources confirm the published codes. SAP for Me selectability is unconfirmed. The hierarchy follows the nearest documented code prefix.</p>
@@ -77,6 +80,7 @@ summary::marker{color:var(--green)}
       <label>Module<select id="module"><option value="">All modules</option></select></label>
       <label>Lifecycle<select id="lifecycle"><option value="">Any lifecycle</option><option>Active</option><option>Legacy</option><option>Maintenance mode</option><option>Unconfirmed</option></select></label>
       <label>Verification<select id="verification"><option value="">Any verification</option><option>SAP published</option><option>Unverified candidate</option></select></label>
+      <label>Academy stream<select id="stream"><option value="">All Academy streams</option></select></label>
     </div>
     <p id="result-count" role="status">Loading the component master…</p>
     <section id="results" aria-label="Component results"></section>

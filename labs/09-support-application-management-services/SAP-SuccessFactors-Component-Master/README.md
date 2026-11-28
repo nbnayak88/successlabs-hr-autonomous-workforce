@@ -11,3 +11,5 @@ Public SAP evidence includes an SAP Help Portal component table, a historical SA
 Use the code and its source when opening a case, then confirm the component is currently selectable for your system in SAP for Me. In the explorer, expandable relationships follow the nearest documented code prefix. Lifecycle status remains unconfirmed unless the registry records specific historical or deactivation evidence.
 
 Architecting Experiences for a Better World.
+
+[SuccessLabs Academy stream alignment](Academy-Stream-Alignment.md) maps the verified components to HR01–HR12 and shows related pathways in other Academy domains. The consolidated CSV and workbook include the stream column. Module CSVs retain the two-column SAP format.
