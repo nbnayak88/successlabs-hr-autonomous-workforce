@@ -1,0 +1,207 @@
+Component,SAP source description,SAP source URL
+BNS-ARI-ANL,SAP Ariba Analysis Reporting,https://userapps.support.sap.com/sap/support/knowledge/en/3171805
+BNS-ARI-ANL,SAP Ariba Analysis Reporting,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-ANL,SAP Ariba Analysis Reporting,https://userapps.support.sap.com/sap/support/knowledge/en/3185003
+BNS-ARI-ANL,SAP Ariba Analysis Reporting,https://userapps.support.sap.com/sap/support/knowledge/en/3228027
+BNS-ARI-ANL,SAP Ariba Analysis Reporting,https://userapps.support.sap.com/sap/support/knowledge/en/3307170
+BNS-ARI-ANL-API,Analytical Reporting - REST API,https://userapps.support.sap.com/sap/support/knowledge/en/3178839
+BNS-ARI-ANL-API,Analytical Reporting - REST API,https://userapps.support.sap.com/sap/support/knowledge/en/3698901
+BNS-ARI-CI-AN,Managed Gateway for Business Network,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-BUY,Managed Gateway for Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-BUY,Managed Gateway for Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3171926
+BNS-ARI-CI-BUY,Managed Gateway for Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3175391
+BNS-ARI-CI-FND,Managed Gateway Foundation & Tools,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-LGC,Cloud Integation - Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-PLT,Managed Gateway - Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3638163
+BNS-ARI-CI-S4,Managed Gateway for S/4 SOAP API,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-S4-MM,Managed Gateway for S/4 SOAP API MM,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-S4-MM,Managed Gateway for S/4 SOAP API MM,https://userapps.support.sap.com/sap/support/knowledge/en/3645809
+BNS-ARI-CI-SCC-BUY,Managed Gateway for Buyer Business Network SCC,https://userapps.support.sap.com/sap/support/knowledge/en/3171926
+BNS-ARI-CI-SRC,Managed Gateway for Sourcing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-CI-SRC,Managed Gateway for Sourcing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3638163
+BNS-ARI-CP-API-OR,Operational Reporting API,https://userapps.support.sap.com/sap/support/knowledge/en/3178839
+BNS-ARI-CP-API-OR,Operational Reporting API,https://userapps.support.sap.com/sap/support/knowledge/en/3698901
+BNS-ARI-CP-CORE-ACCT,Core Accounting,https://userapps.support.sap.com/sap/support/knowledge/en/3173197
+BNS-ARI-CP-CORE-APF,Approval Flows,https://userapps.support.sap.com/sap/support/knowledge/en/3693946
+BNS-ARI-GB,Guided Buying,https://userapps.support.sap.com/sap/support/knowledge/en/3382731
+BNS-ARI-GB-JOU,Joule integration with Guided Buying,https://userapps.support.sap.com/sap/support/knowledge/en/3796142
+BNS-ARI-GB-REQ,Guided Buying Requisitioning,https://userapps.support.sap.com/sap/support/knowledge/en/3187920
+BNS-ARI-GB-RFQ,Guided Buying RFQ,https://userapps.support.sap.com/sap/support/knowledge/en/3187920
+BNS-ARI-GS,Guided Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-GS,Guided Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3179944
+BNS-ARI-GS-EVT,Guided Sourcing Event,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-GS-EVT-SRG,Guided Sourcing Event Supplier Registration,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-GS-EVT-SUP,Guided Sourcing Supplier Issues In Event,https://userapps.support.sap.com/sap/support/knowledge/en/3312297
+BNS-ARI-GS-JOU,Joule integration with Guided Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3796142
+BNS-ARI-INV,Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3171805
+BNS-ARI-INV,Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3173006
+BNS-ARI-INV,Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-INV,Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3184489
+BNS-ARI-INV-IR,Invoice Reconciliation,https://userapps.support.sap.com/sap/support/knowledge/en/3425934
+BNS-ARI-INV-IR-EXP,Invoice Reconciliation Exceptions,https://userapps.support.sap.com/sap/support/knowledge/en/3173006
+BNS-ARI-INV-IR-INT,Invoice Reconciliation Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3178396
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3172911
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3173006
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3179047
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3186062
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3628972
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+BNS-ARI-INV-PAY,Payments & Remittances,https://userapps.support.sap.com/sap/support/knowledge/en/3774837
+BNS-ARI-INV-PAY-INT,Payment Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3186062
+BNS-ARI-INV-PMT,Payment Remittance,https://userapps.support.sap.com/sap/support/knowledge/en/3179047
+BNS-ARI-INV-PMT,Payment Remittance,https://userapps.support.sap.com/sap/support/knowledge/en/3186062
+BNS-ARI-INV-RPT,Analysis Reporting for Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3171805
+BNS-ARI-INV-RPT,Analysis Reporting for Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-INV-RPT,Analysis Reporting for Invoicing,https://userapps.support.sap.com/sap/support/knowledge/en/3185003
+BNS-ARI-PCP-JOU,SAP Ariba Joule Enablement,https://userapps.support.sap.com/sap/support/knowledge/en/3711391
+BNS-ARI-PCP-JOU,SAP Ariba Joule Enablement,https://userapps.support.sap.com/sap/support/knowledge/en/3796142
+BNS-ARI-PCP-JOU,SAP Ariba Joule Enablement,https://userapps.support.sap.com/sap/support/knowledge/en/3801786
+BNS-ARI-PUR,Purchasing,https://userapps.support.sap.com/sap/support/knowledge/en/3179655
+BNS-ARI-PUR,Purchasing,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-PUR,Purchasing,https://userapps.support.sap.com/sap/support/knowledge/en/3186126
+BNS-ARI-PUR,Purchasing,https://userapps.support.sap.com/sap/support/knowledge/en/3187920
+BNS-ARI-PUR,Purchasing,https://userapps.support.sap.com/sap/support/knowledge/en/3188953
+BNS-ARI-PUR-ACC-CON,Contracts/Contract Requests,https://userapps.support.sap.com/sap/support/knowledge/en/3700597
+BNS-ARI-PUR-ACC-RPT,Analysis Reporting for Contract Compliance,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-PUR-ACCT,Requisition/Order Accounting,https://userapps.support.sap.com/sap/support/knowledge/en/3173197
+BNS-ARI-PUR-PO,Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3175391
+BNS-ARI-PUR-PO,Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3692758
+BNS-ARI-PUR-PO-ORM,Ordering Methods,https://userapps.support.sap.com/sap/support/knowledge/en/3188953
+BNS-ARI-PUR-PO-RPT,Analysis Reporting for Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3171805
+BNS-ARI-PUR-PO-RPT,Analysis Reporting for Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-PUR-PO-RPT,Analysis Reporting for Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3185003
+BNS-ARI-PUR-PO-RPT,Analysis Reporting for Purchase Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3307170
+BNS-ARI-PUR-RCV-RPT,Analysis Reporting for Receiving,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-PUR-REQ,Requisitioning,https://userapps.support.sap.com/sap/support/knowledge/en/3175391
+BNS-ARI-PUR-REQ,Requisitioning,https://userapps.support.sap.com/sap/support/knowledge/en/3636867
+BNS-ARI-PUR-REQ-ACCT,Requisitioning Accounting,https://userapps.support.sap.com/sap/support/knowledge/en/3323634
+BNS-ARI-PUR-REQ-COLB,Collaborative Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3186564
+BNS-ARI-PUR-REQ-IEX,Requisition Import/Export,https://userapps.support.sap.com/sap/support/knowledge/en/3636867
+BNS-ARI-PUR-REQ-RPT,Analysis Reporting for Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3171805
+BNS-ARI-PUR-REQ-RPT,Analysis Reporting for Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-PUR-REQ-RPT,Analysis Reporting for Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3185003
+BNS-ARI-PUR-SRV,Services Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3171926
+BNS-ARI-PUR-SRV,Services Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3341624
+BNS-ARI-PUR-SRV-RPT,Analysis Reporting for Services Procurement,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-RSK,Supplier Risk,https://userapps.support.sap.com/sap/support/knowledge/en/3382731
+BNS-ARI-RSK-ADM,Supplier Risk Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3692758
+BNS-ARI-RSK-ENR,Supplier Enrichment,https://userapps.support.sap.com/sap/support/knowledge/en/3256568
+BNS-ARI-RSK-RPT,Analysis Reporting for Supplier Risk,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SC,Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3174543
+BNS-ARI-SC,Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-SC,Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3186126
+BNS-ARI-SC-ACC,Contract Terms/Spend,https://userapps.support.sap.com/sap/support/knowledge/en/3173250
+BNS-ARI-SC-ACC,Contract Terms/Spend,https://userapps.support.sap.com/sap/support/knowledge/en/3323634
+BNS-ARI-SC-API,Strategic Contracts - REST API,https://userapps.support.sap.com/sap/support/knowledge/en/3748438
+BNS-ARI-SC-API-OPR,API Reporting for Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3178839
+BNS-ARI-SC-API-OPR,API Reporting for Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3698901
+BNS-ARI-SC-CUS,Strategic Contracts - Field Customization,https://userapps.support.sap.com/sap/support/knowledge/en/3181973
+BNS-ARI-SC-CW,Contract Workspace/Requests,https://userapps.support.sap.com/sap/support/knowledge/en/3173250
+BNS-ARI-SC-CW,Contract Workspace/Requests,https://userapps.support.sap.com/sap/support/knowledge/en/3181973
+BNS-ARI-SC-CW,Contract Workspace/Requests,https://userapps.support.sap.com/sap/support/knowledge/en/3323634
+BNS-ARI-SC-CW-DOC,Contract Workspace Documents/PDFs,https://userapps.support.sap.com/sap/support/knowledge/en/3175572
+BNS-ARI-SC-JOU,Joule integration with Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3711391
+BNS-ARI-SC-LID,Contract Line Items Document (CLID),https://userapps.support.sap.com/sap/support/knowledge/en/3174543
+BNS-ARI-SC-RPT,Analysis Reporting for Strategic Contracts,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SIPM,Supplier Information & Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3179655
+BNS-ARI-SIPM,Supplier Information & Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-SIPM-INT,Supplier Information & Performance - Management Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3176578
+BNS-ARI-SIPM-RPT,Analysis Reporting for SIPM,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SIPM-SPR,SPM Projects,https://userapps.support.sap.com/sap/support/knowledge/en/3589123
+BNS-ARI-SLP,Supplier Lifecycle & Performance,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-SLP,Supplier Lifecycle & Performance,https://userapps.support.sap.com/sap/support/knowledge/en/3179628
+BNS-ARI-SLP,Supplier Lifecycle & Performance,https://userapps.support.sap.com/sap/support/knowledge/en/3179655
+BNS-ARI-SLP,Supplier Lifecycle & Performance,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-SLP,Supplier Lifecycle & Performance,https://userapps.support.sap.com/sap/support/knowledge/en/3382731
+BNS-ARI-SLP-ADM,SM Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3692758
+BNS-ARI-SLP-FMP,Field Mapping,https://userapps.support.sap.com/sap/support/knowledge/en/3239016
+BNS-ARI-SLP-JOU,Joule integration with SLP,https://userapps.support.sap.com/sap/support/knowledge/en/3711391
+BNS-ARI-SLP-JOU,Joule integration with SLP,https://userapps.support.sap.com/sap/support/knowledge/en/3796142
+BNS-ARI-SLP-PF,Process Flow,https://userapps.support.sap.com/sap/support/knowledge/en/3645921
+BNS-ARI-SLP-REG,Supplier Lifecycle & Performance Registration,https://userapps.support.sap.com/sap/support/knowledge/en/3177802
+BNS-ARI-SLP-REG,Supplier Lifecycle & Performance Registration,https://userapps.support.sap.com/sap/support/knowledge/en/3179628
+BNS-ARI-SLP-REG,Supplier Lifecycle & Performance Registration,https://userapps.support.sap.com/sap/support/knowledge/en/3239016
+BNS-ARI-SLP-REG,Supplier Lifecycle & Performance Registration,https://userapps.support.sap.com/sap/support/knowledge/en/3615611
+BNS-ARI-SLP-REG-LOG,Supplier Login Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3177802
+BNS-ARI-SLP-RPT,Analysis Reporting for SLPM,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SLP-SPM,SLP Reports,https://userapps.support.sap.com/sap/support/knowledge/en/3587255
+BNS-ARI-SLP-SRP,Supplier Management Reports,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SLP-XML,Supplier Lifecycle & Performance - XML Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3440630
+BNS-ARI-SLP-XML,Supplier Lifecycle & Performance - XML Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3654900
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3179655
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3179944
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3180071
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3186126
+BNS-ARI-SS,Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+BNS-ARI-SS-ADE,Event Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3171415
+BNS-ARI-SS-API,Strategic Sourcing - REST API,https://userapps.support.sap.com/sap/support/knowledge/en/3746926
+BNS-ARI-SS-API-OPR,Strategic Sourcing - Operational Reporting API,https://userapps.support.sap.com/sap/support/knowledge/en/3178839
+BNS-ARI-SS-API-OPR,Strategic Sourcing - Operational Reporting API,https://userapps.support.sap.com/sap/support/knowledge/en/3698901
+BNS-ARI-SS-API-ORP,Strategic Sourcing - Operational Reporting API,https://userapps.support.sap.com/sap/support/knowledge/en/3178839
+BNS-ARI-SS-DASH,Strategic Sourcing Dashboard,https://userapps.support.sap.com/sap/support/knowledge/en/3171854
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3171415
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3177802
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3179944
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3180071
+BNS-ARI-SS-EVT,Sourcing Events,https://userapps.support.sap.com/sap/support/knowledge/en/3312297
+BNS-ARI-SS-EVT-LGN,Sourcing Event Registration/Login,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+BNS-ARI-SS-EVT-LGN,Sourcing Event Registration/Login,https://userapps.support.sap.com/sap/support/knowledge/en/3177802
+BNS-ARI-SS-EVT-NOT,Strategic Sourcing Event Notifications,https://userapps.support.sap.com/sap/support/knowledge/en/3171415
+BNS-ARI-SS-REQ-RFQ,RFQ Issues in Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3408495
+BNS-ARI-SS-RPT,Analysis Reporting for Strategic Sourcing,https://userapps.support.sap.com/sap/support/knowledge/en/3172278
+BNS-ARI-SS-SUP,Strategic Sourcing - Supplier Status In Event,https://userapps.support.sap.com/sap/support/knowledge/en/3180071
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3179655
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3185003
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3185082
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3189024
+BNS-ARI-SV,Spend Visibility,https://userapps.support.sap.com/sap/support/knowledge/en/3228027
+BNS-FG-CON-MD,Configuration - Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3558919
+BNS-FG-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3482641
+BNS-FG-INT-PUN,Integration - Punchout,https://userapps.support.sap.com/sap/support/knowledge/en/3608006
+BNS-FG-INT-SCO,Integration - Standard Connector,https://userapps.support.sap.com/sap/support/knowledge/en/3009822
+BNS-FG-SOW,Statement of Work,https://userapps.support.sap.com/sap/support/knowledge/en/3482641
+BNS-INT-ARI,Native cXML Ariba integration with S/4HANA (Note 2341836),https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-INT-ARI-FIN,Native SOAP Ariba integration – Financial Operations,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-INT-ARI-MM,Native cXML Ariba int. with S/4HANA – MM,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+BNS-INT-FG,Fieldglass S/4 Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3482641
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3801786
+CA-JOULE-PRV,Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3794866
+OPU-ASA-FG,Fieldglass Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/3482641
+S2P-CATM,SAP Ariba Category Management,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+S2P-CATM,SAP Ariba Category Management,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+S2P-CATM,SAP Ariba Category Management,https://userapps.support.sap.com/sap/support/knowledge/en/3745228
+S2P-CATM,SAP Ariba Category Management,https://userapps.support.sap.com/sap/support/knowledge/en/3747138
+S2P-CATM,SAP Ariba Category Management,https://userapps.support.sap.com/sap/support/knowledge/en/3775887
+S2P-CATM-CAT,Taxonomy,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+S2P-CATM-CAT,Taxonomy,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+S2P-CATM-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+S2P-CATM-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+S2P-CATM-PROV,SAP Ariba Category Management Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+S2P-CATM-PROV,SAP Ariba Category Management Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+S2P-CATM-SP,Strategy and Plan,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+S2P-CATM-SP,Strategy and Plan,https://userapps.support.sap.com/sap/support/knowledge/en/3713274
+S2P-CATM-SP,Strategy and Plan,https://userapps.support.sap.com/sap/support/knowledge/en/3745228
+S2P-CATM-TKT,SAP Ariba Category Management - Toolkit,https://userapps.support.sap.com/sap/support/knowledge/en/3591171
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
+SBN-AN-ADM,Administration (Buyer & Supplier Account Administration),https://userapps.support.sap.com/sap/support/knowledge/en/3043644
+SBN-AN-ADM,Administration (Buyer & Supplier Account Administration),https://userapps.support.sap.com/sap/support/knowledge/en/3186126
+SBN-AN-ADM,Administration (Buyer & Supplier Account Administration),https://userapps.support.sap.com/sap/support/knowledge/en/3414152
+SBN-AN-DISC,Discovery & Sourcing/Contract Punchout Scenario,https://userapps.support.sap.com/sap/support/knowledge/en/3186126
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3180112
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3414152
+SBN-AN-SCC-FUL,Supply Chain Collaboration - Fulfillment,https://userapps.support.sap.com/sap/support/knowledge/en/3621159
+SBN-AN-SCC-FUL,Supply Chain Collaboration - Fulfillment,https://userapps.support.sap.com/sap/support/knowledge/en/3669146
+SBN-AN-TPO,Registration & Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3172311
+SBN-AN-TX,Transaction Documents,https://userapps.support.sap.com/sap/support/knowledge/en/3341624
+SM-EVL,SAP Ariba SMR - Supplier Evaluation,https://userapps.support.sap.com/sap/support/knowledge/en/3723451
+SM-SPS,Supplier Profile Summary (NG 360),https://userapps.support.sap.com/sap/support/knowledge/en/3712679

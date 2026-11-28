@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAP Spend Management AMS Support Component Explorer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap">
+<style>
+:root{--ink:hsl(149 41% 17%);--green:hsl(141 58% 27%);--mint:hsl(140 53% 91%);--lime:hsl(76 73% 81%);--paper:hsl(104 42% 98%);--white:hsl(0 0% 100%);--line:hsl(127 26% 80%)}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:600 .88rem/1.5 Comfortaa,sans-serif} button,input,select{font:inherit;color:inherit} a{color:var(--green)} :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+header{position:sticky;top:0;z-index:2;background:linear-gradient(110deg,var(--mint),var(--lime))}
+.brand{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:1rem;padding:.6rem 1rem}
+h1{margin:0;font-size:clamp(1rem,2.3vw,1.55rem);line-height:1.2} blockquote{margin:0;text-align:center} .identity{text-align:right;font-size:.7rem} img{width:min(135px,27vw);height:auto;display:block;margin-left:auto}
+#track{height:6px;background:var(--mint)} #progress{height:100%;width:0;background:var(--green)}
+.shell{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1rem;padding:1rem;max-width:100rem;margin:auto} .shell:has(nav[hidden]){grid-template-columns:minmax(0,1fr)}
+nav button{display:flex;justify-content:space-between;gap:.4rem;width:100%;text-align:left;margin:.25rem 0} nav button[aria-current=true]{background:var(--mint)}
+.row,.metadata{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center} .fields{display:grid;grid-template-columns:2fr 1fr;gap:.55rem;margin:.55rem 0}
+label{display:grid;gap:.2rem;min-width:0} button,input,select,.download{min-height:43px;border-radius:.45rem;border:1px solid var(--line);padding:.5rem .65rem;background:var(--white);max-width:100%} button,.download{cursor:pointer} .download{display:inline-flex;align-items:center;text-decoration:none}
+p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(--line);border-radius:.45rem;padding:.6rem;margin:.4rem 0;overflow-wrap:anywhere} summary{cursor:pointer} code{color:var(--green);font-weight:700} .metadata{font-size:.78rem;margin-top:.35rem}
+@media(max-width:690px){.brand{grid-template-columns:1fr auto;gap:.35rem}.brand blockquote{grid-row:2;grid-column:1/-1}.shell{grid-template-columns:minmax(0,1fr)}nav{max-height:32vh;overflow:auto}.fields{grid-template-columns:1fr}}
+@media print{header{position:static}#track,nav,button{display:none}}
+</style>
+<link rel="stylesheet" href="../explorer-memberships.css">
+<link rel="stylesheet" href="../stream-tour.css?v=directory">
+<script defer src="../stream-tour.js?v=directory"></script>
+<script defer src="explorer.js?v=directory"></script>
+</head>
+<body>
+<header>
+<div class="membership-bar">
+  <div class="membership-inner" role="navigation" aria-label="Subscriptions in header">
+    <span class="membership-label">SuccessLabs Academy</span>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" data-tier="diamond" aria-label="Join Diamond Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/></svg><span>Join Diamond<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" data-tier="gold" aria-label="Join Gold Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l3-5h6l3 5 3 7H3zM6 10h12M12 2v2M20 5l-2 2"/></svg><span>Join Gold<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" data-tier="silver" aria-label="Join Silver Membership"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7M12 6v6M9 9h6"/></svg><span>Join Silver<span class="membership-detail"> Membership</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+  </div>
+</div>
+ <div class="brand"><div><small>Lab 09 · Support</small><h1>SAP Spend Management AMS Support Component Explorer</h1></div>
+ <blockquote>“Follow the spend process to the system that owns the issue.”</blockquote>
+ <div class="identity"><img src="../SAP-SuccessFactors-Component-Master/successlabs-academy-logo.png" alt="SuccessLabs Academy"><span>Architecting experiences for a better world.</span></div></div>
+ <div id="track" aria-hidden="true"><div id="progress"></div></div>
+</header>
+<div class="shell">
+ <nav id="streams" aria-label="Procurement pathways" hidden></nav>
+ <main>
+  <div class="row">
+   <button id="toggle" type="button" aria-controls="streams" aria-expanded="false">PROC01–PROC12</button>
+   <a class="download" href="SAP-Spend-Management-Master-Components.csv" download>Download CSV</a>
+   <a class="download" href="SAP-Spend-Management-Component-Master.xlsx" download>Download Excel</a>
+   <a href="Source-Verification-Registry.csv" download>Source registry</a>
+   <a href="../SAP-SuccessFactors-Component-Master/">HR Explorer</a>
+   <a href="../SAP-Customer-Experience-Component-Master/">CX Explorer</a>
+   <a href="../SAP-Financial-Management-Component-Master/">Finance Explorer</a>
+  </div>
+  <p id="metrics">Loading SAP Procurement components…</p>
+  <p>Public SAP evidence confirms the published codes. Use the failing process and deployment edition to select the component in SAP for Me. The portfolio references below include related spend areas.</p>
+  <details><summary>SAP portfolio and architecture references</summary><div id="portfolio"></div></details>
+  <div class="fields">
+   <label>Search<input id="query" type="search" placeholder="Component, product or description"></label>
+   <label>SAP product<select id="product"><option value="">All products and runtime layers</option></select></label>
+  </div>
+  <div id="scenario"></div><p id="result" role="status"></p><div id="component-tour" role="navigation" aria-label="Component walkthrough" hidden>
+    <button type="button" id="tour-previous">Previous component</button>
+    <span id="tour-position" role="status"></span>
+    <button type="button" id="tour-next">Next component</button>
+    <button type="button" id="tour-restart" hidden>Restart walkthrough</button>
+    <button type="button" id="tour-directory-open" aria-haspopup="dialog">View all components</button>
+  </div>
+  <div id="components"></div>
+ </main>
+</div>
+<footer class="membership-bar membership-footer">
+  <div class="membership-inner" role="navigation" aria-label="Subscriptions in footer">
+    <span class="membership-label">Turn Learning into Career Mastery</span>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acddf11e7fb7ec634b9b08a" data-tier="diamond" aria-label="Join Diamond Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l4-5h10l4 5-9 11zM3 9h18M7 4l5 16 5-16"/></svg><span>Join Diamond<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acdde57b1df6a998599d4c1" data-tier="gold" aria-label="Join Gold Certification"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l3-5h6l3 5 3 7H3zM6 10h12M12 2v2M20 5l-2 2"/></svg><span>Join Gold<span class="membership-detail"> Certification</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+    <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" data-tier="silver" aria-label="Join Silver Membership"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7M12 6v6M9 9h6"/></svg><span>Join Silver<span class="membership-detail"> Membership</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
+  </div>
+</footer>
+<dialog id="tour-directory" aria-labelledby="tour-directory-title">
+  <div class="tour-directory-heading">
+    <h2 id="tour-directory-title">Pathway components</h2>
+    <form method="dialog"><button type="submit" autofocus>Close</button></form>
+  </div>
+  <ol id="tour-directory-list"></ol>
+</dialog>
+</body>
+</html>
