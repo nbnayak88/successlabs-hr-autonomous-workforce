@@ -89,7 +89,7 @@ async function load() {
     const pathway = pathways.find(row => row[0] === selected);
     if (pathway) scenario.append(element('p', pathway[2]), element('p', pathway[3]), link('Learning Township pathway', pathway[5]));
     byId('result').textContent = matches.length + ' matching components.';
-    byId('components').replaceChildren(...tour.items(matches, Boolean(selected), reset).map(componentView));
+    byId('components').replaceChildren(...tour.items(matches, selected, reset, components).map(componentView));
     for (const [key, button] of buttons) button.setAttribute('aria-current', String(key === selected));
     progress();
   }

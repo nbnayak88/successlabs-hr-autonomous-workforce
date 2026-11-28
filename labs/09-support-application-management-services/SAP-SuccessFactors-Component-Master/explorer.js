@@ -152,7 +152,7 @@ async function load() {
       (!streamSelect.value || item.streams?.includes(streamSelect.value)) &&
       (!lifecycle.value || item.lifecycle === lifecycle.value) &&
       (!verification.value || item.verification === verification.value));
-    const displayed = tour.items(filtered, Boolean(streamSelect.value), reset);
+    const displayed = tour.items(filtered, streamSelect.value, reset, data.components);
     const visible = new Set(displayed.map(item => item.code));
     const children = new Map();
     const roots = [];

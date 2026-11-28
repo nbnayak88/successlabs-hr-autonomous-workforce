@@ -21,9 +21,9 @@ p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(-
 @media print{header{position:static}#track,nav,button{display:none}}
 </style>
 <link rel="stylesheet" href="../explorer-memberships.css">
-<link rel="stylesheet" href="../stream-tour.css?v=components">
-<script defer src="../stream-tour.js?v=components"></script>
-<script defer src="explorer.js?v=components"></script>
+<link rel="stylesheet" href="../stream-tour.css?v=directory">
+<script defer src="../stream-tour.js?v=directory"></script>
+<script defer src="explorer.js?v=directory"></script>
 </head>
 <body>
 <header>
@@ -61,6 +61,8 @@ p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(-
     <button type="button" id="tour-previous">Previous component</button>
     <span id="tour-position" role="status"></span>
     <button type="button" id="tour-next">Next component</button>
+    <button type="button" id="tour-restart" hidden>Restart walkthrough</button>
+    <button type="button" id="tour-directory-open" aria-haspopup="dialog">View all components</button>
   </div>
   <div id="components"></div>
  </main>
@@ -73,5 +75,12 @@ p{margin:.6rem 0} article,details{background:var(--white);border:1px solid var(-
     <a href="https://hub.successlabsacademy.com/web/checkout/6acddceafab478f3ec7968de" data-tier="silver" aria-label="Join Silver Membership"><svg class="membership-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 7 6-3 6 3-2-7M12 6v6M9 9h6"/></svg><span>Join Silver<span class="membership-detail"> Membership</span></span><span class="membership-arrow" aria-hidden="true">↗</span></a>
   </div>
 </footer>
+<dialog id="tour-directory" aria-labelledby="tour-directory-title">
+  <div class="tour-directory-heading">
+    <h2 id="tour-directory-title">Pathway components</h2>
+    <form method="dialog"><button type="submit" autofocus>Close</button></form>
+  </div>
+  <ol id="tour-directory-list"></ol>
+</dialog>
 </body>
 </html>

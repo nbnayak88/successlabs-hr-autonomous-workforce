@@ -10,3 +10,27 @@
 #component-tour button:last-child:not(:disabled) { background: var(--green); color: white; }
 #tour-position { white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media print { #component-tour { display: none; } }
+#tour-directory-open { margin-inline-start: auto; }
+#tour-directory {
+  width: min(46rem, calc(100% - 2rem));
+  max-height: min(76vh, 42rem);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  color: var(--ink);
+  background: var(--paper);
+}
+#tour-directory::backdrop { background: hsl(150 25% 12% / .48); }
+.tour-directory-heading {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .65rem 1rem;
+  background: var(--mint);
+}
+.tour-directory-heading h2 { margin: 0; font-size: 1rem; }
+#tour-directory-list { margin: .5rem 0; padding: 0 1rem 0 2.5rem; }
+#tour-directory-list li { padding: .45rem .15rem; overflow-wrap: anywhere; }
