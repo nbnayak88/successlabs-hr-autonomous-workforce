@@ -1,4 +1,25 @@
 Component,Description from SAP evidence,Product,Routing context,Academy stream,Primary SAP source
+CA-FLP-EXT-PCE-JOULE,SAP S/4 HANA Private Cloud Joule Capabilities,SAP Joule and S/4HANA,Shared Joule route. Verify finance use case and deployment edition.,FI11,https://userapps.support.sap.com/sap/support/knowledge/en/3722780
+CA-GTF-ANA-CNT-BPP,SAP Best Practices for analytics with SAP S/4HANA,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2748973
+CA-GTF-CSC,Country/Region -Specific Application Interface Objects,SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2373395
+CA-GTF-CSC-EDO,Electronic Document Processing Framework,SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/3568654
+CA-GTF-SB-S4H-DT,SAP Smart Business S4H - Design Time,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2958895
+CA-GTF-SB-S4H-SAC,SAP S4H embedded SAC UI integration,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2958895
+CA-JOULE,Joule,SAP Joule and S/4HANA,Shared Joule route. Verify finance use case and deployment edition.,FI11,https://userapps.support.sap.com/sap/support/knowledge/en/3643571
+CA-JOULE-CONSULT,"Consulting for Joule license, onboarding & general support.",SAP Joule and S/4HANA,Shared Joule route. Verify finance use case and deployment edition.,FI11,https://userapps.support.sap.com/sap/support/knowledge/en/3733573
+CA-JOULE-PRV,Provisioning,SAP Joule and S/4HANA,Shared Joule route. Verify finance use case and deployment edition.,FI11,https://userapps.support.sap.com/sap/support/knowledge/en/3743603
+CO-FIO-PA,Margin Analysis,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3706714
+CO-FIO-SAC-PL,SAC Planning Content,SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/2748973
+CO-OM,Overhead Cost Controlling,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3611359
+CO-PA,Profitability Analysis,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/2687681
+CO-PA-IS,Information System,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3516936
+CO-PA-IS-2CL,Information System (Public Cloud),SAP S/4HANA Controlling,Public Cloud component,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3516936
+CO-PC-OBJ,Cost Object Controlling,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3308438
+CO-PC-OBJ-2CL,Cost Object Controlling (Public Cloud),SAP S/4HANA Controlling,Public Cloud component,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3772499
+FI-AA,Asset Accounting,SAP S/4HANA Asset Accounting,Verify product and edition in SAP for Me,FI08,https://userapps.support.sap.com/sap/support/knowledge/en/2367779
+FI-AA-AA-A,Master Data,SAP S/4HANA Asset Accounting,Verify product and edition in SAP for Me,FI08,https://userapps.support.sap.com/sap/support/knowledge/en/3610286
+FI-AA-AA-E,Periodic Posting,SAP S/4HANA Asset Accounting,Verify product and edition in SAP for Me,FI08,https://userapps.support.sap.com/sap/support/knowledge/en/2495646
+FI-AA-IS,Information System,SAP S/4HANA Asset Accounting,Verify product and edition in SAP for Me,FI08,https://userapps.support.sap.com/sap/support/knowledge/en/2495646
 FI-AP,Accounts Payable,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/651d8af3ea974ad1a4d74449122c620e/4d3818c3010c2303e10000000a15822b.html
 FI-AP-AP-A,Posting/Clearing/Special General Ledger,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/1664274
 FI-AP-AP-B,"Payment Progam / Payment transfer (DE, JP, US)",SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2481087
@@ -6,14 +27,31 @@ FI-AP-AP-B-2CL,"Payment Progam / Payment transfer (DE, JP, US) (Public Cld)",SAP
 FI-AP-AP-B1,"Payment transfer (w/o DE, US)",SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
 FI-AP-AP-H,Bill of exchange,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2842983
 FI-AP-AP-N-2CL,Master Data (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3419853
-FI-AP-AP-Q,Withholding Tax (Calculation),SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3444792
+FI-AP-AP-Q,Withholding Tax (Calculation),SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,"FI02, FI04",https://userapps.support.sap.com/sap/support/knowledge/en/3444792
+FI-AP-AP-Q1,Withholding Tax (Reporting),SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2492984
+FI-AR-AR-G-2CL,Closing Operations / Period-End (Public Cloud),SAP S/4HANA Revenue Operations,Public Cloud component,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3110902
+FI-AR-AR-J,Integration/Accounting Interface,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/1575749
+FI-AR-AR-J-2CL,Integration/Accounting Interface (Public Cloud),SAP S/4HANA Revenue Operations,Public Cloud component,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3597226
+FI-AR-AR-Q,Withholding Tax (Calculation),SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2492984
+FI-AR-AR-Q1,Withholding Tax (Reporting),SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2492984
 FI-BL-PT-FO-2CL,payment forms (Public Cloud),SAP S/4HANA Bank Accounting,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2820453
+FI-CA,Contract Accounts Receivable and Payable,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3669914
+FI-CF-AC,Replication of FI Postings,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-APR,Central Payment,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-CO,Replication of CO Internal Postings,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-EX,Central Finance-External Interface non-SAP systems,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-INF,"Infrastructure, Tools, Mapping Framework",SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-OBJ,Replication of Cost Objects,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
+FI-CF-PS,Replication of WBS Elements to Central Finance,SAP Central Finance,Verify product and edition in SAP for Me,FI12,https://userapps.support.sap.com/sap/support/knowledge/en/2870537
 FI-FIO-AP,Fiori UI for Accounts Payable,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
 FI-FIO-AP-2CL,Fiori UI for Accounts Payable (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
 FI-FIO-AP-PAY,Payment Apps,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
 FI-FIO-AP-PAY-2CL,Payment Apps (Public Cloud),SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2671183
 FI-FIO-AP-TRA,Transaction Apps,SAP S/4HANA Accounts Payable,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3742746
 FI-FIO-AP-TRA-2CL,Transaction Apps: Public Cloud,SAP S/4HANA Accounts Payable,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/2728709
+FI-FIO-AR,Fiori UI for Accounts Receivable,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2694413
+FI-FIO-AR-2CL,Fiori UI for Accounts Receivable (Public Cloud),SAP S/4HANA Revenue Operations,Public Cloud component,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2694413
+FI-FIO-AR-TRA-2CL,Transaction Apps: Public Cloud,SAP S/4HANA Revenue Operations,Public Cloud component,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3590996
 FI-FIO-GL,Fiori UI for General Ledger Accounting,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2639713
 FI-FIO-GL-2CL,Fiori UI for General Ledger Accounting (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
 FI-FIO-GL-HIE,Hierarchy Applications in General Ledger,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3709872
@@ -28,9 +66,15 @@ FI-GL-GL,Basic Functions,SAP S/4HANA General Ledger,Verify product and edition i
 FI-GL-GL-2CL,Basic Functions (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3530183
 FI-GL-GL-A,Posting/Clearing,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/1664274
 FI-GL-GL-A-2CL,Posting/Clearing (Public Cloud),SAP S/4HANA General Ledger,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3427539
+FI-GL-GL-F,Value Added Tax (VAT),SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/1727802
+FI-GL-GL-F-2CL,Value Added Tax (VAT) (Public Cloud),SAP S/4HANA Tax and Compliance,Public Cloud component,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/3285760
+FI-GL-GL-F1,Deferred Tax (Country Specific),SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2492984
 FI-GL-GL-G,Closing Operations / Period-End,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/1967927
 FI-GL-GL-W,Preliminary Posting/Workflow,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2893431
 FI-GL-IS,Information System,SAP S/4HANA General Ledger,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/2623027
+FI-LOC-FI-US-WHT,Withholding Taxes,SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2492984
+FI-RA,Revenue Accounting,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2504924
+FI-RA-IP,Revenue Accounting Inbound Processing,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2504924
 FIN-CS,S/4HANA for Group Reporting,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3412034
 FIN-CS-COR,"S/4HANA Financial Consolidation, Core Processing",SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3460164
 FIN-CS-COR-2CL,"S/4HANA Financial Consolidation, Core Processing (Publ Cld)",SAP S/4HANA Group Reporting,Public Cloud component,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3592086
@@ -41,6 +85,43 @@ FIN-CS-COR-DT-RUJ,Release Universal Journals,SAP S/4HANA Group Reporting,Verify 
 FIN-CS-COR-RCL,Reclassification,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3337891
 FIN-CS-ICR,S/4HANA Intercompany Matching and Reconciliation,SAP S/4HANA Group Reporting,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3380734
 FIN-FIO-FCC,Advanced Financial Closing,SAP Advanced Financial Closing,Verify product and edition in SAP for Me,FI01,https://userapps.support.sap.com/sap/support/knowledge/en/3272716
+FIN-FSCM-CLM,SAP Cash Management,SAP S/4HANA Treasury and Cash,Verify product and edition in SAP for Me,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/2580031
+FIN-FSCM-CLM-2CL,Cash Management (Public Cloud),SAP S/4HANA Treasury and Cash,Public Cloud component,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/3679016
+FIN-FSCM-CR,Credit Management,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2576445
+FIN-FSCM-CR-2CL,Credit Management (Public Cloud),SAP S/4HANA Revenue Operations,Public Cloud component,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3676774
+FIN-FSCM-FQM,One Exposure,SAP S/4HANA Treasury and Cash,Verify product and edition in SAP for Me,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/2580031
+FIN-FSCM-TRM,Treasury and Risk Management,SAP S/4HANA Treasury and Cash,Verify product and edition in SAP for Me,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/3301541
+FIN-FSCM-TRM-2CL,Treasury and Risk Management (Public Cloud),SAP S/4HANA Treasury and Cash,Public Cloud component,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/3433953
+FIN-FSCM-TRM-TM,Transaction Manager,SAP S/4HANA Treasury and Cash,Verify product and edition in SAP for Me,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/2184814
+FIN-FSCM-TRM-TM-TR,Transaction Management,SAP S/4HANA Treasury and Cash,Verify product and edition in SAP for Me,FI05,https://userapps.support.sap.com/sap/support/knowledge/en/3405248
+FIN-MIG-AA,Data migration for Asset Accounting,SAP S/4HANA Asset Accounting,Verify product and edition in SAP for Me,FI08,https://userapps.support.sap.com/sap/support/knowledge/en/3716484
+FIN-UA,Universal Allocations,SAP S/4HANA Controlling,Verify product and edition in SAP for Me,FI07,https://userapps.support.sap.com/sap/support/knowledge/en/3779254
+GRC-ACP,GRC Access Control Plug-In,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-AUD,GRC Audit Management,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-BIS,Business Integrity Screening,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-IAG,SAP Cloud Identity Access Governance,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2790218
+GRC-PCP,GRC Process Control Plug-in,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-RM,GRC Risk Management,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-SAC,SAP Access Control,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-SAC-ARA,Access Risk Analysis,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2075358
+GRC-SAC-ARQ,Access Request,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2075358
+GRC-SAC-BRM,Business Role Management,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2075358
+GRC-SAC-EAM,Emergency Access Management,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2075358
+GRC-SAC-UAR,User Access Review,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/3290533
+GRC-SAC-WF,Workflow,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2507494
+GRC-SPC,SAP Process Control,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2423800
+GRC-SPC-AC,Automated Controls,"SAP Governance, Risk and Compliance",Verify product and edition in SAP for Me,FI09,https://userapps.support.sap.com/sap/support/knowledge/en/2075358
+LOD-ANA,SAP Analytics Cloud (SAC),SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/3776358
+LOD-ANA-BI,"Business Intelligence Functionality, Analytic Models",SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2703876
+LOD-ANA-BR,SAC Boardroom,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2548960
+LOD-ANA-DAN,SAC Data Analyzer,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/3540917
+LOD-ANA-JOB,SAC job management,SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/3515100
+LOD-ANA-ML,SAC Modelling,SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/2871529
+LOD-ANA-ML-DI,"Data Integration, Data Export API, Data Import API",SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/2748973
+LOD-ANA-OEM,Embedded usage of SAP Analytics Cloud,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/2958895
+LOD-ANA-PL,Planning,SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/2548960
+LOD-ANA-PL-AF,Advanced Formulas,SAP Analytics Cloud Planning,Verify product and edition in SAP for Me,FI06,https://userapps.support.sap.com/sap/support/knowledge/en/3146123
+LOD-ANA-TAB,Table,SAP Analytics Cloud and Embedded Analytics,Verify product and edition in SAP for Me,FI10,https://userapps.support.sap.com/sap/support/knowledge/en/3683508
 MM-IV-CA,G/L Clearing Account Maintenance,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
 MM-IV-GF-EDI-2CL,Electronic Data Interchange (Public Cloud),SAP S/4HANA Logistics Invoice Verification,Public Cloud component,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3488292
 MM-IV-GF-ES,Enterprise Services in Invoice Verification,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3168881
@@ -53,3 +134,10 @@ MM-IV-LIV-CON,Consignment Settlement,SAP S/4HANA Logistics Invoice Verification,
 MM-IV-LIV-CRE,Entry MIRO,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
 MM-IV-LIV-IC,Intercompany Processes,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3750969
 MM-IV-LIV-PP,Preliminary Posting,SAP S/4HANA Logistics Invoice Verification,Verify product and edition in SAP for Me,FI02,https://userapps.support.sap.com/sap/support/knowledge/en/3116897
+SD-BF-TX,Taxes,SAP S/4HANA Tax and Compliance,Verify product and edition in SAP for Me,FI04,https://userapps.support.sap.com/sap/support/knowledge/en/2373395
+SD-BIL,Billing,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3546287
+SD-BIL-CA,Release of Billing Documents to Accounting,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/1575749
+SD-BIL-GF,Basic Functions,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3546287
+SD-BIL-IV,Processing Billing Documents,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/3546287
+SD-BIL-IV-PC,Payment Cards,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2414007
+SD-BIL-RA,SD Integration Revenue Accounting & Reporting,SAP S/4HANA Revenue Operations,Verify product and edition in SAP for Me,FI03,https://userapps.support.sap.com/sap/support/knowledge/en/2504924

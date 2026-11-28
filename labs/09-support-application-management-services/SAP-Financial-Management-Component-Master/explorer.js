@@ -62,7 +62,7 @@ async function load() {
   const response = await fetch('components.json');
   if (!response.ok) throw new Error('Unable to retrieve components');
   const {components, pathways, portfolio, date} = await response.json();
-  byId('metrics').textContent = components.length + ' unique SAP-public codes · 2 Finance pathways · Verified ' + date + ' IST';
+  byId('metrics').textContent = components.length + ' unique SAP-public codes · 12 Finance pathways · Verified ' + date + ' IST';
   for (const [section, title, url, description] of portfolio) {
     const row = element('p');
     row.append(element('strong', section + ' · '), link(title, url), element('span', ' · ' + description));
