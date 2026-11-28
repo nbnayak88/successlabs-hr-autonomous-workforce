@@ -1,5 +1,5 @@
 :root {
-  --membership-bar-height: 3rem;
+  --membership-bar-height: 3.5rem;
   --membership-footer-height: calc(var(--membership-bar-height) + env(safe-area-inset-bottom, 0px));
 }
 
@@ -14,7 +14,7 @@ body { padding-bottom: var(--membership-footer-height); }
   min-height: var(--membership-bar-height);
   padding: 0 .5rem;
   border-top: 1px solid var(--line);
-  background: var(--paper);
+  background: var(--mint);
 }
 
 .membership-bar a {
@@ -25,13 +25,21 @@ body { padding-bottom: var(--membership-footer-height); }
   min-width: 4.25rem;
   padding: 0 .65rem;
   color: var(--ink);
-  font-size: .78rem;
+  font-size: clamp(.78rem, 2.8vw, .95rem);
   font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: .15em;
+  border-radius: .5rem;
+  border: 1px solid hsl(148 28% 42%);
+  text-decoration: none;
+  white-space: nowrap;
 }
 
-.membership-bar a:hover { background: var(--mint); }
+.membership-bar a[data-tier="silver"] { background: hsl(210 22% 95%); color: hsl(215 37% 20%); }
+.membership-bar a[data-tier="gold"] { background: hsl(45 90% 80%); color: hsl(36 78% 14%); }
+.membership-bar a[data-tier="diamond"] { background: hsl(149 46% 23%); color: white; }
+.membership-bar a:hover { text-decoration: underline; }
+@media (max-width: 390px) {
+  .membership-bar a { padding-inline: .35rem; min-width: 0; }
+}
 
 .membership-footer {
   position: fixed;
