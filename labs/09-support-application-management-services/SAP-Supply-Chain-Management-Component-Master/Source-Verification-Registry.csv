@@ -1,0 +1,288 @@
+Component,SAP source description,SAP source URL
+APM-AH-RLS,"Rules (Scheduled, Calculation, Aggregation), Rules Editor",https://userapps.support.sap.com/sap/support/knowledge/en/3374894
+APM-APL-IM,Integration Monitor,https://userapps.support.sap.com/sap/support/knowledge/en/3433197
+APM-APL-IM,Integration Monitor,https://userapps.support.sap.com/sap/support/knowledge/en/3562414
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3717173
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3776444
+CA-JOULE-BAI,Component for AI package activation and BAI issues.,https://userapps.support.sap.com/sap/support/knowledge/en/3688878
+CA-JOULE-BAI,Component for AI package activation and BAI issues.,https://userapps.support.sap.com/sap/support/knowledge/en/3689440
+CA-JOULE-CONSULT,"Consulting for Joule license, onboarding & general support.",https://userapps.support.sap.com/sap/support/knowledge/en/3691838
+CA-QIE,Quality Inspection Engine,https://userapps.support.sap.com/sap/support/knowledge/en/2861813
+CEC-SRV-FSM-ADM,FSM System Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3581926
+CEC-SRV-FSM-ADM,FSM System Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3737806
+CEC-SRV-FSM-API,FSM API,https://userapps.support.sap.com/sap/support/knowledge/en/3731956
+CEC-SRV-FSM-ERP,FSM Connector for SAP ERP,https://userapps.support.sap.com/sap/support/knowledge/en/3322779
+CEC-SRV-FSM-ERP,FSM Connector for SAP ERP,https://userapps.support.sap.com/sap/support/knowledge/en/3460111
+CEC-SRV-FSM-ERP,FSM Connector for SAP ERP,https://userapps.support.sap.com/sap/support/knowledge/en/3641598
+CEC-SRV-FSM-ERP,FSM Connector for SAP ERP,https://userapps.support.sap.com/sap/support/knowledge/en/3705075
+CEC-SRV-FSM-MDM,FSM Master Data Management,https://userapps.support.sap.com/sap/support/knowledge/en/3737806
+CEC-SRV-FSM-PD,FSM Planning and Dispatching,https://userapps.support.sap.com/sap/support/knowledge/en/3322779
+CEC-SRV-FSM-S4H,Integration of S/4HANA to FSM,https://userapps.support.sap.com/sap/support/knowledge/en/3460111
+CEC-SRV-FSM-S4H,Integration of S/4HANA to FSM,https://userapps.support.sap.com/sap/support/knowledge/en/3705075
+CEC-SRV-FSM-SH,FSM Shell Host,https://userapps.support.sap.com/sap/support/knowledge/en/3692329
+CRM-S4-INT-FSM,S4CRM: Service Integration with Field Service Mgmt,https://userapps.support.sap.com/sap/support/knowledge/en/3460111
+CRM-S4-INT-FSM,S4CRM: Service Integration with Field Service Mgmt,https://userapps.support.sap.com/sap/support/knowledge/en/3705075
+LE-WM,Warehouse Management (for Extended WM please use SCM-EWM*),https://userapps.support.sap.com/sap/support/knowledge/en/3307988
+LE-WM-MD,Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3307988
+LO-MD-BOM,Bills of Material,https://userapps.support.sap.com/sap/support/knowledge/en/2502948
+LO-MD-BOM,Bills of Material,https://userapps.support.sap.com/sap/support/knowledge/en/3212531
+LO-MD-BOM,Bills of Material,https://userapps.support.sap.com/sap/support/knowledge/en/3369345
+LO-MD-BOM-2CL,Bills of Material (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/2788201
+LO-MD-BOM-2CL,Bills of Material (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3767381
+LOD-HCI-DS,HANA Cloud Integration for Data Services,https://userapps.support.sap.com/sap/support/knowledge/en/2671925
+LOD-HCI-DS,HANA Cloud Integration for Data Services,https://userapps.support.sap.com/sap/support/knowledge/en/3433807
+LOD-HCI-DS,HANA Cloud Integration for Data Services,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+MFG-DM-CFG,Manufacturing Configurations,https://userapps.support.sap.com/sap/support/knowledge/en/3590073
+MFG-DM-CFG,Manufacturing Configurations,https://userapps.support.sap.com/sap/support/knowledge/en/3799745
+MFG-DM-MA-PP,Production process,https://userapps.support.sap.com/sap/support/knowledge/en/3503191
+MFG-DM-ME-INT,Manufacturing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3339285
+MFG-DM-ME-INT,Manufacturing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3650163
+MFG-DM-ME-INT,Manufacturing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3676619
+MFG-DM-ME-INT,Manufacturing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3723390
+MFG-DM-ME-INT,Manufacturing Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3753467
+MFG-DM-ME-MD,Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3339285
+MFG-DM-ME-PRD,Production Activities,https://userapps.support.sap.com/sap/support/knowledge/en/3656204
+PLM-CR,Change Record,https://userapps.support.sap.com/sap/support/knowledge/en/3720833
+PLM-CR-2CL,Change Record (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3767381
+PLM-FIO-BOM,Fiori UI for Material BOM,https://userapps.support.sap.com/sap/support/knowledge/en/2788201
+PLM-FIO-BOM,Fiori UI for Material BOM,https://userapps.support.sap.com/sap/support/knowledge/en/3369345
+PLM-WUI-OBJ-ECN,Engineering Change Number,https://userapps.support.sap.com/sap/support/knowledge/en/2502948
+PM-CNT-2CL,S/4HANA Plant Maintenance Content (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/2960725
+PM-FIO,Fiori User Interface (UI) for PM,https://userapps.support.sap.com/sap/support/knowledge/en/2960725
+PM-FIO,Fiori User Interface (UI) for PM,https://userapps.support.sap.com/sap/support/knowledge/en/3730053
+PM-FIO-2CL,Fiori User Interface (UI) for PM (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3495202
+PM-FIO-WOC-2CL,Fiori UI for PM Maintenance Processing (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/2960725
+PM-INT-FSM,Asset Mgmt Integration with Field Service Mgmt,https://userapps.support.sap.com/sap/support/knowledge/en/3645071
+PM-INT-FSM,Asset Mgmt Integration with Field Service Mgmt,https://userapps.support.sap.com/sap/support/knowledge/en/3705075
+PM-PRM,Preventive Maintenance,https://userapps.support.sap.com/sap/support/knowledge/en/2480222
+PM-PRM-MP,Maintenance Plans,https://userapps.support.sap.com/sap/support/knowledge/en/1613261
+PM-PRM-MP,Maintenance Plans,https://userapps.support.sap.com/sap/support/knowledge/en/2157786
+PM-PRM-MP,Maintenance Plans,https://userapps.support.sap.com/sap/support/knowledge/en/2502620
+PM-PRM-MP,Maintenance Plans,https://userapps.support.sap.com/sap/support/knowledge/en/2522588
+PM-PRM-MP-2CL,Maintenance Plans (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/2502620
+PM-WOC-MN,Maintenance Notifications,https://userapps.support.sap.com/sap/support/knowledge/en/2502620
+PM-WOC-MN-PAM,Pool Asset Management,https://userapps.support.sap.com/sap/support/knowledge/en/2549292
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/1613261
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/1644457
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/2157786
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/2502620
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/2522588
+PM-WOC-MO,Maintenance Orders,https://userapps.support.sap.com/sap/support/knowledge/en/2549292
+PM-WOC-MO-2CL,Maintenance Orders (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/2549292
+PM-WOC-MO-MAT,"Stock material, bills of material, availability check",https://userapps.support.sap.com/sap/support/knowledge/en/1644457
+PP-SFC,Production Orders,https://userapps.support.sap.com/sap/support/knowledge/en/3693554
+PP-SFC-2CL,Production Orders (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3693554
+QM-CA-MD,Basic Data for Quality Certificates,https://userapps.support.sap.com/sap/support/knowledge/en/3769263
+QM-FIO,Fiori apps for Quality Management,https://userapps.support.sap.com/sap/support/knowledge/en/2996549
+QM-IM,Quality Inspection,https://userapps.support.sap.com/sap/support/knowledge/en/2530939
+QM-IM,Quality Inspection,https://userapps.support.sap.com/sap/support/knowledge/en/2861813
+QM-IM,Quality Inspection,https://userapps.support.sap.com/sap/support/knowledge/en/3393599
+QM-IM,Quality Inspection,https://userapps.support.sap.com/sap/support/knowledge/en/3693554
+QM-IM,"Quality Inspection , QM , Quality Management",https://userapps.support.sap.com/sap/support/knowledge/en/3769263
+QM-IM-2CL,Quality Inspection (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3693554
+QM-IM-SM,Sample Management,https://userapps.support.sap.com/sap/support/knowledge/en/2996549
+QM-IM-UD,"Inspection Lot Completion , QM , Quality Management",https://userapps.support.sap.com/sap/support/knowledge/en/2502757
+QM-PT-BD-MM,Quality Related Material Master Settings,https://userapps.support.sap.com/sap/support/knowledge/en/3573912
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
+SBN-AN,SAP Business Network for Procurement & Supply Chain,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3178028
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3178808
+SBN-AN-SCC,SAP Ariba Supply Chain Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3187514
+SBN-AN-SCC-FUL,Supply Chain Collaboration - Fulfillment,https://userapps.support.sap.com/sap/support/knowledge/en/3621159
+SBN-AN-SCC-OC,Supply Chain Collaboration - Order Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3184957
+SBN-AN-SCC-OC,Supply Chain Collaboration - Order Collaboration,https://userapps.support.sap.com/sap/support/knowledge/en/3634330
+SBN-AN-TPO,Registration & Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3178028
+SCM-APO-PPS-SYP,Production Planning Integration with SAP IBP,https://userapps.support.sap.com/sap/support/knowledge/en/3691185
+SCM-BAS-LDD,"Lane, Distance and Duration Determination",https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+SCM-EWM-CNT,S/4HANA Best Practices for EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-DLP,Delivery Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-DLP,Delivery Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-DLP-BF,Basic Functions/Services,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-DLP-SF-ID,Inbound Delivery,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-DLP-SF-OD,Outbound Delivery,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-DLP-SF-ST,Stock Transfers/Posting Changes,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-DLP-UI,User Interface,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-GM,Goods Movements,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-IF,Interfaces,https://userapps.support.sap.com/sap/support/knowledge/en/3026221
+SCM-EWM-IF,Interfaces,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-IF-2CL,Interfaces (Public Cloud),https://userapps.support.sap.com/sap/support/knowledge/en/3714401
+SCM-EWM-IF-ERP,Interface ERP,https://userapps.support.sap.com/sap/support/knowledge/en/2557754
+SCM-EWM-IF-MIG,Interface Migration from LE-WM,https://userapps.support.sap.com/sap/support/knowledge/en/3307988
+SCM-EWM-IF-TM,Interface TM,https://userapps.support.sap.com/sap/support/knowledge/en/3453866
+SCM-EWM-IF-TM,Interface TM,https://userapps.support.sap.com/sap/support/knowledge/en/3551519
+SCM-EWM-MD,Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-MON,Monitoring,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-MON-CHM,Check-Monitor,https://userapps.support.sap.com/sap/support/knowledge/en/3082351
+SCM-EWM-MON-PI,Physical Inventory,https://userapps.support.sap.com/sap/support/knowledge/en/3026221
+SCM-EWM-PI,Physical Inventory,https://userapps.support.sap.com/sap/support/knowledge/en/2557754
+SCM-EWM-PI,Physical Inventory,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-PI-DA,Difference Analyzer,https://userapps.support.sap.com/sap/support/knowledge/en/3026221
+SCM-EWM-PMR,Production Material Request,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-PRN,Printing,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-QM,Quality Management,https://userapps.support.sap.com/sap/support/knowledge/en/2861813
+SCM-EWM-QM,Quality Management,https://userapps.support.sap.com/sap/support/knowledge/en/3202391
+SCM-EWM-QM,Quality Management,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-QM-FUP,Follow-Up Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3202391
+SCM-EWM-RF,Radio Frequency Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-SR,Shipping and Receiving,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/2875030
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3026221
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3107746
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3311450
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3422029
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-EWM-WOP,Warehouse Order Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3724761
+SCM-EWM-WOP-BF,Basic Functions,https://userapps.support.sap.com/sap/support/knowledge/en/3082351
+SCM-EWM-WOP-BF-WTC,Warehouse Task Creation,https://userapps.support.sap.com/sap/support/knowledge/en/3639786
+SCM-IBP-ALT,Custom Alerts,https://userapps.support.sap.com/sap/support/knowledge/en/2969032
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2458697
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2511179
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2545243
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2735786
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2771095
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2798622
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2969032
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3325626
+SCM-IBP-ANA,Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3717490
+SCM-IBP-ANA-STO,Analytics Stories,https://userapps.support.sap.com/sap/support/knowledge/en/3476247
+SCM-IBP-ANA-STO,Analytics Stories,https://userapps.support.sap.com/sap/support/knowledge/en/3717490
+SCM-IBP-BF-NLI,Natural Language Interface,https://userapps.support.sap.com/sap/support/knowledge/en/3688878
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3683910
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3688878
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3689440
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3717173
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3727861
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3776444
+SCM-IBP-BF-NLI-JOU,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3791258
+SCM-IBP-DM-DS,Demand Sensing,https://userapps.support.sap.com/sap/support/knowledge/en/2910708
+SCM-IBP-DM-DS,Demand Sensing,https://userapps.support.sap.com/sap/support/knowledge/en/2914621
+SCM-IBP-DM-DS,Demand Sensing,https://userapps.support.sap.com/sap/support/knowledge/en/3461206
+SCM-IBP-DM-DS,Demand Sensing,https://userapps.support.sap.com/sap/support/knowledge/en/3461736
+SCM-IBP-DM-DS,Demand Sensing,https://userapps.support.sap.com/sap/support/knowledge/en/3467348
+SCM-IBP-DM-LCP,Lifecycle Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2910708
+SCM-IBP-DM-LCP,Lifecycle Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3461206
+SCM-IBP-DM-LCP,Lifecycle Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3461736
+SCM-IBP-DM-PRO,Promotions,https://userapps.support.sap.com/sap/support/knowledge/en/2910708
+SCM-IBP-DM-SEG,Segmentation,https://userapps.support.sap.com/sap/support/knowledge/en/2910708
+SCM-IBP-DM-SEG,Segmentation,https://userapps.support.sap.com/sap/support/knowledge/en/2914621
+SCM-IBP-DM-SEG,Segmentation,https://userapps.support.sap.com/sap/support/knowledge/en/3461206
+SCM-IBP-DM-SEG,Segmentation,https://userapps.support.sap.com/sap/support/knowledge/en/3461736
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/2910708
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/2914621
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/3461206
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/3461736
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/3523700
+SCM-IBP-DM-STF,Statistical Forecasting,https://userapps.support.sap.com/sap/support/knowledge/en/3731880
+SCM-IBP-INT-BPA,Integration of IBP Proc. Mgmt with SAP BPA in BTP,https://userapps.support.sap.com/sap/support/knowledge/en/3497800
+SCM-IBP-INT-DIJ,Data Integration Jobs App,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INT-ECC-OB,Order-Based Integration with ERP Add-on and S/4HANA Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/3461434
+SCM-IBP-INT-ECC-OB,Order-Based Integration with ERP Add-on and S/4HANA Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/3462434
+SCM-IBP-INT-ECC-OB,Order-Based Integration with ERP Add-on and S/4HANA Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-INT-ECC-TS,Time Series Integration with ERP Add-on and S/4HANA Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INT-ECC-TS,Time Series Integration with ERP Add-on and S/4HANA Add-on,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-INT-JAM,JAM Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3497800
+SCM-IBP-INT-ODT,IBP Master Data and Transactional Data API services,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INT-RTI,Real Time Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3462434
+SCM-IBP-INT-RTI,Real Time Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3691185
+SCM-IBP-INT-SDI,SDI-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2799038
+SCM-IBP-INT-SDI,SDI-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2815316
+SCM-IBP-INT-SDI,SDI-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3461434
+SCM-IBP-INT-SDI,SDI-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3462434
+SCM-IBP-INT-SDI-OUT,Order-Based Integration Outbound,https://userapps.support.sap.com/sap/support/knowledge/en/2911730
+SCM-IBP-INT-TS,Time-Series-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INT-TS,Time-Series-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3433807
+SCM-IBP-INT-TS,Time-Series-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3675523
+SCM-IBP-INT-TS,Time-Series-Based Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-INT-TS-DS,CPI-DS Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2671925
+SCM-IBP-INT-TS-DS,CPI-DS Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INT-TS-DS,CPI-DS Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3328572
+SCM-IBP-INT-TS-DS,CPI-DS Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3433807
+SCM-IBP-INT-TS-DS,CPI-DS Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-INT-TS-POP,Postprocessing for IBP Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2786926
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2475798
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2552230
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2673549
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3110444
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3342982
+SCM-IBP-INV,Inventory Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3428252
+SCM-IBP-MDS,Static Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3329108
+SCM-IBP-MDS,Static Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-IBP-RM-FH,Order-Based Finite Heuristic,https://userapps.support.sap.com/sap/support/knowledge/en/3389555
+SCM-IBP-RM-FH,Order-Based Finite Heuristic,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-IBP-RM-FH,Order-Based Finite Heuristic,https://userapps.support.sap.com/sap/support/knowledge/en/3717256
+SCM-IBP-RM-OPT,Order-Based Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/3389555
+SCM-IBP-RM-OPT,Order-Based Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-IBP-RM-PLG,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3329108
+SCM-IBP-RM-PLG,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3389555
+SCM-IBP-RM-PLG,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-IBP-RM-PLG,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3556220
+SCM-IBP-RM-POP,Postprocessing for Order-Based Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3462434
+SCM-IBP-RMU-PLG,Planning UIs,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-IBP-SUP,Supply,https://userapps.support.sap.com/sap/support/knowledge/en/2559389
+SCM-IBP-SUP,Supply,https://userapps.support.sap.com/sap/support/knowledge/en/2771051
+SCM-IBP-SUP,Supply,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-SUP-ALG,Algorithms,https://userapps.support.sap.com/sap/support/knowledge/en/2559389
+SCM-IBP-SUP-ALG,Algorithms,https://userapps.support.sap.com/sap/support/knowledge/en/2771051
+SCM-IBP-SUP-ALG,Algorithms,https://userapps.support.sap.com/sap/support/knowledge/en/3566716
+SCM-IBP-SUP-FH,Finite Heuristic,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-SUP-OPT,Supply Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/2559389
+SCM-IBP-SUP-OPT,Supply Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/2771051
+SCM-IBP-SUP-OPT,Supply Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/2802715
+SCM-IBP-SUP-OPT,Supply Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/2864173
+SCM-IBP-SUP-OPT,Supply Optimizer,https://userapps.support.sap.com/sap/support/knowledge/en/3791258
+SCM-IBP-SUP-TSS,TS Supply Settings App,https://userapps.support.sap.com/sap/support/knowledge/en/3701335
+SCM-IBP-TDS,OBP Planning Area and external keyfigures,https://userapps.support.sap.com/sap/support/knowledge/en/3451679
+SCM-S4H-INT-IBP,IBP Real Time Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3462434
+SCM-S4H-INT-IBP,IBP Real Time Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3691185
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3600214
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3650528
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3651378
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3664687
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3710250
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3762448
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3806938
+SUS-PFM-INT,Sustainability Footprint Management - Integration with S4,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-PFM-INT,Sustainability Footprint Management - Integration with S4,https://userapps.support.sap.com/sap/support/knowledge/en/3686846
+SUS-RDP,Responsible Design and Production,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-SCT,Sustainability Control Tower,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+TM-CF,Cross Functions,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-CP,Collaboration Portal,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FRA,Freight Agreement Management,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FRM,Freight Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FRM,Freight Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/2925368
+TM-FRM,Freight Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-FRM-FRO,Freight Order,https://userapps.support.sap.com/sap/support/knowledge/en/3551519
+TM-FRS,Freight Settlement,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FWA,Forwarding Agreement Management,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FWM,Forwarding Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-FWM,Forwarding Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-FWS,Forwarding Settlement,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/2618820
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/2925368
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/3453866
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/3551519
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/3630078
+TM-INT-EWM,TU-Based Integration with Extended Warehouse Management,https://userapps.support.sap.com/sap/support/knowledge/en/3830458
+TM-INT-LI,Logistics Integration - General,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-INT-LI,Logistics Integration - General,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-INT-LI,Logistics Integration - General,https://userapps.support.sap.com/sap/support/knowledge/en/3453866
+TM-INT-LI,Logistics Integration - General,https://userapps.support.sap.com/sap/support/knowledge/en/3630078
+TM-INT-LI-CS,Logistics Integration - Cross-System,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-INT-LI-EWM,Adv.-SR-Based Integration with EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3325427
+TM-INT-LI-EWM,Adv.-SR-Based Integration with EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3453866
+TM-INT-LI-EWM,Adv.-SR-Based Integration with EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3603847
+TM-INT-LI-EWM,Adv.-SR-Based Integration with EWM,https://userapps.support.sap.com/sap/support/knowledge/en/3659779
+TM-INT-LI-LE,Integration with Logistics Execution,https://userapps.support.sap.com/sap/support/knowledge/en/3325427
+TM-INT-LI-LE,Integration with Logistics Execution,https://userapps.support.sap.com/sap/support/knowledge/en/3551519
+TM-INT-LI-LE,Integration with Logistics Execution,https://userapps.support.sap.com/sap/support/knowledge/en/3603847
+TM-LOC,Localization,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-LOC,Localization,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-MD,Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-MD,Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-PLN,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2197051
+TM-PLN,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3309811
+TM-PLN-FU,Freight Unit,https://userapps.support.sap.com/sap/support/knowledge/en/3551519
+TM-PLN-FU-FUB,Freight Unit Building,https://userapps.support.sap.com/sap/support/knowledge/en/3630078
