@@ -160,11 +160,7 @@ async function load() {
       children.get(parent).push(item);
     }
     results.replaceChildren(...roots.map(item => componentView(item, children, modules, streams, Boolean(term || streamSelect.value))));
-    const crm = streamSelect.value.startsWith('CRM');
-    const coverage = crm ? (streams.get(streamSelect.value).count
-      ? ' SuccessFactors learning analogues for this CRM pathway.'
-      : ' This pathway uses a native CRM exercise in the CRM learning crosswalk.') : '';
-    const empty = lifecycle.value === 'Active' ? ' No code has verified current selectability.' : coverage;
+    const empty = lifecycle.value === 'Active' ? ' No code has verified current selectability.' : '';
     byId('result-count').textContent = filtered.length + ' matching entries.' + empty;
     updateProgress();
   }

@@ -1,5 +1,5 @@
 Component,Description,SuccessLabs Academy Streams
-BC-XI-CON-SUF,SuccessFactors Adapter,"HR12, BTM08, CRM12"
+BC-XI-CON-SUF,SuccessFactors Adapter,"HR12, BTM08"
 EP-WZ,SAP Build Work Zone,HR10
 EP-WZ-ADMIN-TOOLS,Deactivated. Use a specialized component based on the issue.,HR10
 EP-WZ-ONB,Onboarding for advanced edition,HR10
@@ -27,9 +27,9 @@ LOD-SF-ANA-ORD,Online Report Designer,HR09
 LOD-SF-ANA-PRV,Provisioning Changes,HR09
 LOD-SF-ANA-RCT,Report Centre,HR09
 LOD-SF-ANA-RCT-CAN,Report - Canvas,HR09
-LOD-SF-ANA-SAC,Stories in People Analytics,"HR09, BTM06, CRM09"
+LOD-SF-ANA-SAC,Stories in People Analytics,"HR09, BTM06"
 LOD-SF-ANA-SAC-ADM,"SF Admin configurations (Security Center, Provisioning)",HR09
-LOD-SF-ANA-SAC-QDS,"Query Designer - Filter, Calculated Column, Params","HR09, CRM09"
+LOD-SF-ANA-SAC-QDS,"Query Designer - Filter, Calculated Column, Params",HR09
 LOD-SF-CAL,Calibration Module,"HR03, HR05"
 LOD-SF-CAL-ADM,"Admin Tools, Permissions, Settings","HR03, HR05"
 LOD-SF-CAL-EML,"Emails, Notification & Alerts","HR03, HR05"
@@ -138,7 +138,7 @@ LOD-SF-EC-TMS,Time Sheet,HR08
 LOD-SF-EC-TMS-OBJ,"Object Configuration - TRP, TP, WS, TT, TRM",HR08
 LOD-SF-EC-TMS-TV,"Time Valuation - Collectors, Groups, In Lieu, AA2",HR08
 LOD-SF-EC-TMS-UI,"UI - Errors, Trace, RBP, Permissions, Status",HR08
-LOD-SF-EC-WFL,Workflows,"HR01, CRM08"
+LOD-SF-EC-WFL,Workflows,HR01
 LOD-SF-EP,People Profile,HR10
 LOD-SF-EP-ADM,Roles & Permission / Directory search,HR10
 LOD-SF-EP-BCI,BCUI & Data Model (XML) Configuration,HR10
@@ -158,16 +158,16 @@ LOD-SF-INT,Integrations,"HR12, BTM08"
 LOD-SF-INT-API,API & Adhoc API Framework,"HR12, BTM08"
 LOD-SF-INT-BPI,Dell & Boomi Infrastructure,"HR12, BTM08"
 LOD-SF-INT-CE,Compound Employee API,"HR12, BTM08"
-LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content,"HR12, BTM08, CRM12"
+LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content,"HR12, BTM08"
 LOD-SF-INT-CUS,SF Boomi & CPI (HCI) Custom Content,"HR12, BTM08"
 LOD-SF-INT-DRM,Data Replication Monitor,"HR12, BTM08"
 LOD-SF-INT-EC,Employee Central SFAPI & OData Entities,"HR12, BTM08"
 LOD-SF-INT-INC,Integration Center,"HR12, BTM08"
-LOD-SF-INT-INC-JOB,Integration Center Job,"HR12, BTM08, CRM08"
+LOD-SF-INT-INC-JOB,Integration Center Job,"HR12, BTM08"
 LOD-SF-INT-INC-ODATA,ODATA API In Integration Center,"HR12, BTM08"
-LOD-SF-INT-INC-XM,Execution Manager Dashboard,"HR12, BTM08, CRM08"
-LOD-SF-INT-ODATA,OData API Framework,"HR12, BTM08, CRM12"
-LOD-SF-INT-ODATA-OAU,ODATA OAUTH Authentication,"HR12, BTM08, CRM12"
+LOD-SF-INT-INC-XM,Execution Manager Dashboard,"HR12, BTM08"
+LOD-SF-INT-ODATA,OData API Framework,"HR12, BTM08"
+LOD-SF-INT-ODATA-OAU,ODATA OAUTH Authentication,"HR12, BTM08"
 LOD-SF-INT-PAY,please use LOD-EC-GCP-PY*,HR07
 LOD-SF-JAM,SAP Jam,HR10
 LOD-SF-JAM-LAN,Language Packs & Translation,HR10
@@ -203,7 +203,7 @@ LOD-SF-MDF-PPX,MDF on New People Profile,HR01
 LOD-SF-MDF-RBP,RBP Permissions on Objects,HR01
 LOD-SF-MDF-RUL,Custom Oject based Business Rules,HR01
 LOD-SF-MDF-UI,"UI Config, Layout & Rules",HR01
-LOD-SF-MDF-WFL,Custom Object based Workflows,"HR01, CRM08"
+LOD-SF-MDF-WFL,Custom Object based Workflows,HR01
 LOD-SF-MEN,Mentoring,"HR04, HR06, LIT04"
 LOD-SF-MEN-ADM,Admin Center and Setttings,"HR04, HR06"
 LOD-SF-MEN-PER,"Permissions, RBP, Roles","HR04, HR06, LIT04"
@@ -216,24 +216,24 @@ LOD-SF-OBD-INT,Integrations with Onboarding,"HR02, HR12"
 LOD-SF-OBD-MOB,Mobile Interface,HR02
 LOD-SF-OBD-NHA,New Hire Activity,HR02
 LOD-SF-OBD-SCR,"Software Changes, Services, Provisioning etc.",HR02
-LOD-SF-OBX,Onboarding 2.0,"HR02, CRM01"
-LOD-SF-OBX-ACC,Accessibility,"HR02, CRM06"
+LOD-SF-OBX,Onboarding 2.0,HR02
+LOD-SF-OBX-ACC,Accessibility,HR02
 LOD-SF-OBX-ADM,Admin UI,HR02
 LOD-SF-OBX-CDC,Custom Data Collection,HR02
-LOD-SF-OBX-DBD,Dashboard,"HR02, CRM08"
+LOD-SF-OBX-DBD,Dashboard,HR02
 LOD-SF-OBX-DC,Personal Data Collection,HR02
 LOD-SF-OBX-DM,Document Management,HR02
 LOD-SF-OBX-DOC,Generation of Documents using PFS,HR02
 LOD-SF-OBX-DSN,Docusign Integration,HR02
 LOD-SF-OBX-HP,Home Page for Onboarding 2.0/ Tiles,HR02
-LOD-SF-OBX-NF,Notifications Framework,"HR02, CRM02"
-LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)","HR02, CRM06"
+LOD-SF-OBX-NF,Notifications Framework,HR02
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)",HR02
 LOD-SF-OBX-NHR,Onboardee Data Review,HR02
 LOD-SF-OBX-ODM,Data Model,HR02
 LOD-SF-OBX-PDC,Personal Data Collection,HR02
-LOD-SF-OBX-RCM,Initiate onboarding from RCM,"HR02, HR12, CRM01"
-LOD-SF-OBX-REP,Suite Reporting SAC,"HR02, HR09, CRM09"
-LOD-SF-OBX-SR,Integration with SmartRecruiters,"HR02, HR12, CRM01"
+LOD-SF-OBX-RCM,Initiate onboarding from RCM,"HR02, HR12"
+LOD-SF-OBX-REP,Suite Reporting SAC,"HR02, HR09"
+LOD-SF-OBX-SR,Integration with SmartRecruiters,"HR02, HR12"
 LOD-SF-OMP,Opportunity Marketplace,"HR06, HR04"
 LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings","HR06, HR04"
 LOD-SF-OMP-ASM,Assignments,"HR06, HR04"
@@ -241,10 +241,10 @@ LOD-SF-PLT,Platform Foundational Capabilities,HR12
 LOD-SF-PLT-BKP,"Backup, Database Restore & Disaster Recovery",HR12
 LOD-SF-PLT-CER,SAML Certificate Change,HR12
 LOD-SF-PLT-IAS,Identity Authentication Services (IAS) With BizX,"HR12, BTM08"
-LOD-SF-PLT-JOU,Joule in SuccessFactors,"HR11, BTM11, CRM11"
+LOD-SF-PLT-JOU,Joule in SuccessFactors,"HR11, BTM11"
 LOD-SF-PLT-MNG,Manage user Issues,HR12
 LOD-SF-PLT-MOB,Mobile Issues,HR10
-LOD-SF-PLT-NAV,Custom Navigation,"HR10, CRM05"
+LOD-SF-PLT-NAV,Custom Navigation,HR10
 LOD-SF-PLT-NCC,New Instance Creation,HR10
 LOD-SF-PLT-PRVR,Issues with Manage Provisioning Access Tool,HR12
 LOD-SF-PLT-PSI,Product Security Inquiries,"HR12, BTM09"
@@ -259,29 +259,29 @@ LOD-SF-PM-FRM,Forms & Templates,HR05
 LOD-SF-PM-GM,Goals in PM Form,"HR03, HR05"
 LOD-SF-PM-TR,Team Rater / Stack Ranker,HR05
 LOD-SF-PRS,Presentations,HR12
-LOD-SF-RCM,Recruiting Management,"HR02, CRM01"
+LOD-SF-RCM,Recruiting Management,HR02
 LOD-SF-RCM-ADM,"Admin Center, RBP, Permissions and Settings",HR02
 LOD-SF-RCM-API,Webservices & APIs,"HR02, HR12"
-LOD-SF-RCM-APP,Applicants and Job Applications,"HR02, CRM06"
-LOD-SF-RCM-APP-LWB,Latest applicant WorkBench,"HR02, CRM06"
+LOD-SF-RCM-APP,Applicants and Job Applications,HR02
+LOD-SF-RCM-APP-LWB,Latest applicant WorkBench,HR02
 LOD-SF-RCM-BCI,Background Check,HR02
 LOD-SF-RCM-CAN,"General Candidate Issues (not Offers, not Profiles)",HR02
 LOD-SF-RCM-CAO,"Candidate Offers, Offer Letters",HR02
-LOD-SF-RCM-EML,Recruiting Emails and Notifications,"HR02, CRM02"
+LOD-SF-RCM-EML,Recruiting Emails and Notifications,HR02
 LOD-SF-RCM-INT,Integration Center & Intelligent Services,"HR02, HR12"
 LOD-SF-RCM-IVW,"Interview Central, Interviews, Scheduling etc",HR02
 LOD-SF-RCM-JOB,Job Postings & Requisitions,HR02
 LOD-SF-RCM-MOB,"Mobile Interface, Mobile Apply",HR02
-LOD-SF-RCM-POR,Career and Agency Portals,"HR02, CRM06"
-LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports","HR02, HR09, CRM09"
+LOD-SF-RCM-POR,Career and Agency Portals,HR02
+LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports","HR02, HR09"
 LOD-SF-RCM-RMK,RMK Interface,HR02
 LOD-SF-RCM-SYS,"System Performance, Usability, Errors, Security",HR02
-LOD-SF-RMK,Recruiting Marketing,"HR02, CRM02"
+LOD-SF-RMK,Recruiting Marketing,HR02
 LOD-SF-RMK-CER,"Certificate Renewal, IP Address, Domain",HR02
 LOD-SF-RMK-COR,RMK Core Platform,HR02
-LOD-SF-RMK-CSB,Career Site Builder,"HR02, CRM10"
-LOD-SF-RMK-CSB-CPT,"CSB component, content, category, landing page confi issues","HR02, CRM02"
-LOD-SF-RMK-CSB-SEA,"Search settings, search results","HR02, CRM10"
+LOD-SF-RMK-CSB,Career Site Builder,HR02
+LOD-SF-RMK-CSB-CPT,"CSB component, content, category, landing page confi issues",HR02
+LOD-SF-RMK-CSB-SEA,"Search settings, search results",HR02
 LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting","HR02, HR12"
 LOD-SF-RNR,Reward and Recognition,"HR05, HR10"
 LOD-SF-RPO,Recruiting Posting,HR02
@@ -300,15 +300,15 @@ LOD-SF-SCM-ORG,Succession Org Chart,"HR04, HR06"
 LOD-SF-SCM-POS,"Position Imports, Sync, Tiles etc.","HR04, HR06"
 LOD-SF-SCM-PTV,Position Tile View,"HR04, HR06"
 LOD-SF-SCM-TS,Talent Search,"HR04, HR06"
-LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,"HR10, CRM05"
-LOD-SF-SWZ-ADM,Admin Access,"HR10, CRM05"
-LOD-SF-SWZ-AUT,User Authentication Issues,"HR10, BTM09, CRM10"
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,HR10
+LOD-SF-SWZ-ADM,Admin Access,HR10
+LOD-SF-SWZ-AUT,User Authentication Issues,"HR10, BTM09"
 LOD-SF-SWZ-CNT,General Content (File Download & Upload),HR10
 LOD-SF-SWZ-CPG,Content Packages,HR10
-LOD-SF-SWZ-LAN,Language Packs & Translation,"HR10, CRM10"
-LOD-SF-SWZ-MOB,Mobile App,"HR10, CRM10"
+LOD-SF-SWZ-LAN,Language Packs & Translation,HR10
+LOD-SF-SWZ-MOB,Mobile App,HR10
 LOD-SF-SWZ-PRV,User Provisioning,HR10
-LOD-SF-SWZ-SRH,Search,"HR10, CRM05"
+LOD-SF-SWZ-SRH,Search,HR10
 LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,HR06
 LOD-SF-TIH-COC,Center of Capabilities,"HR04, HR06"
 LOD-SF-TIH-JDM,Job Description Manager,"HR04, HR06"
@@ -332,11 +332,11 @@ LOD-SF-VRP-PS,Personal Statements,HR05
 LOD-SF-VRP-SCR,"Software Changes, Services, Provisioning etc.",HR05
 LOD-SF-WFA,Workforce Analytics & Planning,"HR09, BTM06"
 LOD-SF-WFA-WA,Workforce Anaytics,"HR09, BTM06"
-MNA-SR-INT,Integration,"HR02, HR12, CRM12"
+MNA-SR-INT,Integration,"HR02, HR12"
 MNA-SR-JOB,Job,HR02
 MNA-SR-SSO,Single Sign On,HR02
 MNA-SR-UMN,User Management,HR02
-MNA-SR-WIN,Winston,"HR11, HR02, BTM11, CRM11"
+MNA-SR-WIN,Winston,"HR11, HR02, BTM11"
 PA-FIO-FO,My Forms,HR07
 PA-PA-CZ,Czech Republic,HR07
 PA-PA-HK,Hong Kong,HR07

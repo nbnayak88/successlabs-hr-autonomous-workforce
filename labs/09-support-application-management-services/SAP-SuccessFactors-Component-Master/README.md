@@ -13,3 +13,5 @@ Use the code and its source when opening a case, then confirm the component is c
 Architecting Experiences for a Better World.
 
 [SuccessLabs Academy stream alignment](Academy-Stream-Alignment.md) maps the verified components to HR01–HR12 and shows related pathways in other Academy domains. The consolidated CSV and workbook include the stream column. Module CSVs retain the two-column SAP format.
+
+[Open the SAP Customer Experience component master](../SAP-Customer-Experience-Component-Master/README.md) for CRM01–CRM12.

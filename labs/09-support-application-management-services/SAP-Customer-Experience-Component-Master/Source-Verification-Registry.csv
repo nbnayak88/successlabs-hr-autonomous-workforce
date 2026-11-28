@@ -1,0 +1,189 @@
+Component,SAP source label or context,SAP source URL,Verification date (IST),Verification
+BC-CP-XF-KYMA,Kyma Runtime,https://userapps.support.sap.com/sap/support/knowledge/en/2970655,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/2700652,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3342983,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3432665,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3469649,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3491037,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3579179,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3617646,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3712682,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3746513,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CDP,SAP Customer Data Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3761458,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM,Sales & Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3656695,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM,Sales & Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3609420,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-ACC,Account for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3584004,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-ACC,Account for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3598333,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-ACC,Account for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3713014,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-AD,Agent desktop - live channels,https://userapps.support.sap.com/sap/support/knowledge/en/3193982,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-APR,Approvals for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3831476,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3247300,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3432144,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3432400,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3535395,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3540471,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3543113,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3638411,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3655409,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CHI,Change History for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3772207,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CHN,Channels for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3247300,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CQP,Sales Quote for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3638411,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CQP,Sales Quote for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3713014,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CTI,CTI for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3697627,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CZM-CUL,Custom Logic for for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3490348,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CZM-DTR,Determination for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3490348,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CZM-DTR,Determination for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3694541,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-CZM-VAL,Custom Validations for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3490348,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-DC,Data Connector for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3623974,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-EML,Emails for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3247300,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3533952,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3568840,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3607401,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3612345,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3638411,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3694541,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3706542,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3723913,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3831476,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-IMX,Data Import/Export for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3565625,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-INT,Integration for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3618766,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-INT,Integration for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3623974,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-INT,Integration for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3732836,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-JOU,Joule for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3707877,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3503040,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3520754,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3565625,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3584004,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3598333,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3638411,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3696919,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3772207,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-ML,Machine Learning for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3707877,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-PAP,Party Processing for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3432400,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-PMF,Pipeline Management and Forecasting for Sales Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3526591,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-PRD,Product for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3638411,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-CRM-SO,Sales Order for SAP Sales/Service Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3713014,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA,SAP Emarsys,https://userapps.support.sap.com/sap/support/knowledge/en/3494082,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-AUT,Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3580678,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-AUT,Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3583494,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-AUT,Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3676697,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-AUT,Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3683100,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-AUT,Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3705294,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-EDI-VCE,VCE Editor,https://userapps.support.sap.com/sap/support/knowledge/en/3631076,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-EM,Email,https://userapps.support.sap.com/sap/support/knowledge/en/3535711,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-EM,Email,https://userapps.support.sap.com/sap/support/knowledge/en/3580678,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-EM,Email,https://userapps.support.sap.com/sap/support/knowledge/en/3631076,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-EMA-EM,Email,https://userapps.support.sap.com/sap/support/knowledge/en/3683504,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-ENG-EM,Channel: Email,https://userapps.support.sap.com/sap/support/knowledge/en/3631076,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-BF,Basic Functions,https://userapps.support.sap.com/sap/support/knowledge/en/2752198,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-BF,Basic Functions,https://userapps.support.sap.com/sap/support/knowledge/en/2931353,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-CPG-UI,Campaign UI (SAP routing example; registry label not exposed),https://userapps.support.sap.com/sap/support/knowledge/en/2931353,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-DM-IC,Interaction Contact,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-EXT,Marketing extensibility,https://userapps.support.sap.com/sap/support/knowledge/en/2752198,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-INT-CSL,SAP Marketing Integration with Cloud Sales,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-MKT-ITC,Installation and technical configuration,https://userapps.support.sap.com/sap/support/knowledge/en/2931353,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2702490,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2702792,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2703127,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2703368,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2703562,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2764687,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2827510,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3151440,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3215219,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3215363,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3224789,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3238735,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3492929,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3756910,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-API,Core REST API & Server SDKs (JWT / PHP / Java),https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-CMS,"Partner Integrations (Drupal / Magento / AEM, Gconnectors)",https://userapps.support.sap.com/sap/support/knowledge/en/2703084,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-CON,"Admin Console (Settings, Administration, Queries / Reports)",https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-EXT,"Platform Extensibility (IdentitySync, Webhooks, Extensions)",https://userapps.support.sap.com/sap/support/knowledge/en/3704842,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-GIY,Gigya Identity & Access Management,https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-GIY,Gigya Identity & Access Management,https://userapps.support.sap.com/sap/support/knowledge/en/2700652,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-GIY,Gigya Identity & Access Management,https://userapps.support.sap.com/sap/support/knowledge/en/2703608,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-GIY,Gigya Identity & Access Management,https://userapps.support.sap.com/sap/support/knowledge/en/3432665,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-PNS,"Privacy & Safety (Consent, RBA - Risk-Based Authentication)",https://userapps.support.sap.com/sap/support/knowledge/en/2703608,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-PNS,"Privacy & Safety (Consent, RBA - Risk-Based Authentication)",https://userapps.support.sap.com/sap/support/knowledge/en/3761458,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-RAS,"RaaS (Screen-Sets, Site Policies, Schema)",https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-RAS,"RaaS (Screen-Sets, Site Policies, Schema)",https://userapps.support.sap.com/sap/support/knowledge/en/2703608,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-RAS,"RaaS (Screen-Sets, Site Policies, Schema)",https://userapps.support.sap.com/sap/support/knowledge/en/3003724,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-SYS,"System (Network, Performance, SMTP, Rate Limits, Latency)",https://userapps.support.sap.com/sap/support/knowledge/en/2700117,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-PRO-SYS,"System (Network, Performance, SMTP, Rate Limits, Latency)",https://userapps.support.sap.com/sap/support/knowledge/en/2703608,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-CPQ,Sales Cloud CPQ,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-CPQ,Sales Cloud CPQ,https://userapps.support.sap.com/sap/support/knowledge/en/3496327,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-CPQ,Sales Cloud CPQ,https://userapps.support.sap.com/sap/support/knowledge/en/3603777,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-CPQ,Sales Cloud CPQ,https://userapps.support.sap.com/sap/support/knowledge/en/3676545,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3583634,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3680050,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3691964,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3702313,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3708636,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SAL-SB,Subscription Management and Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3761613,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-CLA,Cloud Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3156964,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-CLA-BUI,Build Process,https://userapps.support.sap.com/sap/support/knowledge/en/3383303,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-CLA-ENV-EMG,Environment Management,https://userapps.support.sap.com/sap/support/knowledge/en/3379602,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-CLA-ENV-EMG,Environment Management,https://userapps.support.sap.com/sap/support/knowledge/en/3597554,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BBA-ACC,Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/2496811,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BBA-ACC,Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/3598939,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BBA-ACC,Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/3620343,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BBA-ACC,Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/3739841,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BBA-PUN,Punchout,https://userapps.support.sap.com/sap/support/knowledge/en/3374105,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BC-BCOM,Base Commerce,https://userapps.support.sap.com/sap/support/knowledge/en/3378865,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BCA-ACC,B2C Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/2725489,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BCA-ACC,B2C Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/3598939,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-BCA-ACC,B2C Accelerator,https://userapps.support.sap.com/sap/support/knowledge/en/3739841,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-OMG,Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/3482754,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-WCMS,Web Content Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2350080,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-COM-WCMS,Web Content Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3230655,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3422427,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-HUB,Data Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3509821,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-IAPI,Integration APIs,https://userapps.support.sap.com/sap/support/knowledge/en/3221805,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-IAPI,Integration APIs,https://userapps.support.sap.com/sap/support/knowledge/en/3344412,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-IAPI,Integration APIs,https://userapps.support.sap.com/sap/support/knowledge/en/3392573,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-IAS,IAS integration,https://userapps.support.sap.com/sap/support/knowledge/en/3383303,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-OMF,Order Management Foundation,https://userapps.support.sap.com/sap/support/knowledge/en/3378865,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-OMSA,OMSA Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3560408,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-S4I-AOM,SAP Asynchronous Order Management,https://userapps.support.sap.com/sap/support/knowledge/en/3509821,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-INT-S4I-BIL,Billing,https://userapps.support.sap.com/sap/support/knowledge/en/3720570,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3156964,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3344223,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3379602,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3419360,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3505493,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3565568,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SCC-PLA-PL,Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3723928,2026-11-28,SAP-public evidence; live selectability unconfirmed
+CEC-SPA,SAP Commerce Cloud Spartacus,https://userapps.support.sap.com/sap/support/knowledge/en/3565568,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ACC,Account,https://userapps.support.sap.com/sap/support/knowledge/en/2585560,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ACC,Account,https://userapps.support.sap.com/sap/support/knowledge/en/2635924,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ACC,Account,https://userapps.support.sap.com/sap/support/knowledge/en/3391931,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ACT,Activities,https://userapps.support.sap.com/sap/support/knowledge/en/2635924,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ACT-VST,Visit Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3704266,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-ADM,Administration UI,https://userapps.support.sap.com/sap/support/knowledge/en/3609420,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-IND-UTL,Utilities,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-CPQ,Integration of C4C with CPQ,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-CRM,Integration of C4C with CRM,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-EC,Integration of C4C with Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-ERP,Integration of C4C with ERP,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-S4H,Integration of C4C with S/4 HANA,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-INT-YMT,Integration of C4C with Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-LM,Lead Management,https://userapps.support.sap.com/sap/support/knowledge/en/2635924,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-OPP,Opportunity Management,https://userapps.support.sap.com/sap/support/knowledge/en/2635924,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-OPP,Opportunity Management,https://userapps.support.sap.com/sap/support/knowledge/en/2690646,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-OPP,Opportunity Management,https://userapps.support.sap.com/sap/support/knowledge/en/2772844,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-OPP,Opportunity Management,https://userapps.support.sap.com/sap/support/knowledge/en/3706542,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SC-EML,Email,https://userapps.support.sap.com/sap/support/knowledge/en/2585560,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/2794364,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/2853197,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3026222,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3390067,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3464641,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP,Service Request Processing,https://userapps.support.sap.com/sap/support/knowledge/en/3515351,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-CRM-SRP-INT,Ticket Interactions,https://userapps.support.sap.com/sap/support/knowledge/en/2690646,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-HCI-PI-DOC,Documentation,https://userapps.support.sap.com/sap/support/knowledge/en/3078373,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-HCI-PI-GB,Generation & Build Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3078373,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-HCI-PI-MAP,Integration Mapping Service,https://userapps.support.sap.com/sap/support/knowledge/en/3078373,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-HCI-PI-OPS,Cloud Operations,https://userapps.support.sap.com/sap/support/knowledge/en/3078373,2026-11-28,SAP-public evidence; live selectability unconfirmed
+LOD-HCI-PI-RT,Integration Runtime,https://userapps.support.sap.com/sap/support/knowledge/en/3078373,2026-11-28,SAP-public evidence; live selectability unconfirmed

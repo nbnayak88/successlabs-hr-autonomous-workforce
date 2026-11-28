@@ -1,0 +1,89 @@
+Component,Description from SAP evidence,Product,Routing context,Primary Academy stream,Related Academy streams,SAP source
+BC-CP-XF-KYMA,Kyma Runtime,"SAP BTP, Kyma runtime",SAP-managed runtime support,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/2970655
+CEC-CDP,SAP Customer Data Platform,SAP Customer Data Platform,Customer data platform,CRM09,"CRM01, CRM02",https://userapps.support.sap.com/sap/support/knowledge/en/2700652
+CEC-CRM,Sales & Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM12,CRM01,https://userapps.support.sap.com/sap/support/knowledge/en/3656695
+CEC-CRM-ACC,Account for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM01,CRM06,https://userapps.support.sap.com/sap/support/knowledge/en/3584004
+CEC-CRM-AD,Agent desktop - live channels,SAP Sales and Service Cloud,Version 2 routing context,CRM05,CRM06,https://userapps.support.sap.com/sap/support/knowledge/en/3193982
+CEC-CRM-APR,Approvals for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3831476
+CEC-CRM-CAS,Case Management for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM05,CRM06,https://userapps.support.sap.com/sap/support/knowledge/en/3247300
+CEC-CRM-CHI,Change History for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM01,,https://userapps.support.sap.com/sap/support/knowledge/en/3772207
+CEC-CRM-CHN,Channels for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM05,CRM06,https://userapps.support.sap.com/sap/support/knowledge/en/3247300
+CEC-CRM-CQP,Sales Quote for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3638411
+CEC-CRM-CTI,CTI for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/3697627
+CEC-CRM-CZM-CUL,Custom Logic for for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM08,CRM12,https://userapps.support.sap.com/sap/support/knowledge/en/3490348
+CEC-CRM-CZM-DTR,Determination for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM08,CRM12,https://userapps.support.sap.com/sap/support/knowledge/en/3490348
+CEC-CRM-CZM-VAL,Custom Validations for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM08,CRM12,https://userapps.support.sap.com/sap/support/knowledge/en/3490348
+CEC-CRM-DC,Data Connector for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM12,CRM01,https://userapps.support.sap.com/sap/support/knowledge/en/3623974
+CEC-CRM-EML,Emails for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/3247300
+CEC-CRM-GS,Guided Selling/Opportunity for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3533952
+CEC-CRM-IMX,Data Import/Export for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM12,CRM01,https://userapps.support.sap.com/sap/support/knowledge/en/3565625
+CEC-CRM-INT,Integration for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM12,CRM01,https://userapps.support.sap.com/sap/support/knowledge/en/3618766
+CEC-CRM-JOU,Joule for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM11,"CRM03, CRM05",https://userapps.support.sap.com/sap/support/knowledge/en/3707877
+CEC-CRM-LEA,Lead for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3503040
+CEC-CRM-ML,Machine Learning for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM11,"CRM03, CRM05",https://userapps.support.sap.com/sap/support/knowledge/en/3707877
+CEC-CRM-PAP,Party Processing for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/3432400
+CEC-CRM-PMF,Pipeline Management and Forecasting for Sales Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,CRM09,https://userapps.support.sap.com/sap/support/knowledge/en/3526591
+CEC-CRM-PRD,Product for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3638411
+CEC-CRM-SO,Sales Order for SAP Sales/Service Cloud,SAP Sales and Service Cloud,Version 2 routing context,CRM03,"CRM08, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/3713014
+CEC-EMA,SAP Emarsys,SAP Emarsys / customer engagement,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/3494082
+CEC-EMA-AUT,Automation,SAP Emarsys / customer engagement,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/3580678
+CEC-EMA-EDI-VCE,VCE Editor,SAP Emarsys / customer engagement,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/3631076
+CEC-EMA-EM,Email,SAP Emarsys / customer engagement,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/3535711
+CEC-ENG-EM,Channel: Email,SAP Emarsys / customer engagement,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/3631076
+CEC-MKT-BF,Basic Functions,SAP Marketing Cloud,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/2752198
+CEC-MKT-CPG-UI,Campaign UI (SAP routing example; registry label not exposed),SAP Marketing Cloud,SAP-public component metadata,CRM02,CRM09,https://userapps.support.sap.com/sap/support/knowledge/en/2931353
+CEC-MKT-DM-IC,Interaction Contact,SAP Marketing Cloud,SAP-public component metadata,CRM02,CRM09,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+CEC-MKT-EXT,Marketing extensibility,SAP Marketing Cloud,SAP-public component metadata,CRM02,CRM12,https://userapps.support.sap.com/sap/support/knowledge/en/2752198
+CEC-MKT-INT-CSL,SAP Marketing Integration with Cloud Sales,SAP Marketing Cloud,SAP-public component metadata,CRM02,CRM12,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+CEC-MKT-ITC,Installation and technical configuration,SAP Marketing Cloud,SAP-public component metadata,CRM02,,https://userapps.support.sap.com/sap/support/knowledge/en/2931353
+CEC-PRO,"SAP Customer Data Cloud - Identity, - Consent, - Profile",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-PRO-API,Core REST API & Server SDKs (JWT / PHP / Java),SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-PRO-CMS,"Partner Integrations (Drupal / Magento / AEM, Gconnectors)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/2703084
+CEC-PRO-CON,"Admin Console (Settings, Administration, Queries / Reports)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-PRO-EXT,"Platform Extensibility (IdentitySync, Webhooks, Extensions)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/3704842
+CEC-PRO-GIY,Gigya Identity & Access Management,SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-PRO-PNS,"Privacy & Safety (Consent, RBA - Risk-Based Authentication)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2703608
+CEC-PRO-RAS,"RaaS (Screen-Sets, Site Policies, Schema)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-PRO-SYS,"System (Network, Performance, SMTP, Rate Limits, Latency)",SAP Customer Data Cloud,"Customer identity, consent and profiles",CRM01,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2700117
+CEC-SAL-CPQ,Sales Cloud CPQ,SAP CPQ,Quote configuration and pricing,CRM03,"CRM07, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+CEC-SAL-SB,Subscription Management and Billing,SAP Subscription Billing,Subscription application,CRM07,,https://userapps.support.sap.com/sap/support/knowledge/en/3583634
+CEC-SCC-CLA,Cloud Automation,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3156964
+CEC-SCC-CLA-BUI,Build Process,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3383303
+CEC-SCC-CLA-ENV-EMG,Environment Management,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3379602
+CEC-SCC-COM-BBA-ACC,Accelerator,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/2496811
+CEC-SCC-COM-BBA-PUN,Punchout,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3374105
+CEC-SCC-COM-BC-BCOM,Base Commerce,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3378865
+CEC-SCC-COM-BCA-ACC,B2C Accelerator,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/2725489
+CEC-SCC-COM-OMG,Order Management,SAP Commerce Cloud,Commerce order management,CRM08,CRM04,https://userapps.support.sap.com/sap/support/knowledge/en/3482754
+CEC-SCC-COM-WCMS,Web Content Management System,SAP Commerce Cloud,Commerce application or platform,CRM04,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/2350080
+CEC-SCC-INT,Integration,Commerce Integration Extension Pack,Commerce integration route,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3422427
+CEC-SCC-INT-HUB,Data Hub,Commerce Integration Extension Pack,Commerce integration route,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3509821
+CEC-SCC-INT-IAPI,Integration APIs,Commerce Integration Extension Pack,Commerce integration route,CRM12,CRM08,https://userapps.support.sap.com/sap/support/knowledge/en/3221805
+CEC-SCC-INT-IAS,IAS integration,Commerce Integration Extension Pack,Commerce integration route,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3383303
+CEC-SCC-INT-OMF,Order Management Foundation,Order Management Services,Commerce integration route,CRM08,"CRM04, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/3378865
+CEC-SCC-INT-OMSA,OMSA Integration,Order Management Services,Commerce integration route,CRM08,"CRM04, CRM12",https://userapps.support.sap.com/sap/support/knowledge/en/3560408
+CEC-SCC-INT-S4I-AOM,SAP Asynchronous Order Management,Commerce Integration Extension Pack,Commerce integration route,CRM12,CRM08,https://userapps.support.sap.com/sap/support/knowledge/en/3509821
+CEC-SCC-INT-S4I-BIL,Billing,Commerce Integration Extension Pack,Commerce integration route,CRM12,CRM07,https://userapps.support.sap.com/sap/support/knowledge/en/3720570
+CEC-SCC-PLA-PL,Platform,SAP Commerce Cloud,Commerce application or platform,CRM04,,https://userapps.support.sap.com/sap/support/knowledge/en/3156964
+CEC-SPA,SAP Commerce Cloud Spartacus,SAP Commerce Cloud,Composable storefront,CRM04,"CRM06, CRM10",https://userapps.support.sap.com/sap/support/knowledge/en/3565568
+LOD-CRM-ACC,Account,SAP Cloud for Customer,Version 1 or C4C context,CRM01,,https://userapps.support.sap.com/sap/support/knowledge/en/2585560
+LOD-CRM-ACT,Activities,SAP Cloud for Customer,Version 1 or C4C context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/2635924
+LOD-CRM-ACT-VST,Visit Planning,SAP Cloud for Customer,Version 1 or C4C context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3704266
+LOD-CRM-ADM,Administration UI,SAP Cloud for Customer,Version 1 or C4C context,CRM01,,https://userapps.support.sap.com/sap/support/knowledge/en/3609420
+LOD-CRM-IND-UTL,Utilities,SAP Cloud for Customer,Version 1 or C4C context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-CPQ,Integration of C4C with CPQ,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-CRM,Integration of C4C with CRM,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-EC,Integration of C4C with Employee Central,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-ERP,Integration of C4C with ERP,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-S4H,Integration of C4C with S/4 HANA,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-INT-YMT,Integration of C4C with Marketing,SAP Cloud for Customer,Version 1 or C4C context,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3026222
+LOD-CRM-LM,Lead Management,SAP Cloud for Customer,Version 1 or C4C context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/2635924
+LOD-CRM-OPP,Opportunity Management,SAP Cloud for Customer,Version 1 or C4C context,CRM03,,https://userapps.support.sap.com/sap/support/knowledge/en/2635924
+LOD-CRM-SC-EML,Email,SAP Cloud for Customer,Version 1 or C4C context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/2585560
+LOD-CRM-SRP,Service Request Processing,SAP Cloud for Customer,Version 1 or C4C context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/2794364
+LOD-CRM-SRP-INT,Ticket Interactions,SAP Cloud for Customer,Version 1 or C4C context,CRM05,,https://userapps.support.sap.com/sap/support/knowledge/en/2690646
+LOD-HCI-PI-DOC,Documentation,SAP Integration Suite,Cloud Integration runtime or tooling,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-HCI-PI-GB,Generation & Build Framework,SAP Integration Suite,Cloud Integration runtime or tooling,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-HCI-PI-MAP,Integration Mapping Service,SAP Integration Suite,Cloud Integration runtime or tooling,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-HCI-PI-OPS,Cloud Operations,SAP Integration Suite,Cloud Integration runtime or tooling,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-HCI-PI-RT,Integration Runtime,SAP Integration Suite,Cloud Integration runtime or tooling,CRM12,,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
