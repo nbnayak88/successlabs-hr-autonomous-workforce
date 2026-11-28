@@ -1,0 +1,947 @@
+Component,SAP source description,Source URL,Evidence type,Verified on (IST),Verification,Lifecycle,Lifecycle source URL,Nearest documented code prefix,Module IDs
+BC-XI-CON-SUF,SuccessFactors Adapter,https://userapps.support.sap.com/sap/support/knowledge/en/2549565,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+EP-WZ,SAP Build Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3062218,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+EP-WZ,SAP Build Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3064005,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+EP-WZ,SAP Build Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3135030,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+EP-WZ,SAP Build Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3203000,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+EP-WZ,SAP Build Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3303878,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+EP-WZ-ADMIN-TOOLS,Deactivated. Use a specialized component based on the issue.,https://userapps.support.sap.com/sap/support/knowledge/en/3673380,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3673380,EP-WZ,18
+EP-WZ-ONB,Onboarding for advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3403263,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,EP-WZ,18
+EP-WZ-ONB,Onboarding for advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3522228,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,EP-WZ,18
+LOD-ANA-OEM,Embedded usage of SAP Analytics Cloud,https://userapps.support.sap.com/sap/support/knowledge/en/3330169,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2488249,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2660185,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2815359,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2836065,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2869411,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2989454,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/3047044,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EDR,Employee Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/3290489,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-EPM,Scope Clarification,https://userapps.support.sap.com/sap/support/knowledge/en/3664781,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-GLO,Globalization,https://userapps.support.sap.com/sap/support/knowledge/en/3193597,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-GLO,Globalization,https://userapps.support.sap.com/sap/support/knowledge/en/3621584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-GLO,Globalization,https://userapps.support.sap.com/sap/support/knowledge/en/3626401,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-GLO,Globalization,https://userapps.support.sap.com/sap/support/knowledge/en/3749675,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2258964,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2815359,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2836065,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2869411,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2989454,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3047044,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3193158,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3193597,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3290489,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3595750,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3621584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3626401,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-SF,Employee Central Payroll functionality part of SF,https://userapps.support.sap.com/sap/support/knowledge/en/2236151,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-SF,Employee Central Payroll functionality part of SF,https://userapps.support.sap.com/sap/support/knowledge/en/3682679,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/2236151,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3151036,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3193597,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3323236,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3621584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3626401,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups,https://userapps.support.sap.com/sap/support/knowledge/en/3682679,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/2236151,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3151036,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3193597,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3323236,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3621584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3626401,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement,https://userapps.support.sap.com/sap/support/knowledge/en/3682679,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-EC-ECP-SF,09
+LOD-EC-ECP-TIM,Time Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/3614667,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-ECP-TIM,Time Data Replication,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+LOD-EC-INT-EE,Employee Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/2488249,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-EE,Employee Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/2795461,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-EE,Employee Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3047044,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-EE,Employee Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-ORG,Org Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/2488249,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-ORG,Org Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3047044,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-TIM,Time Management Integration EC to ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3614667,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-UI,UI Integration with ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/2236151,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-UI,UI Integration with ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3151036,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-EC-INT-UI,UI Integration with ERP On Premise,https://userapps.support.sap.com/sap/support/knowledge/en/3323236,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-HCI-PI-OPS,Cloud Operations,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-HCI-PI-RT,Integration Runtime,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-HCI-PI-RT,Integration Runtime,https://userapps.support.sap.com/sap/support/knowledge/en/3661156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2081508,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2466134,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2537585,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2648522,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2949729,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/3023597,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/3295099,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/3620373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD) , Known Error ... This is a preview of a SAP Knowledge Base Article.",https://userapps.support.sap.com/sap/support/knowledge/en/3779080,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-ANA-ADH,Adhoc Reports & Report Builder,https://userapps.support.sap.com/sap/support/knowledge/en/2568577,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADH,Adhoc Reports & Report Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3620373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADH,Adhoc Reports & Report Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3623412,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADH,Adhoc Reports & Report Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3628763,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/2162127,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/2465622,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/2494584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/2880480,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/3613770,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/3620373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ADV,Advanced Reporting (ODS),https://userapps.support.sap.com/sap/support/knowledge/en/3744048,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-DSH,YouCalc Dashboards and Tiles (Dashboards 2.0),https://userapps.support.sap.com/sap/support/knowledge/en/3620373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-EXP,"Report Exports (Ad Hoc, YouCalc, ORD)",https://userapps.support.sap.com/sap/support/knowledge/en/3628763,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ORD,Online Report Designer,https://userapps.support.sap.com/sap/support/knowledge/en/2465622,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ORD,Online Report Designer,https://userapps.support.sap.com/sap/support/knowledge/en/2823448,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ORD,Online Report Designer,https://userapps.support.sap.com/sap/support/knowledge/en/3613770,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ORD,Online Report Designer,https://userapps.support.sap.com/sap/support/knowledge/en/3620373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-ORD,Online Report Designer,https://userapps.support.sap.com/sap/support/knowledge/en/3744048,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-PRV,Provisioning Changes,https://userapps.support.sap.com/sap/support/knowledge/en/3345991,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-RCT,Report Centre,https://userapps.support.sap.com/sap/support/knowledge/en/2692143,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-RCT-CAN,Report - Canvas,https://userapps.support.sap.com/sap/support/knowledge/en/3613770,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA-RCT,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2814576,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2877303,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2949729,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/2963837,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3330169,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3524716,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3715776,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC,Stories in People Analytics,https://userapps.support.sap.com/sap/support/knowledge/en/3779080,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA,11
+LOD-SF-ANA-SAC-ADM,"SF Admin configurations (Security Center, Provisioning)",https://userapps.support.sap.com/sap/support/knowledge/en/2877303,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA-SAC,11
+LOD-SF-ANA-SAC-QDS,"Query Designer - Filter, Calculated Column, Params",https://userapps.support.sap.com/sap/support/knowledge/en/3715776,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-ANA-SAC,11
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/3191199,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL,Calibration Module,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CAL-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2070787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2824593,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-EML,"Emails, Notification & Alerts",https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-EP,Calibrating with Employee Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2570474,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-PM,Calibrating with Performance Form Data,https://userapps.support.sap.com/sap/support/knowledge/en/2469527,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-PM,Calibrating with Performance Form Data,https://userapps.support.sap.com/sap/support/knowledge/en/2896398,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-PM,Calibrating with Performance Form Data,https://userapps.support.sap.com/sap/support/knowledge/en/3286392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-PM,Calibrating with Performance Form Data,https://userapps.support.sap.com/sap/support/knowledge/en/3795616,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-SES,"Sessions, Creating, Managing etc.",https://userapps.support.sap.com/sap/support/knowledge/en/2070771,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-SES,"Sessions, Creating, Managing etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3286392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-SES,"Sessions, Creating, Managing etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3585200,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CAL-SES,"Sessions, Creating, Managing etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3667372,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CAL,05
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2401469,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2401540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2554934,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2628712,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3600448,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP,Career Development Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-CDP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2646024,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2682336,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2833553,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3042499,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-CW,Career Worksheet,https://userapps.support.sap.com/sap/support/knowledge/en/2218720,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-CW,Career Worksheet,https://userapps.support.sap.com/sap/support/knowledge/en/2833553,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-CW,Career Worksheet,https://userapps.support.sap.com/sap/support/knowledge/en/2909283,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-CW,Career Worksheet,https://userapps.support.sap.com/sap/support/knowledge/en/3783294,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-FAM,"Attributes, Job Families and Roles",https://userapps.support.sap.com/sap/support/knowledge/en/2189111,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-INT,"CDP Integrations, LMS, PM, EC etc.",https://userapps.support.sap.com/sap/support/knowledge/en/2253268,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-LA,Learning Activity Plan (LMS),https://userapps.support.sap.com/sap/support/knowledge/en/2253268,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-MOB,Mobile Interface,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-SCR,"Software Changes, Services, Provisioning etc.",https://userapps.support.sap.com/sap/support/knowledge/en/2554934,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CDP-TMP,Template Management,https://userapps.support.sap.com/sap/support/knowledge/en/2554934,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CDP,08
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2084645,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2084711,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2247697,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2408836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2484708,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2676893,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2723592,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/2812743,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP,Compensation Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-CMP-EC,"EC data, EC mappings, configuration & settings",https://userapps.support.sap.com/sap/support/knowledge/en/3294574,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-EXR,Executive Review,https://userapps.support.sap.com/sap/support/knowledge/en/2484708,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-FRM,Forms & Templates,https://userapps.support.sap.com/sap/support/knowledge/en/2408836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-FRM,Forms & Templates,https://userapps.support.sap.com/sap/support/knowledge/en/2541932,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-INT,Integrations & Intelligent Services EC,https://userapps.support.sap.com/sap/support/knowledge/en/2408836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-MOB,Mobile Interface,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2084801,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2447503,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2812743,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-SCR,"Software Changes, Services, Provisioning etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3346452,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CMP-VAR,Compensation Integration Issues with Variable Pay,https://userapps.support.sap.com/sap/support/knowledge/en/2078095,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CMP,06
+LOD-SF-CPM,Continuous Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CPM,Continuous Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CPM,Continuous Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3055778,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CPM,Continuous Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CPM,Continuous Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-CPM-ACT,Activities,https://userapps.support.sap.com/sap/support/knowledge/en/3600576,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-ADM,"Admin Center, RBP.",https://userapps.support.sap.com/sap/support/knowledge/en/2744390,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-ADM,"Admin Center, RBP.",https://userapps.support.sap.com/sap/support/knowledge/en/3565678,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-FBK,"Achievement Feedback, Get Feedback",https://userapps.support.sap.com/sap/support/knowledge/en/3260815,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-FBK,"Achievement Feedback, Get Feedback",https://userapps.support.sap.com/sap/support/knowledge/en/3314380,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-MOB,Mobile,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-POD,"Home Page, Pods and Portlets, To Do List",https://userapps.support.sap.com/sap/support/knowledge/en/3314380,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/2568577,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/3602088,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-CPM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/3623412,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-CPM,05
+LOD-SF-DT,Dynamic Teams,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-DT,Dynamic Teams,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-DT,Dynamic Teams,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-DT,Dynamic Teams,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-EAS,SuccessFactors Ecosystem Applications & Services,https://userapps.support.sap.com/sap/support/knowledge/en/3064005,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-EAS,SuccessFactors Ecosystem Applications & Services,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-EAS,SuccessFactors Ecosystem Applications & Services,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-EAS-WZC,HR Content Cards in SAP SuccessFactors Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3062218,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EAS,21
+LOD-SF-EAS-WZC,HR Content Cards in SAP SuccessFactors Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3102884,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EAS,21
+LOD-SF-EAS-WZC,HR Content Cards in SAP SuccessFactors Work Zone,https://userapps.support.sap.com/sap/support/knowledge/en/3422798,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EAS,21
+LOD-SF-EC,Employee Central,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2518755,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2538520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2548926,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3086787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3568156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3613240,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC,Employee Central,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,01
+LOD-SF-EC-ADM,Admin Tools,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-ADM,Admin Tools (EC Core only),https://userapps.support.sap.com/sap/support/knowledge/en/2618726,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-ADV,Advances,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-ALR,Alerts and Notifications,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-APM,Employee Central Apprentice Management,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-BCI,Business Configuration UI,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-BCI,Manage Business Configuration (BCUI) & Data Models (XML),https://userapps.support.sap.com/sap/support/knowledge/en/2473254,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-BCI,Manage Business Configuration (BCUI) & Data Models (XML),https://userapps.support.sap.com/sap/support/knowledge/en/2775374,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-BCI,Manage Business Configuration (BCUI) & Data Models (XML),https://userapps.support.sap.com/sap/support/knowledge/en/2933222,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-BCI,Manage Business Configuration (BCUI) & Data Models (XML),https://userapps.support.sap.com/sap/support/knowledge/en/3699169,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CGA,Concurrent Employment & Global Assignment,https://help.sap.com/doc/cc751d98800d414ca72fc4695a9bf3e7/2505/en-US/SF_EC_Master_Impl.pdf,SAP Help Portal archived guide,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information / Rules for Compensation Information,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information & One-Time Bonus,https://userapps.support.sap.com/sap/support/knowledge/en/2162127,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information & One-Time Bonus,https://userapps.support.sap.com/sap/support/knowledge/en/2518755,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information & One-Time Bonus,https://userapps.support.sap.com/sap/support/knowledge/en/3086787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information & One-Time Bonus,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP,Compensation Information & One-Time Bonus,https://userapps.support.sap.com/sap/support/knowledge/en/3341033,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CMP-ACD,Alternate Cost Distribution,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-CAL,"Calculated - Pay Comp Groups, Compa/ Range & Charts",https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-EVN,"Events, Derivation & Employee Status",https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-FOR,Forward Propagation,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-NRE,Spot Bonus & Non-Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/2270326,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-NRE,Spot Bonus & Non-Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-NRE,Spot Bonus & Non-Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/3341033,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-PSC,"Pay Scales - Obj Structure, Increases & Grade Step",https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-RBP,Compensation Information Role-Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-REC,Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/2270326,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-REC,Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-REC,Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/3718322,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-REC,Recurring Payments,https://userapps.support.sap.com/sap/support/knowledge/en/3761454,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-RUL,Business Rules,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-UI,History or MSS UI,https://userapps.support.sap.com/sap/support/knowledge/en/2270326,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-UI,History or MSS UI,https://userapps.support.sap.com/sap/support/knowledge/en/3263849,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CMP-UI,History or MSS UI,https://userapps.support.sap.com/sap/support/knowledge/en/3755892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-CMP,01
+LOD-SF-EC-CON,Concurrent Employment,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CSO,Company Structure Overview,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-CWF,Contingent Workforce Management,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-DED,Deductions,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-DIA,Diagnostic Tool,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-DOC,Document Generation,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-DPD,Dependents Management,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-EDP,Employee Data Imports,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-EDP,Import Employee Data (EC Core only),https://userapps.support.sap.com/sap/support/knowledge/en/2441320,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-EDP,Import Employee Data (EC Core only),https://userapps.support.sap.com/sap/support/knowledge/en/3086787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-EDP,Import Employee Data (EC Core only),https://userapps.support.sap.com/sap/support/knowledge/en/3529489,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-EDP-JOB,Job Information Imports,https://userapps.support.sap.com/sap/support/knowledge/en/2441320,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-EDP,01
+LOD-SF-EC-EDP-JOB,Job Information Imports,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-EDP,01
+LOD-SF-EC-EDP-NRE,Spot Bonus & Non-Recurring Payments Import,https://userapps.support.sap.com/sap/support/knowledge/en/2441320,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-EDP,01
+LOD-SF-EC-EDP-TER,Termination Details Import,https://userapps.support.sap.com/sap/support/knowledge/en/2441320,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-EDP,01
+LOD-SF-EC-EMP,Employment Information,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-FOO,Foundation Objects,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-FOO,"Foundation Objects (Organisation, Pay and Job Structures)",https://userapps.support.sap.com/sap/support/knowledge/en/2591282,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-FOO,"Foundation Objects (Organisation, Pay and Job Structures)",https://userapps.support.sap.com/sap/support/knowledge/en/2933222,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-GA,Global Assignment,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-GBF,Global Benefits,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-GBF,Global Benefits,https://userapps.support.sap.com/sap/support/knowledge/en/2655350,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-HDP,Higher Duties,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-HIR,"Hire, Rehire / Rules for Hire",https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-HRS,HRIS Sync,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-HRS,HRIS Sync,https://userapps.support.sap.com/sap/support/knowledge/en/2618726,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-HRS,HRIS Sync,https://userapps.support.sap.com/sap/support/knowledge/en/3529489,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-INT,"Integration - EC to RCM, ONB, CVP",https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 13"
+LOD-SF-EC-INT-SR,Integration with SmartRecruiters,https://userapps.support.sap.com/sap/support/knowledge/en/3768147,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-INT,"01, 13, 19"
+LOD-SF-EC-JOB,Job Information and Propagation,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/2218720,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/2491511,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/2710500,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/2806015,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/3086787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB,Job Information,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-JOB-CSF,Country Specific Configurations,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-EVN,"Events, Derivation & Employee Status",https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-FWP,Forward Propagation,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-OAS,Object Associations and Field Criteria,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-OFF,Off Cycle Event Batch,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-PKL,Picklists,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-RBP,Job Information Role-Base Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-RUL,Rules for Job Information,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-RUL,Job Info Business Rules,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-RUL,Job Info Business Rules,https://userapps.support.sap.com/sap/support/knowledge/en/3754520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-UI,History UI & MSS UI,https://userapps.support.sap.com/sap/support/knowledge/en/3274802,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JOB-UI,History UI & MSS UI,https://userapps.support.sap.com/sap/support/knowledge/en/3755892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-JOB,01
+LOD-SF-EC-JRL,Job Relationships,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-LOC,Localization,https://help.sap.com/doc/cc751d98800d414ca72fc4695a9bf3e7/2505/en-US/SF_EC_Master_Impl.pdf,SAP Help Portal archived guide,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-MDF,MDF & EC2MDF Migration,https://userapps.support.sap.com/sap/support/knowledge/en/2273308,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 14"
+LOD-SF-EC-MDF,MDF & EC2MDF Migration,https://userapps.support.sap.com/sap/support/knowledge/en/2465442,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 14"
+LOD-SF-EC-MDF,MDF & EC2MDF Migration,https://userapps.support.sap.com/sap/support/knowledge/en/2538520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 14"
+LOD-SF-EC-MDF,MDF & EC2MDF Migration,https://userapps.support.sap.com/sap/support/knowledge/en/2543457,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 14"
+LOD-SF-EC-MDF,MDF & EC2MDF Migration,https://userapps.support.sap.com/sap/support/knowledge/en/3411319,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 14"
+LOD-SF-EC-MOB,Mobile,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-MOB,Employee Central Mobile,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PAY,Payment Information,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PAY,Payment Information (Bank Information),https://userapps.support.sap.com/sap/support/knowledge/en/2465442,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PER,Person Information,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PER,Person Data (All Person Data Types),https://userapps.support.sap.com/sap/support/knowledge/en/2317347,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PER,Person Data (All Person Data Types),https://userapps.support.sap.com/sap/support/knowledge/en/3086787,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PER-PRS,"Personal Info - Config, Rules, RBP, UI",https://userapps.support.sap.com/sap/support/knowledge/en/2317347,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-PER,01
+LOD-SF-EC-PER-PRS,"Personal Info - Config, Rules, RBP, UI",https://userapps.support.sap.com/sap/support/knowledge/en/2473254,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-PER,01
+LOD-SF-EC-POS,Position Management,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-POS,Position Management,https://userapps.support.sap.com/sap/support/knowledge/en/3723872,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-POS-RTR,Right to Return,https://userapps.support.sap.com/sap/support/knowledge/en/2751654,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-POS,01
+LOD-SF-EC-PP3,People Profile (PP3),https://userapps.support.sap.com/sap/support/knowledge/en/3073582,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-PRV,Provisioning Changes,https://userapps.support.sap.com/sap/support/knowledge/en/2933222,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-RBP,Role-Based Permissions,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-RBP,Roles & Permissions (EC Core only),https://userapps.support.sap.com/sap/support/knowledge/en/2321200,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-REP,Reporting Data (EC core only),https://userapps.support.sap.com/sap/support/knowledge/en/2648522,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-RUL,DO NOT USE - Business Rules & Event Derivation,https://userapps.support.sap.com/sap/support/knowledge/en/2518755,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2518755,LOD-SF-EC,01
+LOD-SF-EC-RUL,Business Rules and Event Derivation,https://help.sap.com/doc/cc751d98800d414ca72fc4695a9bf3e7/2505/en-US/SF_EC_Master_Impl.pdf,SAP Help Portal archived guide,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2518755,LOD-SF-EC,01
+LOD-SF-EC-TAX,Income Tax for India,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-TER,Termination,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-TIM,Time Off,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/2709958,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3073582,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3341033,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3554505,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3568156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM,Time Off,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TIM-ABS,"Absence error's - Calculations, Deductions, TT&ET",https://userapps.support.sap.com/sap/support/knowledge/en/3481331,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-JOB,Time Management in Job Info - Records & Objects,https://userapps.support.sap.com/sap/support/knowledge/en/3758397,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-PYT,"Payouts - Self Service, Admin, Termination",https://userapps.support.sap.com/sap/support/knowledge/en/3341033,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-RUL,Rules for Time Off,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-UI,Team Absence Calender/ Workbench/ ESS UI's,https://userapps.support.sap.com/sap/support/knowledge/en/2751654,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-UI,Team Absence Calender/ Workbench/ ESS UI's,https://userapps.support.sap.com/sap/support/knowledge/en/3073582,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TIM-UI,Team Absence Calender/ Workbench/ ESS UI's,https://userapps.support.sap.com/sap/support/knowledge/en/3568156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TIM,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/2842504,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3261751,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3484062,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3500189,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3588775,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3642966,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3691039,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3735336,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,"01, 10"
+LOD-SF-EC-TMS-OBJ,"Object Configuration - TRP, TP, WS, TT, TRM",https://userapps.support.sap.com/sap/support/knowledge/en/3111854,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TMS,"01, 10"
+LOD-SF-EC-TMS-TV,"Time Valuation - Collectors, Groups, In Lieu, AA2",https://userapps.support.sap.com/sap/support/knowledge/en/3261751,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TMS,"01, 10"
+LOD-SF-EC-TMS-UI,"UI - Errors, Trace, RBP, Permissions, Status",https://userapps.support.sap.com/sap/support/knowledge/en/3591518,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC-TMS,"01, 10"
+LOD-SF-EC-WFL,Workflows,https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US,SAP Help Portal current table,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2441320,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2655350,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2806015,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2877604,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/3703189,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/3754520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EC-WFL,"Workflows - Configuration, Tools, Objects & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/3755892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EC,01
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2799197,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/2820506,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3528358,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3593717,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3593877,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3666411,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3736892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP,People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,17
+LOD-SF-EP-ADM,Roles & Permission / Directory search,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-BCI,BCUI & Data Model (XML) Configuration,https://userapps.support.sap.com/sap/support/knowledge/en/2775374,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-BCI,BCUI & Data Model (XML) Configuration,https://userapps.support.sap.com/sap/support/knowledge/en/2799197,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-BGD,Background Elements,https://userapps.support.sap.com/sap/support/knowledge/en/2085396,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-BGD,Background Elements,https://userapps.support.sap.com/sap/support/knowledge/en/2218720,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-BGD,Background Elements,https://userapps.support.sap.com/sap/support/knowledge/en/2218883,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-CPP,Configure People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3593717,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3528358,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3529489,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3574307,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3593717,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3593877,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3664302,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-FPP,People Profile - Full Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3666411,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-JOB,Scheduled jobs,https://userapps.support.sap.com/sap/support/knowledge/en/2085396,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-JOB,Scheduled jobs,https://userapps.support.sap.com/sap/support/knowledge/en/2218883,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/2317347,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/2473254,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/2507471,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/2710500,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/2820506,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/3073582,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP],https://userapps.support.sap.com/sap/support/knowledge/en/3211380,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/2317347,LOD-SF-EP,17
+LOD-SF-EP-PPP,People Profile - Preview,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-SPP,People Profile - Spotlight,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-SPP,People Profile - Spotlight,https://userapps.support.sap.com/sap/support/knowledge/en/3593877,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-TRD,Trend Elements,https://userapps.support.sap.com/sap/support/knowledge/en/2085396,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-EP-UI,People Profile UI (PP3 UI),https://userapps.support.sap.com/sap/support/knowledge/en/2085395,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-EP,17
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM,Goal Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-GM-ADM,"Admin Tools, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/3132568,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-GM,05
+LOD-SF-GM-ADM,"Admin Tools, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/3595250,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-GM,05
+LOD-SF-GM-MOB,Mobile,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-GM,05
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2155319,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2209164,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2276625,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2626355,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2661461,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2737643,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3008299,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3300596,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3451749,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3523896,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3595291,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3661156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3764814,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT,Integrations,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+LOD-SF-INT-API,API & Adhoc API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2341070,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-API,API & Adhoc API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2626355,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-API,API & Adhoc API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-API,API & Adhoc API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-BPI,Dell & Boomi Infrastructure,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CE,Compound Employee API,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CE,Compound Employee API,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content,https://userapps.support.sap.com/sap/support/knowledge/en/3661156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-CUS,SF Boomi & CPI (HCI) Custom Content,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-DRM,Data Replication Monitor,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-EC,Employee Central SFAPI & OData Entities,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-INC,Integration Center,https://userapps.support.sap.com/sap/support/knowledge/en/2209164,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-INC,Integration Center,https://userapps.support.sap.com/sap/support/knowledge/en/2276625,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-INC,Integration Center,https://userapps.support.sap.com/sap/support/knowledge/en/3008299,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-INC,Integration Center,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-INC-JOB,Integration Center Job,https://userapps.support.sap.com/sap/support/knowledge/en/3008299,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT-INC,13
+LOD-SF-INT-INC-ODATA,ODATA API In Integration Center,https://userapps.support.sap.com/sap/support/knowledge/en/3295099,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT-INC,13
+LOD-SF-INT-INC-XM,Execution Manager Dashboard,https://userapps.support.sap.com/sap/support/knowledge/en/2276625,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT-INC,13
+LOD-SF-INT-ODATA,OData API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2626355,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-ODATA,OData API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-ODATA,OData API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3104409,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-ODATA,OData API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3295527,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-ODATA,OData API Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-INT-ODATA-OAU,ODATA OAUTH Authentication,https://userapps.support.sap.com/sap/support/knowledge/en/3043427,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT-ODATA,13
+LOD-SF-INT-PAY,please use LOD-EC-GCP-PY*,https://userapps.support.sap.com/sap/support/knowledge/en/2737643,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-INT,13
+LOD-SF-JAM,SAP Jam,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Maintenance mode,https://help.sap.com/docs/SAP_JAM,,20
+LOD-SF-JAM,SAP Jam,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Maintenance mode,https://help.sap.com/docs/SAP_JAM,,20
+LOD-SF-JAM-LAN,Language Packs & Translation,https://userapps.support.sap.com/sap/support/knowledge/en/2494556,SAP KBA component metadata,2026-11-28,SAP published,Maintenance mode,https://help.sap.com/docs/SAP_JAM,LOD-SF-JAM,20
+LOD-SF-JAM-SWZ,Collaboration Features,https://userapps.support.sap.com/sap/support/knowledge/en/3062218,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-JAM,"18, 20"
+LOD-SF-JAM-SWZ,Collaboration Features,https://userapps.support.sap.com/sap/support/knowledge/en/3064005,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-JAM,"18, 20"
+LOD-SF-JAM-SWZ,Collaboration Features,https://userapps.support.sap.com/sap/support/knowledge/en/3102884,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-JAM,"18, 20"
+LOD-SF-JAM-SWZ,Collaboration Features,https://userapps.support.sap.com/sap/support/knowledge/en/3135030,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-JAM,"18, 20"
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2285209,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2549565,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2601638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2615745,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2651826,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2661461,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2823448,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3169042,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3329853,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3577236,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS,Learning Management System,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,07
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References",https://userapps.support.sap.com/sap/support/knowledge/en/2285209,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References",https://userapps.support.sap.com/sap/support/knowledge/en/2493212,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References",https://userapps.support.sap.com/sap/support/knowledge/en/2830483,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References",https://userapps.support.sap.com/sap/support/knowledge/en/2868506,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References",https://userapps.support.sap.com/sap/support/knowledge/en/3169042,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-BCJ,"Assign (bulk), Add/ Delete Sub/ Cur, Revise, Import",https://userapps.support.sap.com/sap/support/knowledge/en/2601638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-CNT,Content,https://userapps.support.sap.com/sap/support/knowledge/en/2512691,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-COR,"LMS Core - Items, Catalog, Curricula",https://userapps.support.sap.com/sap/support/knowledge/en/2588311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-DSE,Data Service Extracts,https://userapps.support.sap.com/sap/support/knowledge/en/2750835,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-IMP,Import Data Tool,https://userapps.support.sap.com/sap/support/knowledge/en/3496275,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/2253268,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/2300604,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/2549565,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3169042,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3381237,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3507534,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-INT,Integrations with BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3577236,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ITE,Items,https://userapps.support.sap.com/sap/support/knowledge/en/3329853,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-MOB,Mobile Application Issues Only,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-ODA,Web Services OData,https://userapps.support.sap.com/sap/support/knowledge/en/2549565,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-PCM,iContent,https://userapps.support.sap.com/sap/support/knowledge/en/2512691,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-PRO,Programs,https://userapps.support.sap.com/sap/support/knowledge/en/3329853,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-REP,Reporting Data,https://userapps.support.sap.com/sap/support/knowledge/en/2601638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-REP,Reporting Data,https://userapps.support.sap.com/sap/support/knowledge/en/3413325,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-SCH,Class - Scheduled Offerings,https://userapps.support.sap.com/sap/support/knowledge/en/3329853,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-SER,Config.,https://userapps.support.sap.com/sap/support/knowledge/en/2651826,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-SSO,LMS SSO,https://userapps.support.sap.com/sap/support/knowledge/en/2300604,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-TAP,Approvals,https://userapps.support.sap.com/sap/support/knowledge/en/2615745,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-TIL,Landing Page and Tiles,https://userapps.support.sap.com/sap/support/knowledge/en/3507534,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-TLS,Web Services & Tools,https://userapps.support.sap.com/sap/support/knowledge/en/2549565,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-LMS-VLS,Virtual Learning System,https://userapps.support.sap.com/sap/support/knowledge/en/2285209,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-LMS,07
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2484161,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2548926,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3411319,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3714900,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF,Metadata Framework,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,14
+LOD-SF-MDF-ALR,MDF Alerts,https://userapps.support.sap.com/sap/support/knowledge/en/2560623,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-AUD,MDF Audit,https://userapps.support.sap.com/sap/support/knowledge/en/3411319,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-IMP,Import and Export Issues,https://userapps.support.sap.com/sap/support/knowledge/en/2277994,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-IMP,Import and Export Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3411319,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-IMP,Import and Export Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3421996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete",https://userapps.support.sap.com/sap/support/knowledge/en/2273308,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete",https://userapps.support.sap.com/sap/support/knowledge/en/2538520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete",https://userapps.support.sap.com/sap/support/knowledge/en/2929127,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete",https://userapps.support.sap.com/sap/support/knowledge/en/3416869,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete",https://userapps.support.sap.com/sap/support/knowledge/en/3421996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-OBJ,Object Definition & Field Related Issues,https://userapps.support.sap.com/sap/support/knowledge/en/2484747,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-OBJ,Object Definition & Field Related Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3648482,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-OBJ,Object Definition & Field Related Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3754520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-PPX,MDF on New People Profile,https://userapps.support.sap.com/sap/support/knowledge/en/3714900,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-RBP,RBP Permissions on Objects,https://userapps.support.sap.com/sap/support/knowledge/en/2538520,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-RUL,Custom Oject based Business Rules,https://userapps.support.sap.com/sap/support/knowledge/en/2560623,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-UI,"UI Config, Layout & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2283678,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-UI,"UI Config, Layout & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/2465442,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-UI,"UI Config, Layout & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/3416869,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-UI,"UI Config, Layout & Rules",https://userapps.support.sap.com/sap/support/knowledge/en/3525552,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MDF-WFL,Custom Object based Workflows,https://userapps.support.sap.com/sap/support/knowledge/en/3416869,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MDF,14
+LOD-SF-MEN,Mentoring,https://userapps.support.sap.com/sap/support/knowledge/en/2401469,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-MEN,Mentoring,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-MEN,Mentoring,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-MEN,Mentoring,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-MEN,Mentoring,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-MEN-ADM,Admin Center and Setttings,https://userapps.support.sap.com/sap/support/knowledge/en/2401469,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MEN,08
+LOD-SF-MEN-PER,"Permissions, RBP, Roles",https://userapps.support.sap.com/sap/support/knowledge/en/2401469,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-MEN,08
+LOD-SF-MTR,360 Multi Rater,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-MTR,360 Multi Rater,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-MTR,360 Multi Rater,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-MTR,360 Multi Rater,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/2679686,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/2814327,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3359760,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD,Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,,04
+LOD-SF-OBD-ACC,SuccessFactors Onboarding Accessibility,https://userapps.support.sap.com/sap/support/knowledge/en/3759645,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-ADM,"Admin Tools, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/2395624,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-ADM,"Admin Tools, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/2459341,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-ADM,"Admin Tools, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/3245300,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-EML,Emails and Notifications,https://userapps.support.sap.com/sap/support/knowledge/en/2679686,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-INT,Integrations with Onboarding,https://userapps.support.sap.com/sap/support/knowledge/en/2705413,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-MOB,Mobile Interface,https://userapps.support.sap.com/sap/support/knowledge/en/2623412,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-NHA,New Hire Activity,https://userapps.support.sap.com/sap/support/knowledge/en/3214757,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-SCR,"Software Changes, Services, Provisioning etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3076857,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBD-SCR,"Software Changes, Services, Provisioning etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3712052,SAP KBA component metadata,2026-11-28,SAP published,Legacy,https://userapps.support.sap.com/sap/support/knowledge/en/3759198,LOD-SF-OBD,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3246435,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3447017,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3452732,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3577941,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3742588,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX,Onboarding 2.0,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,04
+LOD-SF-OBX-ACC,Accessibility,https://userapps.support.sap.com/sap/support/knowledge/en/3606681,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ADM,Admin UI,https://userapps.support.sap.com/sap/support/knowledge/en/2914215,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ADM,Admin UI,https://userapps.support.sap.com/sap/support/knowledge/en/3003156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ADM,Admin UI,https://userapps.support.sap.com/sap/support/knowledge/en/3093214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ADM,Admin UI,https://userapps.support.sap.com/sap/support/knowledge/en/3104927,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ADM,Admin UI,https://userapps.support.sap.com/sap/support/knowledge/en/3733252,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-CDC,Custom Data Collection,https://userapps.support.sap.com/sap/support/knowledge/en/3373047,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-CDC,Custom Data Collection,https://userapps.support.sap.com/sap/support/knowledge/en/3416126,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DBD,Dashboard,https://userapps.support.sap.com/sap/support/knowledge/en/3398201,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DC,Personal Data Collection,https://userapps.support.sap.com/sap/support/knowledge/en/2912827,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DM,Document Management,https://userapps.support.sap.com/sap/support/knowledge/en/3200902,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DOC,Generation of Documents using PFS,https://userapps.support.sap.com/sap/support/knowledge/en/3093214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DOC,Generation of Documents using PFS,https://userapps.support.sap.com/sap/support/knowledge/en/3228060,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-DSN,Docusign Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3093214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-HP,Home Page for Onboarding 2.0/ Tiles,https://userapps.support.sap.com/sap/support/knowledge/en/3191353,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-HP,Home Page for Onboarding 2.0/ Tiles,https://userapps.support.sap.com/sap/support/knowledge/en/3532697,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NF,Notifications Framework,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)",https://userapps.support.sap.com/sap/support/knowledge/en/3076857,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)",https://userapps.support.sap.com/sap/support/knowledge/en/3485978,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)",https://userapps.support.sap.com/sap/support/knowledge/en/3648482,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)",https://userapps.support.sap.com/sap/support/knowledge/en/3672961,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-NHR,Onboardee Data Review,https://userapps.support.sap.com/sap/support/knowledge/en/3716751,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-ODM,Data Model,https://userapps.support.sap.com/sap/support/knowledge/en/3156373,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-PDC,Personal Data Collection,https://userapps.support.sap.com/sap/support/knowledge/en/3377474,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-RCM,Initiate onboarding from RCM,https://userapps.support.sap.com/sap/support/knowledge/en/2978334,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-RCM,Initiate onboarding from RCM,https://userapps.support.sap.com/sap/support/knowledge/en/3091148,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-RCM,Initiate onboarding from RCM,https://userapps.support.sap.com/sap/support/knowledge/en/3196075,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-RCM,Initiate onboarding from RCM,https://userapps.support.sap.com/sap/support/knowledge/en/3433325,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-REP,Suite Reporting SAC,https://userapps.support.sap.com/sap/support/knowledge/en/3376286,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,04
+LOD-SF-OBX-SR,Integration with SmartRecruiters,https://userapps.support.sap.com/sap/support/knowledge/en/3768147,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OBX,"04, 19"
+LOD-SF-OMP,Opportunity Marketplace,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,16
+LOD-SF-OMP,Opportunity Marketplace,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,16
+LOD-SF-OMP,Opportunity Marketplace,https://userapps.support.sap.com/sap/support/knowledge/en/3118490,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,16
+LOD-SF-OMP,Opportunity Marketplace,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,16
+LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3507534,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3533916,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3752645,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3685577,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3685631,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3685632,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3689852,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3703189,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-OMP-ASM,Assignments,https://userapps.support.sap.com/sap/support/knowledge/en/3776978,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-OMP,16
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2155158,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2321200,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2572227,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2768771,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2775374,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3169042,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3467734,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3731740,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3736892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT,Platform Foundational Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PLT-BKP,"Backup, Database Restore & Disaster Recovery",https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-CER,SAML Certificate Change,https://userapps.support.sap.com/sap/support/knowledge/en/2088838,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-IAS,Identity Authentication Services (IAS) With BizX,https://userapps.support.sap.com/sap/support/knowledge/en/2088838,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-IAS,Identity Authentication Services (IAS) With BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3431019,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-IAS,Identity Authentication Services (IAS) With BizX,https://userapps.support.sap.com/sap/support/knowledge/en/3632171,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-JOU,Joule in SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/3475057,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-JOU,Joule in SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/3583836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-JOU,Joule in SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-JOU,Joule in SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-MNG,Manage user Issues,https://userapps.support.sap.com/sap/support/knowledge/en/2085396,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-MOB,Mobile Issues,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-MOB,Mobile Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3583836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-NAV,Custom Navigation,https://userapps.support.sap.com/sap/support/knowledge/en/3613240,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-NCC,New Instance Creation,https://userapps.support.sap.com/sap/support/knowledge/en/2768771,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-PRVR,Issues with Manage Provisioning Access Tool,https://userapps.support.sap.com/sap/support/knowledge/en/2344584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-PRVR,Issues with Manage Provisioning Access Tool,https://userapps.support.sap.com/sap/support/knowledge/en/3348060,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-PRVR,Issues with Manage Provisioning Access Tool,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-PSI,Product Security Inquiries,https://userapps.support.sap.com/sap/support/knowledge/en/2335419,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/2144701,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/2251324,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/2321200,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/2344584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/3300596,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-RBP,Role Based Permissions,https://userapps.support.sap.com/sap/support/knowledge/en/3485800,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-SHW,WalkMe & Show Me Features,https://userapps.support.sap.com/sap/support/knowledge/en/2572227,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PLT-SUP,Built-In Support in SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/3387335,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PLT,12
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2161247,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM,Performance Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,05
+LOD-SF-PM-ADM,"Admin Center, RBP, Permissions and Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3132568,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-CAL,PM-Calibration Issues Specific to PM Forms,https://userapps.support.sap.com/sap/support/knowledge/en/2070771,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-CAL,PM-Calibration Issues Specific to PM Forms,https://userapps.support.sap.com/sap/support/knowledge/en/2161247,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-FAM,Competencies Behaviors Families and Roles,https://userapps.support.sap.com/sap/support/knowledge/en/2856564,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-FAM,Competencies Behaviors Families and Roles,https://userapps.support.sap.com/sap/support/knowledge/en/3394407,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-FRM,Forms & Templates,https://userapps.support.sap.com/sap/support/knowledge/en/2856564,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-FRM,Forms & Templates,https://userapps.support.sap.com/sap/support/knowledge/en/3304450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-GM,Goals in PM Form,https://userapps.support.sap.com/sap/support/knowledge/en/2253268,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PM-TR,Team Rater / Stack Ranker,https://userapps.support.sap.com/sap/support/knowledge/en/3394407,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-PM,05
+LOD-SF-PRS,Presentations,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PRS,Presentations,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PRS,Presentations,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-PRS,Presentations,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,12
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2342471,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2728219,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2869627,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2870638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2978334,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3379250,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604540,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3604602,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3659405,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM,Recruiting Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,02
+LOD-SF-RCM-ADM,"Admin Center, RBP, Permissions and Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2684295,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-ADM,"Admin Center, RBP, Permissions and Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3405059,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-ADM,"Admin Center, RBP, Permissions and Settings",https://userapps.support.sap.com/sap/support/knowledge/en/3431019,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-API,Webservices & APIs,https://userapps.support.sap.com/sap/support/knowledge/en/2341070,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-API,Webservices & APIs,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-APP,Applicants and Job Applications,https://userapps.support.sap.com/sap/support/knowledge/en/2221569,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-APP,Applicants and Job Applications,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-APP-LWB,Latest applicant WorkBench,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM-APP,02
+LOD-SF-RCM-BCI,Background Check,https://userapps.support.sap.com/sap/support/knowledge/en/2614187,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-BCI,Background Check,https://userapps.support.sap.com/sap/support/knowledge/en/3379250,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-CAN,"General Candidate Issues (not Offers, not Profiles)",https://userapps.support.sap.com/sap/support/knowledge/en/2343467,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-CAN,"General Candidate Issues (not Offers, not Profiles)",https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-CAO,"Candidate Offers, Offer Letters",https://userapps.support.sap.com/sap/support/knowledge/en/3329969,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-CAO,"Candidate Offers, Offer Letters",https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-EML,Recruiting Emails and Notifications,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-INT,Integration Center & Intelligent Services,https://userapps.support.sap.com/sap/support/knowledge/en/2705413,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-INT,Integration Center & Intelligent Services,https://userapps.support.sap.com/sap/support/knowledge/en/3295769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-INT,Integration Center & Intelligent Services,https://userapps.support.sap.com/sap/support/knowledge/en/3379250,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-INT,Integration Center & Intelligent Services,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-INT,Integration Center & Intelligent Services,https://userapps.support.sap.com/sap/support/knowledge/en/3740911,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-IVW,"Interview Central, Interviews, Scheduling etc",https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-IVW,"Interview Central, Interviews, Scheduling etc",https://userapps.support.sap.com/sap/support/knowledge/en/3728064,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/2081562,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/2104571,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/2221569,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/2763996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/2870638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3195326,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3209099,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3399147,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3476633,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3507534,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3649444,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-JOB,Job Postings & Requisitions,https://userapps.support.sap.com/sap/support/knowledge/en/3728064,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-MOB,"Mobile Interface, Mobile Apply",https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-POR,Career and Agency Portals,https://userapps.support.sap.com/sap/support/knowledge/en/2728219,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-POR,"Career and Agency Portals , Bug Filed",https://userapps.support.sap.com/sap/support/knowledge/en/3637912,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/2081508,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/2870638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports",https://userapps.support.sap.com/sap/support/knowledge/en/3524716,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-RMK,RMK Interface,https://userapps.support.sap.com/sap/support/knowledge/en/2553065,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RCM-SYS,"System Performance, Usability, Errors, Security",https://userapps.support.sap.com/sap/support/knowledge/en/3431019,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RCM,02
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/2234934,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/2557048,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/2644810,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/2869627,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/3204173,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK,Recruiting Marketing,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RMK-CER,"Certificate Renewal, IP Address, Domain",https://userapps.support.sap.com/sap/support/knowledge/en/3204173,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-COR,RMK Core Platform,https://userapps.support.sap.com/sap/support/knowledge/en/2557048,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-CSB,Career Site Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3086891,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-CSB,Career Site Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3202584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-CSB,Career Site Builder,https://userapps.support.sap.com/sap/support/knowledge/en/3204173,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-CSB-CPT,"CSB component, content, category, landing page confi issues",https://userapps.support.sap.com/sap/support/knowledge/en/2970388,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK-CSB,03
+LOD-SF-RMK-CSB-CPT,"CSB component, content, category, landing page confi issues",https://userapps.support.sap.com/sap/support/knowledge/en/3409387,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK-CSB,03
+LOD-SF-RMK-CSB-SEA,"Search settings, search results",https://userapps.support.sap.com/sap/support/knowledge/en/2970854,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK-CSB,03
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting",https://userapps.support.sap.com/sap/support/knowledge/en/2763996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting",https://userapps.support.sap.com/sap/support/knowledge/en/2886552,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting",https://userapps.support.sap.com/sap/support/knowledge/en/3086891,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting",https://userapps.support.sap.com/sap/support/knowledge/en/3202584,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting",https://userapps.support.sap.com/sap/support/knowledge/en/3476633,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RMK,03
+LOD-SF-RNR,Reward and Recognition,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-RNR,Reward and Recognition,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-RNR,Reward and Recognition,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-RNR,Reward and Recognition,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,21
+LOD-SF-RPO,Recruiting Posting,https://userapps.support.sap.com/sap/support/knowledge/en/2736836,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RPO,Recruiting Posting,https://userapps.support.sap.com/sap/support/knowledge/en/2811284,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RPO,Recruiting Posting,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RPO,Recruiting Posting,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,03
+LOD-SF-RPO-INT,"Integration & Int Services with RCM, EC etc",https://userapps.support.sap.com/sap/support/knowledge/en/2743231,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-INT,"Integration & Int Services with RCM, EC etc",https://userapps.support.sap.com/sap/support/knowledge/en/2771815,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-INT,"Integration & Int Services with RCM, EC etc",https://userapps.support.sap.com/sap/support/knowledge/en/3295769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-JOB,Job Offer not to be found/ to be removed to Job Boards,https://userapps.support.sap.com/sap/support/knowledge/en/2791695,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-JOB,Job Offer not to be found/ to be removed to Job Boards,https://userapps.support.sap.com/sap/support/knowledge/en/2870638,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-JSM,Job Boards/Schools Management,https://userapps.support.sap.com/sap/support/knowledge/en/2694832,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-JSM,Job Boards/Schools Management,https://userapps.support.sap.com/sap/support/knowledge/en/3063425,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-RUL,"Field Mapping, Job Board & Posting Rule Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2743231,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-RUL,"Field Mapping, Job Board & Posting Rule Profile",https://userapps.support.sap.com/sap/support/knowledge/en/2958511,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-RUL,"Field Mapping, Job Board & Posting Rule Profile",https://userapps.support.sap.com/sap/support/knowledge/en/3263339,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-UMN,User Management,https://userapps.support.sap.com/sap/support/knowledge/en/2791695,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-USE,Interface Use,https://userapps.support.sap.com/sap/support/knowledge/en/2694832,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-USE,Interface Use,https://userapps.support.sap.com/sap/support/knowledge/en/2791695,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-USE,Interface Use,https://userapps.support.sap.com/sap/support/knowledge/en/2811284,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-RPO-USE,Interface Use,https://userapps.support.sap.com/sap/support/knowledge/en/2956383,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-RPO,03
+LOD-SF-SBP,SAP Best Practices for SuccessFactors,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,22
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2218720,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2473125,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2493928,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2536013,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM,Succession Management,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,08
+LOD-SF-SCM-ADM,"Admin Center, RBP, Permissions and Settings",https://userapps.support.sap.com/sap/support/knowledge/en/2550381,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-MXG,Matrix Grid Reports (9 Box),https://userapps.support.sap.com/sap/support/knowledge/en/2536013,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-MXG,Matrix Grid Reports (9 Box),https://userapps.support.sap.com/sap/support/knowledge/en/2596953,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-NOM,Nominations - Form Based and Formless,https://userapps.support.sap.com/sap/support/knowledge/en/2259171,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-ORG,Succession Org Chart,https://userapps.support.sap.com/sap/support/knowledge/en/2259171,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-ORG,Succession Org Chart,https://userapps.support.sap.com/sap/support/knowledge/en/2473125,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-ORG,Succession Org Chart,https://userapps.support.sap.com/sap/support/knowledge/en/2550381,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-ORG,Succession Org Chart,https://userapps.support.sap.com/sap/support/knowledge/en/2909283,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-ORG,Succession Org Chart,https://userapps.support.sap.com/sap/support/knowledge/en/2935977,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-POS,"Position Imports, Sync, Tiles etc.",https://userapps.support.sap.com/sap/support/knowledge/en/2935977,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-PTV,Position Tile View,https://userapps.support.sap.com/sap/support/knowledge/en/2682336,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SCM-TS,Talent Search,https://userapps.support.sap.com/sap/support/knowledge/en/2491511,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SCM,08
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/0002301132,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3135030,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3303878,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3335072,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3403263,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3522228,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3619857,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3673380,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3711842,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,18
+LOD-SF-SWZ-ADM,Admin Access,https://userapps.support.sap.com/sap/support/knowledge/en/3299533,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-AUT,User Authentication Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3203000,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-AUT,User Authentication Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3672685,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-AUT,User Authentication Issues,https://userapps.support.sap.com/sap/support/knowledge/en/3784353,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-CNT,General Content (File Download & Upload),https://userapps.support.sap.com/sap/support/knowledge/en/3508944,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-CPG,Content Packages,https://userapps.support.sap.com/sap/support/knowledge/en/3523137,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-LAN,Language Packs & Translation,https://userapps.support.sap.com/sap/support/knowledge/en/2494556,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-MOB,Mobile App,https://userapps.support.sap.com/sap/support/knowledge/en/3709634,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-PRV,User Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3616331,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-SRH,Search,https://userapps.support.sap.com/sap/support/knowledge/en/2802610,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-SRH,Search,https://userapps.support.sap.com/sap/support/knowledge/en/3405662,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-SWZ-SRH,Search,https://userapps.support.sap.com/sap/support/knowledge/en/3556330,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-SWZ,18
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/3560482,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/3618993,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/3744026,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/3764814,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,15
+LOD-SF-TIH-COC,Center of Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/2856564,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-COC,Center of Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3575269,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-COC,Center of Capabilities,https://userapps.support.sap.com/sap/support/knowledge/en/3804275,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JDM,Job Description Manager,https://userapps.support.sap.com/sap/support/knowledge/en/2229716,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JDM,Job Description Manager,https://userapps.support.sap.com/sap/support/knowledge/en/2856564,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JDM,Job Description Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3327912,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JDM,Job Description Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3421996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JDM,Job Description Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3469627,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JPB,Job Profile Builder,https://userapps.support.sap.com/sap/support/knowledge/en/2229716,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JPB,Job Profile Builder,https://userapps.support.sap.com/sap/support/knowledge/en/2507471,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-JPB-ADM,"Admin Center, Settings, Permissions",https://userapps.support.sap.com/sap/support/knowledge/en/3421996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH-JPB,15
+LOD-SF-TIH-JPB-MIG,Migration to Job Profile Builder,https://userapps.support.sap.com/sap/support/knowledge/en/2856564,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH-JPB,15
+LOD-SF-TIH-LIB,Attribute Library,https://userapps.support.sap.com/sap/support/knowledge/en/3394407,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-LIB,Attribute Library,https://userapps.support.sap.com/sap/support/knowledge/en/3421996,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3327912,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3381237,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3382676,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3418463,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3469627,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3485880,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3696432,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-POR,Growth Portfolio,https://userapps.support.sap.com/sap/support/knowledge/en/3600448,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-POR,Growth Portfolio,https://userapps.support.sap.com/sap/support/knowledge/en/3623125,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-POR,Growth Portfolio,https://userapps.support.sap.com/sap/support/knowledge/en/3749239,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TIH-POR,Growth Portfolio,https://userapps.support.sap.com/sap/support/knowledge/en/3783294,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TIH,15
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3261751,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3326962,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3345545,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3484062,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3500189,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3588775,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3621759,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3642966,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3691039,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3735336,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR,Time Tracking,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,10
+LOD-SF-TTR-CIO,Clock In/ Clock Out,https://userapps.support.sap.com/sap/support/knowledge/en/3345545,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-CIO,Clock In/ Clock Out,https://userapps.support.sap.com/sap/support/knowledge/en/3591518,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-CIO,Clock In/ Clock Out,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-FRM,Time Statement Form,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/2842504,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3111854,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3345545,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3497855,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3588775,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3621759,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TMS,Time Sheet,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-TTR-TTI,ESS Temporary Time Information,https://userapps.support.sap.com/sap/support/knowledge/en/3657214,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-TTR,10
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2084601,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2482450,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2484708,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2676893,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2748769,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2812743,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP,Variable Pay Programs,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,06
+LOD-SF-VRP-ER,"Eligibility Rules, configuration, etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3681681,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-EXR,Executive Review,https://userapps.support.sap.com/sap/support/knowledge/en/2484708,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-FRM,Forms & Templates,https://userapps.support.sap.com/sap/support/knowledge/en/2857189,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-MOB,Mobile Interface,https://userapps.support.sap.com/sap/support/knowledge/en/2518392,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2084801,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2447503,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/2812743,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-PS,Personal Statements,https://userapps.support.sap.com/sap/support/knowledge/en/3210045,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-VRP-SCR,"Software Changes, Services, Provisioning etc.",https://userapps.support.sap.com/sap/support/knowledge/en/3346452,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-VRP,06
+LOD-SF-WFA,Workforce Analytics & Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2280681,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-WFA,Workforce Analytics & Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2583618,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-WFA,Workforce Analytics & Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2692971,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-WFA,Workforce Analytics & Planning,https://userapps.support.sap.com/sap/support/knowledge/en/3350311,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,11
+LOD-SF-WFA-WA,Workforce Anaytics,https://userapps.support.sap.com/sap/support/knowledge/en/2537136,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-WFA,11
+LOD-SF-WFA-WA,Workforce Anaytics,https://userapps.support.sap.com/sap/support/knowledge/en/2692143,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,LOD-SF-WFA,11
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3723223,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3723872,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3731740,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3736892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3740911,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3765017,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3768147,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3775710,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-INT,Integration,https://userapps.support.sap.com/sap/support/knowledge/en/3831267,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-JOB,Job,https://userapps.support.sap.com/sap/support/knowledge/en/3723872,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-JOB,Job,https://userapps.support.sap.com/sap/support/knowledge/en/3730688,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-JOB,Job,https://userapps.support.sap.com/sap/support/knowledge/en/3765017,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-SSO,Single Sign On,https://userapps.support.sap.com/sap/support/knowledge/en/3792082,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-UMN,User Management,https://userapps.support.sap.com/sap/support/knowledge/en/3730688,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-UMN,User Management,https://userapps.support.sap.com/sap/support/knowledge/en/3731740,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-UMN,User Management,https://userapps.support.sap.com/sap/support/knowledge/en/3736892,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+MNA-SR-WIN,Winston,https://userapps.support.sap.com/sap/support/knowledge/en/3731740,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,19
+PA-FIO-FO,My Forms,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-PA-CZ,Czech Republic,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-PA-HK,Hong Kong,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-PA-NL,Netherlands,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-PA-SG,Singapore,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-PA-ZA,South Africa,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PA-SFI-TM,Integration with SuccessFactors BizX Talent Management,https://userapps.support.sap.com/sap/support/knowledge/en/3661156,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,13
+PY-AT,Austria,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-BR,Brazil,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-CA,Canada,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-CZ,Czech Republic,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-DE,Germany,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-ES,Spain,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-GB,United Kingdom,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-MY,Malaysia,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-NO,Norway,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-PT,Portugal,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-RO,Romania,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-SK,Slovakia,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-US,USA,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,,09
+PY-US-TR,Tax Reporter,https://userapps.support.sap.com/sap/support/knowledge/en/3713578,SAP KBA component metadata,2026-11-28,SAP published,Unconfirmed,,PY-US,09

@@ -1,0 +1,360 @@
+Component,Description
+BC-XI-CON-SUF,SuccessFactors Adapter
+EP-WZ,SAP Build Work Zone
+EP-WZ-ADMIN-TOOLS,Deactivated. Use a specialized component based on the issue.
+EP-WZ-ONB,Onboarding for advanced edition
+LOD-ANA-OEM,Embedded usage of SAP Analytics Cloud
+LOD-EC-ECP-EDR,Employee Data Replication
+LOD-EC-ECP-EPM,Scope Clarification
+LOD-EC-ECP-GLO,Globalization
+LOD-EC-ECP-PY,Payroll Integration EC to Employee Central Payroll
+LOD-EC-ECP-SF,Employee Central Payroll functionality part of SF
+LOD-EC-ECP-SF-MAS,Employee Data Maintenance via Mashups
+LOD-EC-ECP-SF-PST,EC Payroll Pay Statement
+LOD-EC-ECP-TIM,Time Data Replication
+LOD-EC-INT-EE,Employee Integration EC to ERP On Premise
+LOD-EC-INT-ORG,Org Integration EC to ERP On Premise
+LOD-EC-INT-TIM,Time Management Integration EC to ERP On Premise
+LOD-EC-INT-UI,UI Integration with ERP On Premise
+LOD-HCI-PI-OPS,Cloud Operations
+LOD-HCI-PI-RT,Integration Runtime
+LOD-SF-ANA,"Analytics & Reporting (Ad Hoc, YouCalc, ORD)"
+LOD-SF-ANA-ADH,Adhoc Reports & Report Builder
+LOD-SF-ANA-ADV,Advanced Reporting (ODS)
+LOD-SF-ANA-DSH,YouCalc Dashboards and Tiles (Dashboards 2.0)
+LOD-SF-ANA-EXP,"Report Exports (Ad Hoc, YouCalc, ORD)"
+LOD-SF-ANA-ORD,Online Report Designer
+LOD-SF-ANA-PRV,Provisioning Changes
+LOD-SF-ANA-RCT,Report Centre
+LOD-SF-ANA-RCT-CAN,Report - Canvas
+LOD-SF-ANA-SAC,Stories in People Analytics
+LOD-SF-ANA-SAC-ADM,"SF Admin configurations (Security Center, Provisioning)"
+LOD-SF-ANA-SAC-QDS,"Query Designer - Filter, Calculated Column, Params"
+LOD-SF-CAL,Calibration Module
+LOD-SF-CAL-ADM,"Admin Tools, Permissions, Settings"
+LOD-SF-CAL-EML,"Emails, Notification & Alerts"
+LOD-SF-CAL-EP,Calibrating with Employee Profile
+LOD-SF-CAL-PM,Calibrating with Performance Form Data
+LOD-SF-CAL-SES,"Sessions, Creating, Managing etc."
+LOD-SF-CDP,Career Development Planning
+LOD-SF-CDP-ADM,"Admin Tools, Permissions, Settings"
+LOD-SF-CDP-CW,Career Worksheet
+LOD-SF-CDP-FAM,"Attributes, Job Families and Roles"
+LOD-SF-CDP-INT,"CDP Integrations, LMS, PM, EC etc."
+LOD-SF-CDP-LA,Learning Activity Plan (LMS)
+LOD-SF-CDP-MOB,Mobile Interface
+LOD-SF-CDP-SCR,"Software Changes, Services, Provisioning etc."
+LOD-SF-CDP-TMP,Template Management
+LOD-SF-CMP,Compensation Management
+LOD-SF-CMP-EC,"EC data, EC mappings, configuration & settings"
+LOD-SF-CMP-EXR,Executive Review
+LOD-SF-CMP-FRM,Forms & Templates
+LOD-SF-CMP-INT,Integrations & Intelligent Services EC
+LOD-SF-CMP-MOB,Mobile Interface
+LOD-SF-CMP-PS,Personal Statements
+LOD-SF-CMP-SCR,"Software Changes, Services, Provisioning etc."
+LOD-SF-CMP-VAR,Compensation Integration Issues with Variable Pay
+LOD-SF-CPM,Continuous Performance Management
+LOD-SF-CPM-ACT,Activities
+LOD-SF-CPM-ADM,"Admin Center, RBP."
+LOD-SF-CPM-FBK,"Achievement Feedback, Get Feedback"
+LOD-SF-CPM-MOB,Mobile
+LOD-SF-CPM-POD,"Home Page, Pods and Portlets, To Do List"
+LOD-SF-CPM-REP,"Reporting & Analytics, Data Imports & Exports"
+LOD-SF-DT,Dynamic Teams
+LOD-SF-EAS,SuccessFactors Ecosystem Applications & Services
+LOD-SF-EAS-WZC,HR Content Cards in SAP SuccessFactors Work Zone
+LOD-SF-EC,Employee Central
+LOD-SF-EC-ADM,Admin Tools
+LOD-SF-EC-ADV,Advances
+LOD-SF-EC-ALR,Alerts and Notifications
+LOD-SF-EC-APM,Employee Central Apprentice Management
+LOD-SF-EC-BCI,Business Configuration UI
+LOD-SF-EC-CGA,Concurrent Employment & Global Assignment
+LOD-SF-EC-CMP,Compensation Information / Rules for Compensation Information
+LOD-SF-EC-CMP-ACD,Alternate Cost Distribution
+LOD-SF-EC-CMP-CAL,"Calculated - Pay Comp Groups, Compa/ Range & Charts"
+LOD-SF-EC-CMP-EVN,"Events, Derivation & Employee Status"
+LOD-SF-EC-CMP-FOR,Forward Propagation
+LOD-SF-EC-CMP-NRE,Spot Bonus & Non-Recurring Payments
+LOD-SF-EC-CMP-PSC,"Pay Scales - Obj Structure, Increases & Grade Step"
+LOD-SF-EC-CMP-RBP,Compensation Information Role-Based Permissions
+LOD-SF-EC-CMP-REC,Recurring Payments
+LOD-SF-EC-CMP-RUL,Business Rules
+LOD-SF-EC-CMP-UI,History or MSS UI
+LOD-SF-EC-CON,Concurrent Employment
+LOD-SF-EC-CSO,Company Structure Overview
+LOD-SF-EC-CWF,Contingent Workforce Management
+LOD-SF-EC-DED,Deductions
+LOD-SF-EC-DIA,Diagnostic Tool
+LOD-SF-EC-DOC,Document Generation
+LOD-SF-EC-DPD,Dependents Management
+LOD-SF-EC-EDP,Employee Data Imports
+LOD-SF-EC-EDP-JOB,Job Information Imports
+LOD-SF-EC-EDP-NRE,Spot Bonus & Non-Recurring Payments Import
+LOD-SF-EC-EDP-TER,Termination Details Import
+LOD-SF-EC-EMP,Employment Information
+LOD-SF-EC-FOO,Foundation Objects
+LOD-SF-EC-GA,Global Assignment
+LOD-SF-EC-GBF,Global Benefits
+LOD-SF-EC-HDP,Higher Duties
+LOD-SF-EC-HIR,"Hire, Rehire / Rules for Hire"
+LOD-SF-EC-HRS,HRIS Sync
+LOD-SF-EC-INT,"Integration - EC to RCM, ONB, CVP"
+LOD-SF-EC-INT-SR,Integration with SmartRecruiters
+LOD-SF-EC-JOB,Job Information and Propagation
+LOD-SF-EC-JOB-CSF,Country Specific Configurations
+LOD-SF-EC-JOB-EVN,"Events, Derivation & Employee Status"
+LOD-SF-EC-JOB-FWP,Forward Propagation
+LOD-SF-EC-JOB-OAS,Object Associations and Field Criteria
+LOD-SF-EC-JOB-OFF,Off Cycle Event Batch
+LOD-SF-EC-JOB-PKL,Picklists
+LOD-SF-EC-JOB-RBP,Job Information Role-Base Permissions
+LOD-SF-EC-JOB-RUL,Rules for Job Information
+LOD-SF-EC-JOB-UI,History UI & MSS UI
+LOD-SF-EC-JRL,Job Relationships
+LOD-SF-EC-LOC,Localization
+LOD-SF-EC-MDF,MDF & EC2MDF Migration
+LOD-SF-EC-MOB,Mobile
+LOD-SF-EC-PAY,Payment Information
+LOD-SF-EC-PER,Person Information
+LOD-SF-EC-PER-PRS,"Personal Info - Config, Rules, RBP, UI"
+LOD-SF-EC-POS,Position Management
+LOD-SF-EC-POS-RTR,Right to Return
+LOD-SF-EC-PP3,People Profile (PP3)
+LOD-SF-EC-PRV,Provisioning Changes
+LOD-SF-EC-RBP,Role-Based Permissions
+LOD-SF-EC-REP,Reporting Data (EC core only)
+LOD-SF-EC-RUL,DO NOT USE - Business Rules & Event Derivation
+LOD-SF-EC-TAX,Income Tax for India
+LOD-SF-EC-TER,Termination
+LOD-SF-EC-TIM,Time Off
+LOD-SF-EC-TIM-ABS,"Absence error's - Calculations, Deductions, TT&ET"
+LOD-SF-EC-TIM-JOB,Time Management in Job Info - Records & Objects
+LOD-SF-EC-TIM-PYT,"Payouts - Self Service, Admin, Termination"
+LOD-SF-EC-TIM-RUL,Rules for Time Off
+LOD-SF-EC-TIM-UI,Team Absence Calender/ Workbench/ ESS UI's
+LOD-SF-EC-TMS,Time Sheet
+LOD-SF-EC-TMS-OBJ,"Object Configuration - TRP, TP, WS, TT, TRM"
+LOD-SF-EC-TMS-TV,"Time Valuation - Collectors, Groups, In Lieu, AA2"
+LOD-SF-EC-TMS-UI,"UI - Errors, Trace, RBP, Permissions, Status"
+LOD-SF-EC-WFL,Workflows
+LOD-SF-EP,People Profile
+LOD-SF-EP-ADM,Roles & Permission / Directory search
+LOD-SF-EP-BCI,BCUI & Data Model (XML) Configuration
+LOD-SF-EP-BGD,Background Elements
+LOD-SF-EP-CPP,Configure People Profile
+LOD-SF-EP-FPP,People Profile - Full Profile
+LOD-SF-EP-JOB,Scheduled jobs
+LOD-SF-EP-PP3,DO NOT USE [Use a sub component of LOD-SF-EP]
+LOD-SF-EP-PPP,People Profile - Preview
+LOD-SF-EP-SPP,People Profile - Spotlight
+LOD-SF-EP-TRD,Trend Elements
+LOD-SF-EP-UI,People Profile UI (PP3 UI)
+LOD-SF-GM,Goal Management
+LOD-SF-GM-ADM,"Admin Tools, Settings, Permissions"
+LOD-SF-GM-MOB,Mobile
+LOD-SF-INT,Integrations
+LOD-SF-INT-API,API & Adhoc API Framework
+LOD-SF-INT-BPI,Dell & Boomi Infrastructure
+LOD-SF-INT-CE,Compound Employee API
+LOD-SF-INT-CPI,Standard SF to 3rd Party CPI (HCI) Content
+LOD-SF-INT-CUS,SF Boomi & CPI (HCI) Custom Content
+LOD-SF-INT-DRM,Data Replication Monitor
+LOD-SF-INT-EC,Employee Central SFAPI & OData Entities
+LOD-SF-INT-INC,Integration Center
+LOD-SF-INT-INC-JOB,Integration Center Job
+LOD-SF-INT-INC-ODATA,ODATA API In Integration Center
+LOD-SF-INT-INC-XM,Execution Manager Dashboard
+LOD-SF-INT-ODATA,OData API Framework
+LOD-SF-INT-ODATA-OAU,ODATA OAUTH Authentication
+LOD-SF-INT-PAY,please use LOD-EC-GCP-PY*
+LOD-SF-JAM,SAP Jam
+LOD-SF-JAM-LAN,Language Packs & Translation
+LOD-SF-JAM-SWZ,Collaboration Features
+LOD-SF-LMS,Learning Management System
+LOD-SF-LMS-ADM,"System Admin, Global Variables, References"
+LOD-SF-LMS-BCJ,"Assign (bulk), Add/ Delete Sub/ Cur, Revise, Import"
+LOD-SF-LMS-CNT,Content
+LOD-SF-LMS-COR,"LMS Core - Items, Catalog, Curricula"
+LOD-SF-LMS-DSE,Data Service Extracts
+LOD-SF-LMS-IMP,Import Data Tool
+LOD-SF-LMS-INT,Integrations with BizX
+LOD-SF-LMS-ITE,Items
+LOD-SF-LMS-MOB,Mobile Application Issues Only
+LOD-SF-LMS-ODA,Web Services OData
+LOD-SF-LMS-PCM,iContent
+LOD-SF-LMS-PRO,Programs
+LOD-SF-LMS-REP,Reporting Data
+LOD-SF-LMS-SCH,Class - Scheduled Offerings
+LOD-SF-LMS-SER,Config.
+LOD-SF-LMS-SSO,LMS SSO
+LOD-SF-LMS-TAP,Approvals
+LOD-SF-LMS-TIL,Landing Page and Tiles
+LOD-SF-LMS-TLS,Web Services & Tools
+LOD-SF-LMS-VLS,Virtual Learning System
+LOD-SF-MDF,Metadata Framework
+LOD-SF-MDF-ALR,MDF Alerts
+LOD-SF-MDF-AUD,MDF Audit
+LOD-SF-MDF-IMP,Import and Export Issues
+LOD-SF-MDF-MGD,"Manage Data - Create, Update & Delete"
+LOD-SF-MDF-OBJ,Object Definition & Field Related Issues
+LOD-SF-MDF-PPX,MDF on New People Profile
+LOD-SF-MDF-RBP,RBP Permissions on Objects
+LOD-SF-MDF-RUL,Custom Oject based Business Rules
+LOD-SF-MDF-UI,"UI Config, Layout & Rules"
+LOD-SF-MDF-WFL,Custom Object based Workflows
+LOD-SF-MEN,Mentoring
+LOD-SF-MEN-ADM,Admin Center and Setttings
+LOD-SF-MEN-PER,"Permissions, RBP, Roles"
+LOD-SF-MTR,360 Multi Rater
+LOD-SF-OBD,Onboarding
+LOD-SF-OBD-ACC,SuccessFactors Onboarding Accessibility
+LOD-SF-OBD-ADM,"Admin Tools, Settings, Permissions"
+LOD-SF-OBD-EML,Emails and Notifications
+LOD-SF-OBD-INT,Integrations with Onboarding
+LOD-SF-OBD-MOB,Mobile Interface
+LOD-SF-OBD-NHA,New Hire Activity
+LOD-SF-OBD-SCR,"Software Changes, Services, Provisioning etc."
+LOD-SF-OBX,Onboarding 2.0
+LOD-SF-OBX-ACC,Accessibility
+LOD-SF-OBX-ADM,Admin UI
+LOD-SF-OBX-CDC,Custom Data Collection
+LOD-SF-OBX-DBD,Dashboard
+LOD-SF-OBX-DC,Personal Data Collection
+LOD-SF-OBX-DM,Document Management
+LOD-SF-OBX-DOC,Generation of Documents using PFS
+LOD-SF-OBX-DSN,Docusign Integration
+LOD-SF-OBX-HP,Home Page for Onboarding 2.0/ Tiles
+LOD-SF-OBX-NF,Notifications Framework
+LOD-SF-OBX-NHA,"New Hire Activities (activities, tasks, buddy, equipment)"
+LOD-SF-OBX-NHR,Onboardee Data Review
+LOD-SF-OBX-ODM,Data Model
+LOD-SF-OBX-PDC,Personal Data Collection
+LOD-SF-OBX-RCM,Initiate onboarding from RCM
+LOD-SF-OBX-REP,Suite Reporting SAC
+LOD-SF-OBX-SR,Integration with SmartRecruiters
+LOD-SF-OMP,Opportunity Marketplace
+LOD-SF-OMP-ADM,"Admin Tools, Permissions, Settings"
+LOD-SF-OMP-ASM,Assignments
+LOD-SF-PLT,Platform Foundational Capabilities
+LOD-SF-PLT-BKP,"Backup, Database Restore & Disaster Recovery"
+LOD-SF-PLT-CER,SAML Certificate Change
+LOD-SF-PLT-IAS,Identity Authentication Services (IAS) With BizX
+LOD-SF-PLT-JOU,Joule in SuccessFactors
+LOD-SF-PLT-MNG,Manage user Issues
+LOD-SF-PLT-MOB,Mobile Issues
+LOD-SF-PLT-NAV,Custom Navigation
+LOD-SF-PLT-NCC,New Instance Creation
+LOD-SF-PLT-PRVR,Issues with Manage Provisioning Access Tool
+LOD-SF-PLT-PSI,Product Security Inquiries
+LOD-SF-PLT-RBP,Role Based Permissions
+LOD-SF-PLT-SHW,WalkMe & Show Me Features
+LOD-SF-PLT-SUP,Built-In Support in SuccessFactors
+LOD-SF-PM,Performance Management
+LOD-SF-PM-ADM,"Admin Center, RBP, Permissions and Settings"
+LOD-SF-PM-CAL,PM-Calibration Issues Specific to PM Forms
+LOD-SF-PM-FAM,Competencies Behaviors Families and Roles
+LOD-SF-PM-FRM,Forms & Templates
+LOD-SF-PM-GM,Goals in PM Form
+LOD-SF-PM-TR,Team Rater / Stack Ranker
+LOD-SF-PRS,Presentations
+LOD-SF-RCM,Recruiting Management
+LOD-SF-RCM-ADM,"Admin Center, RBP, Permissions and Settings"
+LOD-SF-RCM-API,Webservices & APIs
+LOD-SF-RCM-APP,Applicants and Job Applications
+LOD-SF-RCM-APP-LWB,Latest applicant WorkBench
+LOD-SF-RCM-BCI,Background Check
+LOD-SF-RCM-CAN,"General Candidate Issues (not Offers, not Profiles)"
+LOD-SF-RCM-CAO,"Candidate Offers, Offer Letters"
+LOD-SF-RCM-EML,Recruiting Emails and Notifications
+LOD-SF-RCM-INT,Integration Center & Intelligent Services
+LOD-SF-RCM-IVW,"Interview Central, Interviews, Scheduling etc"
+LOD-SF-RCM-JOB,Job Postings & Requisitions
+LOD-SF-RCM-MOB,"Mobile Interface, Mobile Apply"
+LOD-SF-RCM-POR,Career and Agency Portals
+LOD-SF-RCM-REP,"Reporting & Analytics, Data Imports & Exports"
+LOD-SF-RCM-RMK,RMK Interface
+LOD-SF-RCM-SYS,"System Performance, Usability, Errors, Security"
+LOD-SF-RMK,Recruiting Marketing
+LOD-SF-RMK-CER,"Certificate Renewal, IP Address, Domain"
+LOD-SF-RMK-COR,RMK Core Platform
+LOD-SF-RMK-CSB,Career Site Builder
+LOD-SF-RMK-CSB-CPT,"CSB component, content, category, landing page confi issues"
+LOD-SF-RMK-CSB-SEA,"Search settings, search results"
+LOD-SF-RMK-INT,"Int with RCM, Data Mapping, AwLi, Multilocation posting"
+LOD-SF-RNR,Reward and Recognition
+LOD-SF-RPO,Recruiting Posting
+LOD-SF-RPO-INT,"Integration & Int Services with RCM, EC etc"
+LOD-SF-RPO-JOB,Job Offer not to be found/ to be removed to Job Boards
+LOD-SF-RPO-JSM,Job Boards/Schools Management
+LOD-SF-RPO-RUL,"Field Mapping, Job Board & Posting Rule Profile"
+LOD-SF-RPO-UMN,User Management
+LOD-SF-RPO-USE,Interface Use
+LOD-SF-SBP,SAP Best Practices for SuccessFactors
+LOD-SF-SCM,Succession Management
+LOD-SF-SCM-ADM,"Admin Center, RBP, Permissions and Settings"
+LOD-SF-SCM-MXG,Matrix Grid Reports (9 Box)
+LOD-SF-SCM-NOM,Nominations - Form Based and Formless
+LOD-SF-SCM-ORG,Succession Org Chart
+LOD-SF-SCM-POS,"Position Imports, Sync, Tiles etc."
+LOD-SF-SCM-PTV,Position Tile View
+LOD-SF-SCM-TS,Talent Search
+LOD-SF-SWZ,Digital Workplace Service in Work Zone Advanced edition
+LOD-SF-SWZ-ADM,Admin Access
+LOD-SF-SWZ-AUT,User Authentication Issues
+LOD-SF-SWZ-CNT,General Content (File Download & Upload)
+LOD-SF-SWZ-CPG,Content Packages
+LOD-SF-SWZ-LAN,Language Packs & Translation
+LOD-SF-SWZ-MOB,Mobile App
+LOD-SF-SWZ-PRV,User Provisioning
+LOD-SF-SWZ-SRH,Search
+LOD-SF-TIH,Talent Intelligence Hub and Job Profiles
+LOD-SF-TIH-COC,Center of Capabilities
+LOD-SF-TIH-JDM,Job Description Manager
+LOD-SF-TIH-JPB,Job Profile Builder
+LOD-SF-TIH-JPB-ADM,"Admin Center, Settings, Permissions"
+LOD-SF-TIH-JPB-MIG,Migration to Job Profile Builder
+LOD-SF-TIH-LIB,Attribute Library
+LOD-SF-TIH-MIG,Migration to Talent Intelligence Hub
+LOD-SF-TIH-POR,Growth Portfolio
+LOD-SF-TTR,Time Tracking
+LOD-SF-TTR-CIO,Clock In/ Clock Out
+LOD-SF-TTR-FRM,Time Statement Form
+LOD-SF-TTR-TMS,Time Sheet
+LOD-SF-TTR-TTI,ESS Temporary Time Information
+LOD-SF-VRP,Variable Pay Programs
+LOD-SF-VRP-ER,"Eligibility Rules, configuration, etc."
+LOD-SF-VRP-EXR,Executive Review
+LOD-SF-VRP-FRM,Forms & Templates
+LOD-SF-VRP-MOB,Mobile Interface
+LOD-SF-VRP-PS,Personal Statements
+LOD-SF-VRP-SCR,"Software Changes, Services, Provisioning etc."
+LOD-SF-WFA,Workforce Analytics & Planning
+LOD-SF-WFA-WA,Workforce Anaytics
+MNA-SR-INT,Integration
+MNA-SR-JOB,Job
+MNA-SR-SSO,Single Sign On
+MNA-SR-UMN,User Management
+MNA-SR-WIN,Winston
+PA-FIO-FO,My Forms
+PA-PA-CZ,Czech Republic
+PA-PA-HK,Hong Kong
+PA-PA-NL,Netherlands
+PA-PA-SG,Singapore
+PA-PA-ZA,South Africa
+PA-SFI-TM,Integration with SuccessFactors BizX Talent Management
+PY-AT,Austria
+PY-BR,Brazil
+PY-CA,Canada
+PY-CZ,Czech Republic
+PY-DE,Germany
+PY-ES,Spain
+PY-GB,United Kingdom
+PY-MY,Malaysia
+PY-NO,Norway
+PY-PT,Portugal
+PY-RO,Romania
+PY-SK,Slovakia
+PY-US,USA
+PY-US-TR,Tax Reporter

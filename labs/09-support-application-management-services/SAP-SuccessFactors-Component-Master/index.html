@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Search SAP-published SuccessFactors support components and their official references.">
+<title>SAP SuccessFactors AMS Support Component Explorer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:hsl(149 41% 17%);--muted:hsl(146 22% 32%);--paper:hsl(105 40% 98%);--line:hsl(100 32% 82%);--green:hsl(142 52% 29%);--lime:hsl(77 70% 82%);--mint:hsl(145 58% 89%);--white:hsl(0 0% 100%)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:600 .89rem/1.55 Comfortaa, sans-serif}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+header{position:sticky;top:0;z-index:1;background:linear-gradient(115deg,var(--mint),var(--lime))}
+.brand{display:grid;grid-template-columns:1fr 1fr auto;gap:1rem;align-items:center;padding:.55rem clamp(.75rem,2vw,2rem)}
+h1{font-size:clamp(1rem,2vw,1.65rem);line-height:1.2;margin:0}
+small{display:block;color:var(--muted)}
+blockquote{margin:0;text-align:center;font-size:.82rem;color:var(--muted)}
+.identity{display:grid;justify-items:end;text-align:right;font-size:.65rem}
+.identity img{display:block;width:min(136px,28vw);height:auto}
+.progress{height:6px;background:var(--mint)}
+.progress div{background:var(--green);height:100%;width:0}
+.shell{display:grid;grid-template-columns:minmax(0,13.5rem) minmax(0,1fr);gap:1rem;padding:1rem clamp(.75rem,2vw,2rem);max-width:100rem;margin:auto}
+.shell:has(#nav[hidden]){grid-template-columns:minmax(0,1fr)}
+nav{min-width:0}
+nav button{display:flex;width:100%;justify-content:space-between;gap:.4rem;text-align:left;border:0;background:transparent;padding:.55rem;line-height:1.25}
+nav button[aria-current=true]{background:var(--mint);font-weight:700}
+nav span:last-child{color:var(--muted)}
+.controls,.metrics,.links{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+.metrics{margin:.7rem 0}
+.metrics span{background:var(--mint);padding:.3rem .55rem;border-radius:.35rem}
+.controls label{display:grid;gap:.2rem;min-width:0}
+.controls label:first-child{flex:1;min-width:min(16rem,100%)}
+input,select,button,.download{border:1px solid var(--line);border-radius:.45rem;background:var(--white);padding:.55rem .65rem;min-height:44px}
+input,select{width:100%}
+button,.download{cursor:pointer}
+.download{text-decoration:none;display:inline-flex;align-items:center}
+details,.leaf{border:1px solid var(--line);background:var(--white);border-radius:.45rem;margin:.4rem 0;padding:.5rem .65rem;overflow-wrap:anywhere}
+summary{cursor:pointer}
+summary::marker{color:var(--green)}
+.children{padding-left:clamp(.18rem,1vw,.8rem)}
+.component-code{font:700 .88rem ui-monospace,monospace;color:var(--green)}
+.description{margin-left:.4rem}
+.meta{display:flex;gap:.3rem .65rem;align-items:center;flex-wrap:wrap;margin:.3rem 0 0;color:var(--muted);font-size:.78rem}
+.meta button{font-size:.78rem}
+#notice{margin:.65rem 0;max-width:85ch}
+@media(max-width:700px){.brand{grid-template-columns:1fr auto;gap:.35rem}.brand blockquote{grid-row:2;grid-column:1/-1}.identity{max-width:10rem}.shell{grid-template-columns:minmax(0,1fr)}nav{max-height:35vh;overflow:auto}.controls label{flex:1 1 8rem}.links{gap:.35rem}}
+@media print{header{position:static}.progress,nav,button,.controls{display:none}}
+</style>
+<script defer src="explorer.js"></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div><small>Lab 09 · Support</small><h1>SAP SuccessFactors AMS Support Component Explorer</h1></div>
+    <blockquote>“Start with the evidence, then choose the route.”</blockquote>
+    <div class="identity"><img src="successlabs-academy-logo.png" alt="SuccessLabs Academy"><span>Architecting Experiences for a Better World.</span></div>
+  </div>
+  <div class="progress" aria-hidden="true"><div id="reading"></div></div>
+</header>
+<div class="shell">
+  <nav id="nav" aria-label="Module counts" hidden></nav>
+  <main>
+    <div class="links">
+      <button id="toggle" type="button" aria-expanded="false" aria-controls="nav">Modules</button>
+      <a class="download" href="SAP-SuccessFactors-Master-Components.csv" download>Download CSV</a>
+      <a class="download" href="SAP-SuccessFactors-Component-Master.xlsx" download>Download Excel</a>
+      <a href="Source-Verification-Registry.csv" download>Source registry</a>
+      <a href="https://github.com/nbnayak88/successlabs-hr-autonomous-workforce/blob/main/labs/09-support-application-management-services/SAP-SuccessFactors-Component-Master/Research-Gap-Register.md">Research gaps</a>
+    </div>
+    <div class="metrics" id="metrics" aria-live="polite"></div>
+    <p id="notice">Public SAP sources confirm the published codes. SAP for Me selectability is unconfirmed. The hierarchy follows the nearest documented code prefix.</p>
+    <div class="controls">
+      <label>Search<input id="query" type="search" placeholder="Component code or description"></label>
+      <label>Module<select id="module"><option value="">All modules</option></select></label>
+      <label>Lifecycle<select id="lifecycle"><option value="">Any lifecycle</option><option>Active</option><option>Legacy</option><option>Maintenance mode</option><option>Unconfirmed</option></select></label>
+      <label>Verification<select id="verification"><option value="">Any verification</option><option>SAP published</option><option>Unverified candidate</option></select></label>
+    </div>
+    <p id="result-count" role="status">Loading the component master…</p>
+    <section id="results" aria-label="Component results"></section>
+    <span id="copy-status" role="status"></span>
+  </main>
+</div>
+</body>
+</html>
