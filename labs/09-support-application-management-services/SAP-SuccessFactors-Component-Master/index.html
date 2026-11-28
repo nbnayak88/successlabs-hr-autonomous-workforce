@@ -22,12 +22,12 @@ blockquote{margin:0;text-align:center;font-size:.82rem;color:var(--muted)}
 .identity img{display:block;width:min(136px,28vw);height:auto}
 .progress{height:6px;background:var(--mint)}
 .progress div{background:var(--green);height:100%;width:0}
-.shell{display:grid;grid-template-columns:minmax(0,13.5rem) minmax(0,1fr);gap:1rem;padding:1rem clamp(.75rem,2vw,2rem);max-width:100rem;margin:auto}
+.shell{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:1rem;padding:1rem clamp(.75rem,2vw,2rem);max-width:100rem;margin:auto}
 .shell:has(#nav[hidden]){grid-template-columns:minmax(0,1fr)}
 nav{min-width:0}
-nav button{display:flex;width:100%;justify-content:space-between;gap:.4rem;text-align:left;border:0;background:transparent;padding:.55rem;line-height:1.25}
+nav button{display:flex;width:100%;justify-content:space-between;gap:.55rem;align-items:flex-start;text-align:left;margin:.25rem 0;padding:.6rem .65rem;line-height:1.4}
 nav button[aria-current=true]{background:var(--mint);font-weight:700}
-nav span:last-child{color:var(--muted)}
+nav span:last-child{color:var(--muted);flex:none;font-variant-numeric:tabular-nums}
 .controls,.metrics,.links{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
 .metrics{margin:.7rem 0}
 .metrics span{background:var(--mint);padding:.3rem .55rem;border-radius:.35rem}
@@ -63,10 +63,10 @@ summary::marker{color:var(--green)}
   <div class="progress" aria-hidden="true"><div id="reading"></div></div>
 </header>
 <div class="shell">
-  <nav id="nav" aria-label="Module counts" hidden></nav>
+  <nav id="nav" aria-label="Human Capital pathways" hidden></nav>
   <main>
     <div class="links">
-      <button id="toggle" type="button" aria-expanded="false" aria-controls="nav">Modules</button>
+      <button id="toggle" type="button" aria-expanded="false" aria-controls="nav">HR01–HR12</button>
       <a class="download" href="SAP-SuccessFactors-Master-Components.csv" download>Download CSV</a>
       <a class="download" href="SAP-SuccessFactors-Component-Master.xlsx" download>Download Excel</a>
       <a href="Source-Verification-Registry.csv" download>Source registry</a>

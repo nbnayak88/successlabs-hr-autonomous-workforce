@@ -113,16 +113,21 @@ async function load() {
     moduleSelect.append(option);
   }
   const navButtons = new Map();
-  for (const module of [{id: '', name: 'All modules', codes: data.components}, ...data.modules]) {
+  const hrStreams = data.streams.filter(stream => /^HR\d{2}$/.test(stream.code));
+  for (const stream of [{code: '', title: 'All HR pathways', count: data.components.length}, ...hrStreams]) {
     const button = node('button');
     button.type = 'button';
-    button.append(node('span', module.name), node('span', String(module.codes.length)));
+    const title = stream.code ? stream.code + ' · ' + stream.title.replace(/^Architecting /, '') : stream.title;
+    button.append(node('span', title), node('span', String(stream.count)));
     button.addEventListener('click', () => {
-      moduleSelect.value = module.id;
+      streamSelect.value = stream.code;
       render();
-      if (matchMedia('(max-width: 700px)').matches) setNavigation(false);
+      if (matchMedia('(max-width: 700px)').matches) {
+        setNavigation(false);
+        toggle.focus();
+      }
     });
-    navButtons.set(String(module.id), button);
+    navButtons.set(stream.code, button);
     nav.append(button);
   }
   const query = byId('query');
@@ -140,7 +145,7 @@ async function load() {
       node('span', 'Verified ' + data.date + ' IST'),
       node('span', 'Authenticated registry coverage unverified')
     );
-    for (const [id, button] of navButtons) button.setAttribute('aria-current', String(id === selection));
+    for (const [id, button] of navButtons) button.setAttribute('aria-current', String(id === streamSelect.value));
     const filtered = entries.filter(item => (!term || (item.code + ' ' + item.description).toLowerCase().includes(term)) &&
       (!activeModule || item.modules.includes(activeModule.id)) &&
       (!streamSelect.value || item.streams?.includes(streamSelect.value)) &&
