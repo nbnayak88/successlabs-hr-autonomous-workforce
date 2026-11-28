@@ -1,0 +1,140 @@
+Component,SAP source description,SAP source URL
+AP-RC-BDS-LM,ByDesign Studio Lifecycle Management,https://userapps.support.sap.com/sap/support/knowledge/en/3629999
+AP-RC-UIF-RT-B,ByD HTML5 Client (not for Cloud for Customer),https://userapps.support.sap.com/sap/support/knowledge/en/0003225780
+BC-AI-GEN-JAA,"Joule for developers, ABAP AI capabilities",https://userapps.support.sap.com/sap/support/knowledge/en/3735185
+BC-IAM-IDS,Identity Authentication Service,https://userapps.support.sap.com/sap/support/knowledge/en/3733441
+BDC-BW,SAP BW (PCE),https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-CON,SAP Business Data Cloud Connect,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-CPT,BDC Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-DBX,BDC Databricks,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-DPI-S4,Data Products and Insights for S4/HANA,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-DSP,SAP Datasphere features specifically related to BDC.,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-PROV,"Landing component for BDC Provisioning (DSP, SAC, BDC)",https://userapps.support.sap.com/sap/support/knowledge/en/3737550
+BDC-PROV-BDCC,BDC Cockpit Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BDC-PROV-BDCC,BDC Cockpit Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3737550
+BDC-PROV-DSP,Provisioning of DSP tenants via BDC,https://userapps.support.sap.com/sap/support/knowledge/en/3737550
+BDC-PROV-SAC,Provisioning of SAC tenants via BDC,https://userapps.support.sap.com/sap/support/knowledge/en/3737550
+BDC-SAC,SAP Analytics Cloud features specifically related to BDC.,https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+BPI-PA,SAP Build Process Automation,https://userapps.support.sap.com/sap/support/knowledge/en/3733441
+BPI-SIG-BM,SAP Signavio Benchmarking,https://userapps.support.sap.com/sap/support/knowledge/en/3496591
+BPI-SIG-CA-API,REST-API for SAP Signavio,https://userapps.support.sap.com/sap/support/knowledge/en/3354384
+BPI-SIG-CA-II,Insight & Initiatives in Process Transformation Projects,https://userapps.support.sap.com/sap/support/knowledge/en/3496591
+BPI-SIG-CA-SEC,Workspace Security for SAP Signavio Transformation Suite,https://userapps.support.sap.com/sap/support/knowledge/en/3428858
+BPI-SIG-CA-SEC-UM,User Management for SAP Signavio,https://userapps.support.sap.com/sap/support/knowledge/en/3215466
+BPI-SIG-HUB,SAP Signavio Process Collaboration Hub,https://userapps.support.sap.com/sap/support/knowledge/en/3496591
+BPI-SIG-PG-EDT,Process Governance Editor,https://userapps.support.sap.com/sap/support/knowledge/en/3539416
+BPI-SIG-PI-DM,Data model / ETL for SAP Signavio Process Intelligence,https://userapps.support.sap.com/sap/support/knowledge/en/3643384
+BPI-SIG-PI-DS,"Data Source (CSV, Connector)",https://userapps.support.sap.com/sap/support/knowledge/en/3555747
+BPI-SIG-PI-DS,"Data Source (CSV, Connector)",https://userapps.support.sap.com/sap/support/knowledge/en/3569671
+BPI-SIG-PI-INT,Integration / Schedules / SQL Filter / Delta criteria,https://userapps.support.sap.com/sap/support/knowledge/en/3650546
+BPI-SIG-PM-DIC,Dictionary for SAP Signavio Process Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3613248
+BPI-SIG-PM-EXP,Explorer for SAP Signavio Process Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3626041
+BPI-SIG-PM-MOD-EDT,Graphical Editor for SAP Signavio Process Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3499261
+BPI-SIG-PM-SET,Workspace Settings for SAP Signavio Process Manager,https://userapps.support.sap.com/sap/support/knowledge/en/3330489
+CA-BLD-JLE,SAP Build Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3646920
+CA-BLD-JLE-SKI,"SAP Build Joule Skills via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3674886
+CA-BLD-JLE-SKI,"SAP Build Joule Skills via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3707705
+CA-BLD-JLE-SKI,"SAP Build Joule Skills via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3722685
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3702049
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3707705
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3733441
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3735129
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3735185
+CA-BLD-JLE-TOO,"SAP Build Agent Tools via Joule Studio, classic edition",https://userapps.support.sap.com/sap/support/knowledge/en/3740317
+CA-DT-MIG,S/4HANA Migration Cockpit - Direct Transfer: Content,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-DT-MIG,S/4HANA Migration Cockpit - Direct Transfer: Content,https://userapps.support.sap.com/sap/support/knowledge/en/2965754
+CA-DT-MIG,S/4HANA Migration Cockpit - Direct Transfer: Content,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-DT-MIG-AFS,S/4HANA Migration Cockpit - Direct Transfer: AFS OP,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-DT-MIG-AFS,S/4HANA Migration Cockpit - Direct Transfer: AFS OP,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-DT-MIG-CF,SLT Central Finance Replication Content,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-DT-MIG-CF,SLT Central Finance Replication Content,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-DT-MIG-S4,S/4HANA Migration Cockpit - Direct Transfer: ERP OP,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-DT-MIG-S4,S/4HANA Migration Cockpit - Direct Transfer: ERP OP,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-GAIF-SCC,SAP Joule for Consultants,https://userapps.support.sap.com/sap/support/knowledge/en/3735185
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/2965754
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/2988692
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/3047880
+CA-GTF-MIG,SAP S/4HANA Data Migration Cockpit Content,https://userapps.support.sap.com/sap/support/knowledge/en/3704195
+CA-GTF-MIG-APP,S/4HANA Data Migration Content - App Development,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-GTF-MIG-APP,S/4HANA Data Migration Content - App Development,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3671258
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3702049
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3707705
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3722685
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3735185
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3788828
+CA-JOULE,Joule,https://userapps.support.sap.com/sap/support/knowledge/en/3799393
+CA-JOULE-AC,Admin Centre,https://userapps.support.sap.com/sap/support/knowledge/en/3735129
+CA-JOULE-CONSULT,"Consulting for Joule license, onboarding & general support.",https://userapps.support.sap.com/sap/support/knowledge/en/3674886
+CA-JOULE-CONSULT,"Consulting for Joule license, onboarding & general support.",https://userapps.support.sap.com/sap/support/knowledge/en/3740317
+CA-JOULE-PRV,Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3646920
+CA-JOULE-PRV,Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3733441
+CA-JOULE-TA,Tenant Administration,https://userapps.support.sap.com/sap/support/knowledge/en/3735129
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/2965754
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/2988692
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3023051
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3039598
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3047880
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3048691
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3350561
+CA-LT-MC,S/4HANA Migration Cockpit,https://userapps.support.sap.com/sap/support/knowledge/en/3704195
+CA-LT-PE,S/4HANA Migration Cockpit – Direct Transfer,https://userapps.support.sap.com/sap/support/knowledge/en/2965754
+CA-LT-PE,S/4HANA Migration Cockpit – Direct Transfer,https://userapps.support.sap.com/sap/support/knowledge/en/3704195
+CA-LT-SLT,SAP Landscape Transformation Replication Server (SLT),https://userapps.support.sap.com/sap/support/knowledge/en/2723019
+CA-ML-AIC,SAP AI Core,https://userapps.support.sap.com/sap/support/knowledge/en/3317169
+CA-ML-AILP,AI Launchpad,https://userapps.support.sap.com/sap/support/knowledge/en/3746997
+LIX-EAM-TRC,SAP LeanIX - Technology Risk and Compliance,https://userapps.support.sap.com/sap/support/knowledge/en/3706671
+LIX-INT-AIAGENTDIS,LeanIX AI Agent Discovery,https://userapps.support.sap.com/sap/support/knowledge/en/3761086
+LIX-INT-LIFECYCLECAT,LeanIX Integration lifecyclecatalog,https://userapps.support.sap.com/sap/support/knowledge/en/3707049
+LIX-INT-LIFECYCLECAT,LeanIX Integration lifecyclecatalog,https://userapps.support.sap.com/sap/support/knowledge/en/3710157
+LIX-INV-DISCVRYINBOX,LeanIX Inventory discoveryinbox,https://userapps.support.sap.com/sap/support/knowledge/en/3761086
+LIX-INV-PERMISSIONS,LeanIX Inventory permissions,https://userapps.support.sap.com/sap/support/knowledge/en/3768498
+LIX-MTM-SSO,SAP LeanIX MTM Single Sign-on,https://userapps.support.sap.com/sap/support/knowledge/en/3732628
+LIX-REP-STNDREPORTS,LeanIX Reporting standardreports,https://userapps.support.sap.com/sap/support/knowledge/en/3783959
+LOD-ANA,SAP Analytics Cloud (SAC),https://userapps.support.sap.com/sap/support/knowledge/en/3776358
+LOD-ANA-BI,"Business Intelligence Functionality, Analytic Models",https://userapps.support.sap.com/sap/support/knowledge/en/2703876
+LOD-ANA-PL,Planning,https://userapps.support.sap.com/sap/support/knowledge/en/2548960
+LOD-HCI-PI-OPS,Cloud Operations,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-HCI-PI-OPS-PROV,Provisioning,https://userapps.support.sap.com/sap/support/knowledge/en/3313303
+LOD-HCI-PI-RT,Integration Runtime,https://userapps.support.sap.com/sap/support/knowledge/en/3078373
+LOD-SF-PI,People Intelligence in Business Data Cloud (BDC),https://userapps.support.sap.com/sap/support/knowledge/en/3568017
+LOD-SF-PLT-SHW,WalkMe & Show Me Features,https://userapps.support.sap.com/sap/support/knowledge/en/2788698
+LOD-SF-PLT-SHW,WalkMe & Show Me Features,https://userapps.support.sap.com/sap/support/knowledge/en/3613792
+SBO-CRO-SMP,SAP Business One Service Marketplace issues,https://userapps.support.sap.com/sap/support/knowledge/en/2515725
+SBO-CRO-SUP,Support Processes and Services,https://userapps.support.sap.com/sap/support/knowledge/en/2515725
+SBO-HANA-ANA,"Analytics installation, config and replication",https://userapps.support.sap.com/sap/support/knowledge/en/3684468
+SBO-MM-MDD,Item Master Data,https://userapps.support.sap.com/sap/support/knowledge/en/3608928
+SBO-PP-BOM,Bill of Materials,https://userapps.support.sap.com/sap/support/knowledge/en/3608207
+SBO-PP-PRO,Production Order,https://userapps.support.sap.com/sap/support/knowledge/en/3765261
+SBO-SDK-DI,Data Interface,https://userapps.support.sap.com/sap/support/knowledge/en/3432140
+SRD-CC,Cross Components,https://userapps.support.sap.com/sap/support/knowledge/en/2531827
+SRD-CC-BTM,Business Task Management,https://userapps.support.sap.com/sap/support/knowledge/en/2688922
+SRD-CC-CI-CCS,ByD Service Control Center,https://userapps.support.sap.com/sap/support/knowledge/en/2594317
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3593275
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3600214
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3650528
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3651378
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3654208
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3680278
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3710250
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3731777
+SUS-PFM,Sustainability Footprint Management,https://userapps.support.sap.com/sap/support/knowledge/en/3762448
+SUS-PFM-INT,Sustainability Footprint Management - Integration with S4,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-RDP,Responsible Design and Production,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-SCT,Sustainability Control Tower,https://userapps.support.sap.com/sap/support/knowledge/en/3628415
+SUS-SCT,Sustainability Control Tower,https://userapps.support.sap.com/sap/support/knowledge/en/3666718
+SUS-SCT,Sustainability Control Tower,https://userapps.support.sap.com/sap/support/knowledge/en/3722198
+SV-CLM-AIC,Request activation of specific AI feature in CALM tenant.,https://userapps.support.sap.com/sap/support/knowledge/en/3777513
+SV-CLM-API,SAP Cloud ALM External API,https://userapps.support.sap.com/sap/support/knowledge/en/3336953
+SV-CLM-IMP,SAP Cloud ALM for Implementation,https://userapps.support.sap.com/sap/support/knowledge/en/3122822
+SV-CLM-IMP-DOC,Documentation Management,https://userapps.support.sap.com/sap/support/knowledge/en/3777513
+SV-CLM-IMP-TSK,"Task, Requirements and Defects",https://userapps.support.sap.com/sap/support/knowledge/en/3759809
+SV-CLM-IMP-TSK,"Task, Requirements and Defects",https://userapps.support.sap.com/sap/support/knowledge/en/3777513
+SV-CLM-IMP-TSK,"Task, Requirements and Defects",https://userapps.support.sap.com/sap/support/knowledge/en/3779921
+SV-CLM-IMP-TSK,"Task, Requirements and Defects",https://userapps.support.sap.com/sap/support/knowledge/en/3802784
+SV-CLM-INF-ONB,Onboarding/Provisioning and Decommissioning,https://userapps.support.sap.com/sap/support/knowledge/en/3632748
+SV-CLM-INF-UAM,User Management for SAP Cloud ALM,https://userapps.support.sap.com/sap/support/knowledge/en/3779921
+WME-LOB-INT,WalkMe Snippet Integration with LOB Platform,https://userapps.support.sap.com/sap/support/knowledge/en/3660584
