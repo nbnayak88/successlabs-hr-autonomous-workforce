@@ -16,7 +16,7 @@ function setNavigation(open) {
   nav.hidden = !open;
   toggle.setAttribute('aria-expanded', String(open));
 }
-setNavigation(false);
+setNavigation(matchMedia('(min-width: 701px)').matches);
 toggle.addEventListener('click', () => setNavigation(nav.hidden));
 
 let progressFrame;
@@ -121,7 +121,7 @@ async function load() {
     button.append(node('span', title), node('span', String(stream.count)));
     button.addEventListener('click', () => {
       streamSelect.value = stream.code;
-      render();
+      render(true);
       if (matchMedia('(max-width: 700px)').matches) {
         setNavigation(false);
         toggle.focus();
@@ -134,12 +134,8 @@ async function load() {
   const lifecycle = byId('lifecycle');
   const verification = byId('verification');
   const results = byId('results');
-  const tour = setupStreamTour(hrStreams.map(({code, title}) => [code, title.replace(/^Architecting /, '')]), code => {
-    streamSelect.value = code;
-    render();
-  });
-  function render() {
-    tour.sync(streamSelect.value);
+  const tour = setupComponentTour(() => render());
+  function render(reset = false) {
     const term = query.value.toLowerCase().trim();
     const selection = moduleSelect.value;
     const activeModule = modules.get(Number(selection));
@@ -156,10 +152,11 @@ async function load() {
       (!streamSelect.value || item.streams?.includes(streamSelect.value)) &&
       (!lifecycle.value || item.lifecycle === lifecycle.value) &&
       (!verification.value || item.verification === verification.value));
-    const visible = new Set(filtered.map(item => item.code));
+    const displayed = tour.items(filtered, Boolean(streamSelect.value), reset);
+    const visible = new Set(displayed.map(item => item.code));
     const children = new Map();
     const roots = [];
-    for (const item of filtered) {
+    for (const item of displayed) {
       let parent = item.parent;
       while (parent && !visible.has(parent)) parent = parent.includes('-') ? parent.slice(0, parent.lastIndexOf('-')) : '';
       if (!parent) {
@@ -174,8 +171,8 @@ async function load() {
     byId('result-count').textContent = filtered.length + ' matching entries.' + empty;
     updateProgress();
   }
-  query.addEventListener('input', render);
-  for (const select of [moduleSelect, lifecycle, verification, streamSelect]) select.addEventListener('change', render);
+  query.addEventListener('input', () => render(true));
+  for (const select of [moduleSelect, lifecycle, verification, streamSelect]) select.addEventListener('change', () => render(true));
   render();
 }
 

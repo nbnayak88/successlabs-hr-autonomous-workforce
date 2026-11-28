@@ -18,7 +18,7 @@ function setNav(open) {
   nav.hidden = !open;
   toggle.setAttribute('aria-expanded', String(open));
 }
-setNav(false);
+setNav(matchMedia('(min-width: 691px)').matches);
 toggle.addEventListener('click', () => setNav(nav.hidden));
 let frame;
 function progress() {
@@ -77,12 +77,8 @@ async function load() {
   const buttons = new Map();
   let selected = '';
   const search = byId('query');
-  const tour = setupStreamTour(pathways, code => {
-    selected = code;
-    render();
-  });
-  function render() {
-    tour.sync(selected);
+  const tour = setupComponentTour(() => render());
+  function render(reset = false) {
     const term = search.value.trim().toLowerCase();
     const matches = components.filter(entry =>
       (!selected || entry.streams.includes(selected)) &&
@@ -93,7 +89,7 @@ async function load() {
     const pathway = pathways.find(row => row[0] === selected);
     if (pathway) scenario.append(element('p', pathway[2]), element('p', pathway[3]), link('Learning Township pathway', pathway[5]));
     byId('result').textContent = matches.length + ' matching components.';
-    byId('components').replaceChildren(...matches.map(componentView));
+    byId('components').replaceChildren(...tour.items(matches, Boolean(selected), reset).map(componentView));
     for (const [key, button] of buttons) button.setAttribute('aria-current', String(key === selected));
     progress();
   }
@@ -104,13 +100,13 @@ async function load() {
     button.addEventListener('click', () => {
       selected = code;
       if (matchMedia('(max-width: 690px)').matches) setNav(false);
-      render();
+      render(true);
     });
     buttons.set(code, button);
     nav.append(button);
   }
-  search.addEventListener('input', render);
-  product.addEventListener('change', render);
+  search.addEventListener('input', () => render(true));
+  product.addEventListener('change', () => render(true));
   render();
 }
 load().catch(() => { byId('metrics').textContent = 'Component data could not be loaded. The CSV and Excel downloads remain available.'; });

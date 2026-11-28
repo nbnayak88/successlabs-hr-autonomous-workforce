@@ -52,9 +52,9 @@ summary::marker{color:var(--green)}
 @media print{header{position:static}.progress,nav,button,.controls{display:none}}
 </style>
 <link rel="stylesheet" href="../explorer-memberships.css">
-<link rel="stylesheet" href="../stream-tour.css">
-<script defer src="../stream-tour.js"></script>
-<script defer src="explorer.js?v=tour"></script>
+<link rel="stylesheet" href="../stream-tour.css?v=components">
+<script defer src="../stream-tour.js?v=components"></script>
+<script defer src="explorer.js?v=components"></script>
 </head>
 <body>
 <header>
@@ -72,12 +72,6 @@ summary::marker{color:var(--green)}
     <div class="identity"><img src="successlabs-academy-logo.png" alt="SuccessLabs Academy"><span>Architecting Experiences for a Better World.</span></div>
   </div>
   <div class="progress" aria-hidden="true"><div id="reading"></div></div>
-  <div id="stream-tour" role="navigation" aria-label="Pathway tour" hidden>
-    <button type="button" id="tour-previous">Previous</button>
-    <label class="tour-picker"><span>Pathway</span><select id="tour-pathway"></select></label>
-    <span id="tour-position" role="status"></span>
-    <button type="button" id="tour-next">Start tour</button>
-  </div>
 </header>
 <div class="shell">
   <nav id="nav" aria-label="Human Capital pathways" hidden></nav>
@@ -101,7 +95,12 @@ summary::marker{color:var(--green)}
       <label>Academy stream<select id="stream"><option value="">All Academy streams</option></select></label>
     </div>
     <p id="result-count" role="status">Loading the component master…</p>
-    <section id="results" aria-label="Component results"></section>
+<div id="component-tour" role="navigation" aria-label="Component walkthrough" hidden>
+    <button type="button" id="tour-previous">Previous component</button>
+    <span id="tour-position" role="status"></span>
+    <button type="button" id="tour-next">Next component</button>
+  </div>
+      <section id="results" aria-label="Component results"></section>
     <span id="copy-status" role="status"></span>
   </main>
 </div>
