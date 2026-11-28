@@ -2,12 +2,12 @@
 
 Every verified SAP code has one primary HR stream, listed first in the new column. Further tags indicate relevant HR or cross-domain learning contexts. SAP technical routing continues to use the original component code and SAP source. Unverified candidates have no Academy tags.
 
-The worksheet lists all 84 published Learning Township streams. Only supported connections are tagged in the explorer. CRM and Supply Chain have no component-level learning tags in this release. The four cross-domain areas with tags cover payroll tax and cost distribution (FI), contingent workforce and supplier relationship handoffs (PROC), integration, governance, analytics and AI (BTM), and mentoring and continuous learning (LIT). These are learning relationships.
+The worksheet lists all 84 published Learning Township streams. Only supported connections are tagged in the explorer. The [CRM learning crosswalk](CRM-Stream-Crosswalk.md) uses selected SuccessFactors processes as analogues for nine Customer Experience pathways and specifies native exercises for the remaining three. Supply Chain has no component-level learning tags in this release. Other cross-domain links cover payroll tax and cost distribution (FI), contingent workforce and supplier relationship handoffs (PROC), integration, governance, analytics and AI (BTM), and mentoring and continuous learning (LIT). These are learning relationships.
 
 | Enterprise domain | Catalog streams | Tagged streams |
 | --- | ---: | ---: |
 | HR · Human Capital | 12 | 12 |
-| CRM · Customer Experience | 12 | 0 |
+| CRM · Customer Experience | 12 | 9 |
 | FI · Finance | 12 | 2 |
 | PROC · Procurement | 12 | 1 |
 | SCM · Supply Chain | 12 | 0 |

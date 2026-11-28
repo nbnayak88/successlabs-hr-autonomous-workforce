@@ -4,7 +4,7 @@
 
 | Component | Description | Modules | Lifecycle | SAP evidence | SuccessLabs Academy Streams |
 | --- | --- | --- | --- | --- | --- |
-| BC-XI-CON-SUF | SuccessFactors Adapter | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2549565) | HR12, BTM08 |
+| BC-XI-CON-SUF | SuccessFactors Adapter | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2549565) | HR12, BTM08, CRM12 |
 | EP-WZ | SAP Build Work Zone | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3062218) | HR10 |
 | EP-WZ-ADMIN-TOOLS | Deactivated. Use a specialized component based on the issue. | 18 | Legacy | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3673380) | HR10 |
 | EP-WZ-ONB | Onboarding for advanced edition | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3403263) | HR10 |
@@ -32,9 +32,9 @@
 | LOD-SF-ANA-PRV | Provisioning Changes | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3345991) | HR09 |
 | LOD-SF-ANA-RCT | Report Centre | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2692143) | HR09 |
 | LOD-SF-ANA-RCT-CAN | Report - Canvas | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3613770) | HR09 |
-| LOD-SF-ANA-SAC | Stories in People Analytics | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2814576) | HR09, BTM06 |
+| LOD-SF-ANA-SAC | Stories in People Analytics | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2814576) | HR09, BTM06, CRM09 |
 | LOD-SF-ANA-SAC-ADM | SF Admin configurations (Security Center, Provisioning) | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2877303) | HR09 |
-| LOD-SF-ANA-SAC-QDS | Query Designer - Filter, Calculated Column, Params | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3715776) | HR09 |
+| LOD-SF-ANA-SAC-QDS | Query Designer - Filter, Calculated Column, Params | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3715776) | HR09, CRM09 |
 | LOD-SF-CAL | Calibration Module | 05 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR03, HR05 |
 | LOD-SF-CAL-ADM | Admin Tools, Permissions, Settings | 05 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2070787) | HR03, HR05 |
 | LOD-SF-CAL-EML | Emails, Notification & Alerts | 05 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR03, HR05 |
@@ -143,7 +143,7 @@
 | LOD-SF-EC-TMS-OBJ | Object Configuration - TRP, TP, WS, TT, TRM | 01, 10 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3111854) | HR08 |
 | LOD-SF-EC-TMS-TV | Time Valuation - Collectors, Groups, In Lieu, AA2 | 01, 10 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3261751) | HR08 |
 | LOD-SF-EC-TMS-UI | UI - Errors, Trace, RBP, Permissions, Status | 01, 10 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3591518) | HR08 |
-| LOD-SF-EC-WFL | Workflows | 01 | Unconfirmed | [SAP](https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US) | HR01 |
+| LOD-SF-EC-WFL | Workflows | 01 | Unconfirmed | [SAP](https://help.sap.com/docs/successfactors-employee-central/implementing-employee-central-core/components-for-sap-successfactors-employee-central?locale=en-US) | HR01, CRM08 |
 | LOD-SF-EP | People Profile | 17 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2317347) | HR10 |
 | LOD-SF-EP-ADM | Roles & Permission / Directory search | 17 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2317347) | HR10 |
 | LOD-SF-EP-BCI | BCUI & Data Model (XML) Configuration | 17 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2775374) | HR10 |
@@ -163,16 +163,16 @@
 | LOD-SF-INT-API | API & Adhoc API Framework | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2341070) | HR12, BTM08 |
 | LOD-SF-INT-BPI | Dell & Boomi Infrastructure | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3104409) | HR12, BTM08 |
 | LOD-SF-INT-CE | Compound Employee API | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08 |
-| LOD-SF-INT-CPI | Standard SF to 3rd Party CPI (HCI) Content | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08 |
+| LOD-SF-INT-CPI | Standard SF to 3rd Party CPI (HCI) Content | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08, CRM12 |
 | LOD-SF-INT-CUS | SF Boomi & CPI (HCI) Custom Content | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08 |
 | LOD-SF-INT-DRM | Data Replication Monitor | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3104409) | HR12, BTM08 |
 | LOD-SF-INT-EC | Employee Central SFAPI & OData Entities | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3104409) | HR12, BTM08 |
 | LOD-SF-INT-INC | Integration Center | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2209164) | HR12, BTM08 |
-| LOD-SF-INT-INC-JOB | Integration Center Job | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3008299) | HR12, BTM08 |
+| LOD-SF-INT-INC-JOB | Integration Center Job | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3008299) | HR12, BTM08, CRM08 |
 | LOD-SF-INT-INC-ODATA | ODATA API In Integration Center | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3295099) | HR12, BTM08 |
-| LOD-SF-INT-INC-XM | Execution Manager Dashboard | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2276625) | HR12, BTM08 |
-| LOD-SF-INT-ODATA | OData API Framework | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2626355) | HR12, BTM08 |
-| LOD-SF-INT-ODATA-OAU | ODATA OAUTH Authentication | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08 |
+| LOD-SF-INT-INC-XM | Execution Manager Dashboard | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2276625) | HR12, BTM08, CRM08 |
+| LOD-SF-INT-ODATA | OData API Framework | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2626355) | HR12, BTM08, CRM12 |
+| LOD-SF-INT-ODATA-OAU | ODATA OAUTH Authentication | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3043427) | HR12, BTM08, CRM12 |
 | LOD-SF-INT-PAY | please use LOD-EC-GCP-PY* | 13 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2737643) | HR07 |
 | LOD-SF-JAM | SAP Jam | 20 | Maintenance mode | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2692971) | HR10 |
 | LOD-SF-JAM-LAN | Language Packs & Translation | 20 | Maintenance mode | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2494556) | HR10 |
@@ -208,7 +208,7 @@
 | LOD-SF-MDF-RBP | RBP Permissions on Objects | 14 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2538520) | HR01 |
 | LOD-SF-MDF-RUL | Custom Oject based Business Rules | 14 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2560623) | HR01 |
 | LOD-SF-MDF-UI | UI Config, Layout & Rules | 14 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2283678) | HR01 |
-| LOD-SF-MDF-WFL | Custom Object based Workflows | 14 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3416869) | HR01 |
+| LOD-SF-MDF-WFL | Custom Object based Workflows | 14 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3416869) | HR01, CRM08 |
 | LOD-SF-MEN | Mentoring | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2401469) | HR04, HR06, LIT04 |
 | LOD-SF-MEN-ADM | Admin Center and Setttings | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2401469) | HR04, HR06 |
 | LOD-SF-MEN-PER | Permissions, RBP, Roles | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2401469) | HR04, HR06, LIT04 |
@@ -221,24 +221,24 @@
 | LOD-SF-OBD-MOB | Mobile Interface | 04 | Legacy | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2623412) | HR02 |
 | LOD-SF-OBD-NHA | New Hire Activity | 04 | Legacy | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3214757) | HR02 |
 | LOD-SF-OBD-SCR | Software Changes, Services, Provisioning etc. | 04 | Legacy | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3076857) | HR02 |
-| LOD-SF-OBX | Onboarding 2.0 | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3246435) | HR02 |
-| LOD-SF-OBX-ACC | Accessibility | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3606681) | HR02 |
+| LOD-SF-OBX | Onboarding 2.0 | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3246435) | HR02, CRM01 |
+| LOD-SF-OBX-ACC | Accessibility | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3606681) | HR02, CRM06 |
 | LOD-SF-OBX-ADM | Admin UI | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2914215) | HR02 |
 | LOD-SF-OBX-CDC | Custom Data Collection | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3373047) | HR02 |
-| LOD-SF-OBX-DBD | Dashboard | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3398201) | HR02 |
+| LOD-SF-OBX-DBD | Dashboard | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3398201) | HR02, CRM08 |
 | LOD-SF-OBX-DC | Personal Data Collection | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2912827) | HR02 |
 | LOD-SF-OBX-DM | Document Management | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3200902) | HR02 |
 | LOD-SF-OBX-DOC | Generation of Documents using PFS | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3093214) | HR02 |
 | LOD-SF-OBX-DSN | Docusign Integration | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3093214) | HR02 |
 | LOD-SF-OBX-HP | Home Page for Onboarding 2.0/ Tiles | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3191353) | HR02 |
-| LOD-SF-OBX-NF | Notifications Framework | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR02 |
-| LOD-SF-OBX-NHA | New Hire Activities (activities, tasks, buddy, equipment) | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3076857) | HR02 |
+| LOD-SF-OBX-NF | Notifications Framework | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR02, CRM02 |
+| LOD-SF-OBX-NHA | New Hire Activities (activities, tasks, buddy, equipment) | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3076857) | HR02, CRM06 |
 | LOD-SF-OBX-NHR | Onboardee Data Review | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3716751) | HR02 |
 | LOD-SF-OBX-ODM | Data Model | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3156373) | HR02 |
 | LOD-SF-OBX-PDC | Personal Data Collection | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3377474) | HR02 |
-| LOD-SF-OBX-RCM | Initiate onboarding from RCM | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2978334) | HR02, HR12 |
-| LOD-SF-OBX-REP | Suite Reporting SAC | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3376286) | HR02, HR09 |
-| LOD-SF-OBX-SR | Integration with SmartRecruiters | 04, 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3768147) | HR02, HR12 |
+| LOD-SF-OBX-RCM | Initiate onboarding from RCM | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2978334) | HR02, HR12, CRM01 |
+| LOD-SF-OBX-REP | Suite Reporting SAC | 04 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3376286) | HR02, HR09, CRM09 |
+| LOD-SF-OBX-SR | Integration with SmartRecruiters | 04, 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3768147) | HR02, HR12, CRM01 |
 | LOD-SF-OMP | Opportunity Marketplace | 16 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR06, HR04 |
 | LOD-SF-OMP-ADM | Admin Tools, Permissions, Settings | 16 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR06, HR04 |
 | LOD-SF-OMP-ASM | Assignments | 16 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3685577) | HR06, HR04 |
@@ -246,10 +246,10 @@
 | LOD-SF-PLT-BKP | Backup, Database Restore & Disaster Recovery | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR12 |
 | LOD-SF-PLT-CER | SAML Certificate Change | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2088838) | HR12 |
 | LOD-SF-PLT-IAS | Identity Authentication Services (IAS) With BizX | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2088838) | HR12, BTM08 |
-| LOD-SF-PLT-JOU | Joule in SuccessFactors | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3475057) | HR11, BTM11 |
+| LOD-SF-PLT-JOU | Joule in SuccessFactors | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3475057) | HR11, BTM11, CRM11 |
 | LOD-SF-PLT-MNG | Manage user Issues | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2085396) | HR12 |
 | LOD-SF-PLT-MOB | Mobile Issues | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR10 |
-| LOD-SF-PLT-NAV | Custom Navigation | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3613240) | HR10 |
+| LOD-SF-PLT-NAV | Custom Navigation | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3613240) | HR10, CRM05 |
 | LOD-SF-PLT-NCC | New Instance Creation | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2768771) | HR10 |
 | LOD-SF-PLT-PRVR | Issues with Manage Provisioning Access Tool | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2344584) | HR12 |
 | LOD-SF-PLT-PSI | Product Security Inquiries | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2335419) | HR12, BTM09 |
@@ -264,29 +264,29 @@
 | LOD-SF-PM-GM | Goals in PM Form | 05 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2253268) | HR03, HR05 |
 | LOD-SF-PM-TR | Team Rater / Stack Ranker | 05 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3394407) | HR05 |
 | LOD-SF-PRS | Presentations | 12 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR12 |
-| LOD-SF-RCM | Recruiting Management | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/0002301132) | HR02 |
+| LOD-SF-RCM | Recruiting Management | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/0002301132) | HR02, CRM01 |
 | LOD-SF-RCM-ADM | Admin Center, RBP, Permissions and Settings | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2684295) | HR02 |
 | LOD-SF-RCM-API | Webservices & APIs | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2341070) | HR02, HR12 |
-| LOD-SF-RCM-APP | Applicants and Job Applications | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2221569) | HR02 |
-| LOD-SF-RCM-APP-LWB | Latest applicant WorkBench | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3649444) | HR02 |
+| LOD-SF-RCM-APP | Applicants and Job Applications | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2221569) | HR02, CRM06 |
+| LOD-SF-RCM-APP-LWB | Latest applicant WorkBench | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3649444) | HR02, CRM06 |
 | LOD-SF-RCM-BCI | Background Check | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2614187) | HR02 |
 | LOD-SF-RCM-CAN | General Candidate Issues (not Offers, not Profiles) | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2343467) | HR02 |
 | LOD-SF-RCM-CAO | Candidate Offers, Offer Letters | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3329969) | HR02 |
-| LOD-SF-RCM-EML | Recruiting Emails and Notifications | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3649444) | HR02 |
+| LOD-SF-RCM-EML | Recruiting Emails and Notifications | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3649444) | HR02, CRM02 |
 | LOD-SF-RCM-INT | Integration Center & Intelligent Services | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2705413) | HR02, HR12 |
 | LOD-SF-RCM-IVW | Interview Central, Interviews, Scheduling etc | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3649444) | HR02 |
 | LOD-SF-RCM-JOB | Job Postings & Requisitions | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2081562) | HR02 |
 | LOD-SF-RCM-MOB | Mobile Interface, Mobile Apply | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2518392) | HR02 |
-| LOD-SF-RCM-POR | Career and Agency Portals | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2728219) | HR02 |
-| LOD-SF-RCM-REP | Reporting & Analytics, Data Imports & Exports | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2081508) | HR02, HR09 |
+| LOD-SF-RCM-POR | Career and Agency Portals | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2728219) | HR02, CRM06 |
+| LOD-SF-RCM-REP | Reporting & Analytics, Data Imports & Exports | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2081508) | HR02, HR09, CRM09 |
 | LOD-SF-RCM-RMK | RMK Interface | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2553065) | HR02 |
 | LOD-SF-RCM-SYS | System Performance, Usability, Errors, Security | 02 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3431019) | HR02 |
-| LOD-SF-RMK | Recruiting Marketing | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2234934) | HR02 |
+| LOD-SF-RMK | Recruiting Marketing | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2234934) | HR02, CRM02 |
 | LOD-SF-RMK-CER | Certificate Renewal, IP Address, Domain | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3204173) | HR02 |
 | LOD-SF-RMK-COR | RMK Core Platform | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2557048) | HR02 |
-| LOD-SF-RMK-CSB | Career Site Builder | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3086891) | HR02 |
-| LOD-SF-RMK-CSB-CPT | CSB component, content, category, landing page confi issues | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2970388) | HR02 |
-| LOD-SF-RMK-CSB-SEA | Search settings, search results | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2970854) | HR02 |
+| LOD-SF-RMK-CSB | Career Site Builder | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3086891) | HR02, CRM10 |
+| LOD-SF-RMK-CSB-CPT | CSB component, content, category, landing page confi issues | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2970388) | HR02, CRM02 |
+| LOD-SF-RMK-CSB-SEA | Search settings, search results | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2970854) | HR02, CRM10 |
 | LOD-SF-RMK-INT | Int with RCM, Data Mapping, AwLi, Multilocation posting | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2763996) | HR02, HR12 |
 | LOD-SF-RNR | Reward and Recognition | 21 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR05, HR10 |
 | LOD-SF-RPO | Recruiting Posting | 03 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2736836) | HR02 |
@@ -305,15 +305,15 @@
 | LOD-SF-SCM-POS | Position Imports, Sync, Tiles etc. | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2935977) | HR04, HR06 |
 | LOD-SF-SCM-PTV | Position Tile View | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2682336) | HR04, HR06 |
 | LOD-SF-SCM-TS | Talent Search | 08 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2491511) | HR04, HR06 |
-| LOD-SF-SWZ | Digital Workplace Service in Work Zone Advanced edition | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/0002301132) | HR10 |
-| LOD-SF-SWZ-ADM | Admin Access | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3299533) | HR10 |
-| LOD-SF-SWZ-AUT | User Authentication Issues | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3203000) | HR10, BTM09 |
+| LOD-SF-SWZ | Digital Workplace Service in Work Zone Advanced edition | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/0002301132) | HR10, CRM05 |
+| LOD-SF-SWZ-ADM | Admin Access | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3299533) | HR10, CRM05 |
+| LOD-SF-SWZ-AUT | User Authentication Issues | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3203000) | HR10, BTM09, CRM10 |
 | LOD-SF-SWZ-CNT | General Content (File Download & Upload) | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3508944) | HR10 |
 | LOD-SF-SWZ-CPG | Content Packages | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3523137) | HR10 |
-| LOD-SF-SWZ-LAN | Language Packs & Translation | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2494556) | HR10 |
-| LOD-SF-SWZ-MOB | Mobile App | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3709634) | HR10 |
+| LOD-SF-SWZ-LAN | Language Packs & Translation | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2494556) | HR10, CRM10 |
+| LOD-SF-SWZ-MOB | Mobile App | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3709634) | HR10, CRM10 |
 | LOD-SF-SWZ-PRV | User Provisioning | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3616331) | HR10 |
-| LOD-SF-SWZ-SRH | Search | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2802610) | HR10 |
+| LOD-SF-SWZ-SRH | Search | 18 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2802610) | HR10, CRM05 |
 | LOD-SF-TIH | Talent Intelligence Hub and Job Profiles | 15 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2482450) | HR06 |
 | LOD-SF-TIH-COC | Center of Capabilities | 15 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2856564) | HR04, HR06 |
 | LOD-SF-TIH-JDM | Job Description Manager | 15 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2229716) | HR04, HR06 |
@@ -337,11 +337,11 @@
 | LOD-SF-VRP-SCR | Software Changes, Services, Provisioning etc. | 06 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3346452) | HR05 |
 | LOD-SF-WFA | Workforce Analytics & Planning | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2280681) | HR09, BTM06 |
 | LOD-SF-WFA-WA | Workforce Anaytics | 11 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/2537136) | HR09, BTM06 |
-| MNA-SR-INT | Integration | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3723223) | HR02, HR12 |
+| MNA-SR-INT | Integration | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3723223) | HR02, HR12, CRM12 |
 | MNA-SR-JOB | Job | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3723872) | HR02 |
 | MNA-SR-SSO | Single Sign On | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3792082) | HR02 |
 | MNA-SR-UMN | User Management | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3730688) | HR02 |
-| MNA-SR-WIN | Winston | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3731740) | HR11, HR02, BTM11 |
+| MNA-SR-WIN | Winston | 19 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3731740) | HR11, HR02, BTM11, CRM11 |
 | PA-FIO-FO | My Forms | 09 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3713578) | HR07 |
 | PA-PA-CZ | Czech Republic | 09 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3713578) | HR07 |
 | PA-PA-HK | Hong Kong | 09 | Unconfirmed | [SAP](https://userapps.support.sap.com/sap/support/knowledge/en/3713578) | HR07 |
